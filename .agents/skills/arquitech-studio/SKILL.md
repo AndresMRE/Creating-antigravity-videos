@@ -40,9 +40,9 @@ Redacta un guion fluido pensado para leer en voz alta (95–130 palabras) eligie
 
 ## Fase 4 · Construcción Declarativa (`scene.json`)
 1. Si hace falta un personaje o plantilla nueva, créala desde `_plantilla.json` / `_plantilla.tsx`, regístrala, verifícala con `npm run ficha -- char:<nombre>` y actualiza `INDICE.md`.
-2. Lee `CHULETA.md` y crea `src/data/videos/<slug>/scene.json` con `"captionsSource": "./transcription.json"`.
+2. Lee `CHULETA.md` y crea `src/data/videos/<slug>/scene.json` con `"captionsSource": "./transcription.json"`, usando los SFX por categoría de `INDICE.md` y música base (`sfx/music/tech_pulse.wav` o `lofi_code.wav`). Si el video dura más de 60s, ejecuta `npm run musica -- <segundos>`.
 3. Registra la escena en `src/data/videos/index.ts` y actualiza `VIDEO_ACTIVE_DEFAULT = "<slug>"`.
-4. Ejecuta `npm run compilar -- <slug>` y `npm run comprobar`.
+4. Ejecuta `npm run compilar -- <slug>` (hidrata subtítulos, aplica música por defecto y filtra SFX a máx. 1 cada 1.5s) y `npm run comprobar`.
 
 ## Fase 5 · QA en 2 Niveles y Render Final
 1. Ejecuta `npm run revisar -- <slug>` (modo rápido 16 puntos; usa `--full` solo si el usuario pide matriz 6x6 completa).

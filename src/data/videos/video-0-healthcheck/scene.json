@@ -28,19 +28,9 @@
         "volume": 0.24
       },
       {
-        "frame": 465,
-        "sound": "click",
-        "volume": 0.28
-      },
-      {
         "frame": 675,
         "sound": "whoosh3",
         "volume": 0.24
-      },
-      {
-        "frame": 700,
-        "sound": "bleep",
-        "volume": 0.26
       },
       {
         "frame": 905,
@@ -48,16 +38,13 @@
         "volume": 0.24
       },
       {
-        "frame": 930,
-        "sound": "pop2",
-        "volume": 0.28
-      },
-      {
         "frame": 1220,
         "sound": "cristal",
         "volume": 0.3
       }
-    ]
+    ],
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.12
   },
   "captionsSource": "./transcription.json",
   "captionHighlights": [
@@ -421,20 +408,48 @@
       }
     },
     {
-      "id": "svc-elevator",
-      "type": "service",
-      "x": 540,
-      "y": 820,
-      "width": 560,
-      "enterAtFrame": 475,
+      "id": "cat-host",
+      "type": "cat-actor",
+      "x": 330,
+      "y": 780,
+      "enterAtFrame": 445,
       "exitAtFrame": 674,
       "data": {
-        "label": "Controlador Ascensor",
-        "subtitle": "Destino fijado: Piso 4",
-        "icon": "microservice",
-        "badge": "PISO 4",
-        "status": "active",
-        "accent": "amber"
+        "character": "host",
+        "pose": "pressing",
+        "expression": "focused",
+        "facing": "right",
+        "scale": 1.05,
+        "triggers": [
+          495,
+          520,
+          545,
+          570,
+          595
+        ]
+      }
+    },
+    {
+      "id": "prop-btn",
+      "type": "prop-2d",
+      "x": 740,
+      "y": 760,
+      "width": 380,
+      "enterAtFrame": 445,
+      "exitAtFrame": 674,
+      "data": {
+        "prop": "button-panel",
+        "label": "Ascensor",
+        "counterLabel": "Clics",
+        "stateText": "PISO 4 · FIJO",
+        "accent": "amber",
+        "triggers": [
+          495,
+          520,
+          545,
+          570,
+          595
+        ]
       }
     },
     {
@@ -541,11 +556,25 @@
       }
     },
     {
+      "id": "cat-host-final",
+      "type": "cat-actor",
+      "x": 220,
+      "y": 1160,
+      "enterAtFrame": 1225,
+      "data": {
+        "character": "host",
+        "pose": "celebrating",
+        "expression": "wink",
+        "facing": "right",
+        "scale": 0.9
+      }
+    },
+    {
       "id": "callout-final",
       "type": "callout",
-      "x": 540,
+      "x": 640,
       "y": 1160,
-      "width": 780,
+      "width": 660,
       "enterAtFrame": 1225,
       "data": {
         "badge": "HEALTH CHECK OK",
@@ -569,23 +598,6 @@
       "packets": {
         "enabled": true,
         "speed": 1.4,
-        "count": 3,
-        "direction": "forward"
-      }
-    },
-    {
-      "id": "conn-elevator",
-      "from": "callout-elevator",
-      "fromAnchor": "bottom",
-      "to": "svc-elevator",
-      "toAnchor": "top",
-      "label": "5 clics",
-      "startFrame": 490,
-      "endFrame": 674,
-      "color": "amber",
-      "packets": {
-        "enabled": true,
-        "speed": 1.5,
         "count": 3,
         "direction": "forward"
       }
@@ -634,7 +646,7 @@
       "dimOthers": false
     },
     {
-      "targetId": "svc-elevator",
+      "targetId": "prop-btn",
       "startFrame": 540,
       "endFrame": 670,
       "color": "amber",
@@ -688,7 +700,8 @@
       "endFrame": 675,
       "fitNodeIds": [
         "callout-elevator",
-        "svc-elevator"
+        "cat-host",
+        "prop-btn"
       ],
       "zoom": 1.04
     },

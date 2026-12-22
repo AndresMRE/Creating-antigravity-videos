@@ -9,6 +9,7 @@
     "compilar": "node tools/compilar.mjs",
     "ficha": "node tools/ficha.mjs",
     "revisar": "node tools/revisar.mjs",
+    "musica": "node tools/musica.mjs",
     "render": "node tools/render.mjs"
   },
   "dependencies": {

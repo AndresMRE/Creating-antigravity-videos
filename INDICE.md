@@ -26,8 +26,14 @@ Registro: `src/templates/registry.ts` · Molde para nuevas: `src/templates/_plan
 - Fondo base: `#0B0F19` · Tarjetas: `#111827` · Resolución: `1080x1920 @ 30fps`.
 - Acentos válidos en `color` / `accent`: `cyan`, `emerald`, `amber`, `violet`, `rose`.
 
-## 5. Efectos de Sonido Disponibles (`public/sfx/`)
-`pop`, `pop2`, `click`, `ok`, `bleep`, `whoosh`, `whoosh2`, `whoosh3`, `whoosh4`, `tick`, `cristal`, `entra`, `sale`
+## 5. Audio e Identidad Sonora (`public/sfx/`) — Máx. 1 SFX cada 1.5s (vol 0.18–0.30)
+- **Identidad de marca (afinados en Am / C):** `brand_intro` (inicio/hook), `data_pulse` (paquetes/flujos), `tech_chime` (cierre/confirmación).
+- **Entrada de tarjeta/tabla:** `pop`, `pop2`, `entra`
+- **Clic / botón / tecla:** `click`, `tick`, `enchufe`, `obturador`, `reloj`
+- **Conexión / cambio de vista:** `whoosh`, `whoosh2`, `whoosh3`, `whoosh4`, `sale`, `pagina`, `papel`
+- **Highlight / éxito:** `cristal`, `ok`, `logro`, `campana`, `burbuja`
+- **Alerta / impacto:** `bleep`, `golpe`, `sub`, `mini`
+- **Música de fondo sin Content ID (`vol 0.10–0.13`):** `sfx/music/tech_pulse.wav` (ritmo tech por defecto), `sfx/music/lofi_code.wav` (suave para código/explicación). Generador: `npm run musica`.
 
 ## 6. Videos Registrados (`src/data/videos/index.ts`)
 - `example-db-video` | 24.0s (720f) | JSON: `src/data/example-db-video.json` | PostgreSQL `users` -> `orders` con Foreign Key `ON DELETE RESTRICT` (demo sin locución).

@@ -52,9 +52,29 @@ if (scene.captionsSource && (!scene.captions || scene.captions.length === 0)) {
   if (!scene.durationInFrames && tr.durationInFrames) {
     scene.durationInFrames = tr.durationInFrames;
   }
-  fs.writeFileSync(scenePath, JSON.stringify(scene, null, 2) + "\n", "utf8");
-  console.log(`✅ Hidratados ${captions.length} bloques de captions en ${scenePath}`);
 }
+
+// Identidad sonora y regla anti-saturación de SFX (mínimo 45 frames = 1.5s entre efectos)
+if (scene.audio) {
+  if (scene.audio.voiceSrc && scene.audio.musicSrc === undefined) {
+    scene.audio.musicSrc = "sfx/music/tech_pulse.wav";
+    scene.audio.musicVolume = scene.audio.musicVolume ?? 0.12;
+  }
+  if (Array.isArray(scene.audio.sfx) && scene.audio.sfx.length > 0) {
+    const sorted = [...scene.audio.sfx].sort((a, b) => a.frame - b.frame);
+    const filtered = [];
+    let lastFrame = -999;
+    for (const item of sorted) {
+      if (item.frame - lastFrame >= 45) {
+        filtered.push({ ...item, volume: Math.min(0.30, item.volume ?? 0.24) });
+        lastFrame = item.frame;
+      }
+    }
+    scene.audio.sfx = filtered;
+  }
+}
+
+fs.writeFileSync(scenePath, JSON.stringify(scene, null, 2) + "\n", "utf8");
 
 const nodeMap = new Map((scene.nodes ?? []).map((n) => [n.id, n]));
 const errors = [];

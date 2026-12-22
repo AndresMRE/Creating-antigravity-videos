@@ -18,9 +18,12 @@ Usa esta referencia en lugar de abrir `src/engine/`.
   "durationInFrames": 900,
   "audio": {
     "voiceSrc": "videos/<slug>/input/<archivo_audio>",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.12,
     "sfx": [
-      { "frame": 15, "sound": "pop", "volume": 0.28 },
-      { "frame": 180, "sound": "whoosh", "volume": 0.24 }
+      { "frame": 0, "sound": "brand_intro", "volume": 0.25 },
+      { "frame": 180, "sound": "whoosh", "volume": 0.22 },
+      { "frame": 420, "sound": "data_pulse", "volume": 0.22 }
     ]
   },
   "captionsSource": "./transcription.json",
