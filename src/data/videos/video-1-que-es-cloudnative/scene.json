@@ -1,0 +1,1036 @@
+{
+  "id": "video-1-que-es-cloudnative",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1716,
+  "audio": {
+    "voiceSrc": "videos/video-1-que-es-cloudnative/input/que-es-cloud-native.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.11,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.25
+      },
+      {
+        "frame": 105,
+        "sound": "whoosh",
+        "volume": 0.2
+      },
+      {
+        "frame": 230,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 360,
+        "sound": "bleep",
+        "volume": 0.2
+      },
+      {
+        "frame": 430,
+        "sound": "golpe",
+        "volume": 0.24
+      },
+      {
+        "frame": 518,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 590,
+        "sound": "reloj",
+        "volume": 0.2
+      },
+      {
+        "frame": 680,
+        "sound": "whoosh2",
+        "volume": 0.2
+      },
+      {
+        "frame": 820,
+        "sound": "cristal",
+        "volume": 0.22
+      },
+      {
+        "frame": 955,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 1095,
+        "sound": "ok",
+        "volume": 0.22
+      },
+      {
+        "frame": 1155,
+        "sound": "pop2",
+        "volume": 0.22
+      },
+      {
+        "frame": 1295,
+        "sound": "entra",
+        "volume": 0.2
+      },
+      {
+        "frame": 1430,
+        "sound": "click",
+        "volume": 0.24
+      },
+      {
+        "frame": 1600,
+        "sound": "tech_chime",
+        "volume": 0.25
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "Cloud Native",
+    "Kubernetes",
+    "contenedores",
+    "12 factores",
+    "sin estado",
+    "observable",
+    "automatizado"
+  ],
+  "captions": [
+    {
+      "text": "Subir tu servidor a",
+      "startFrame": 0,
+      "endFrame": 28,
+      "variant": "hero",
+      "accent": "cyan"
+    },
+    {
+      "text": "la nube",
+      "startFrame": 29,
+      "endFrame": 45,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "no te hace Cloud",
+      "startFrame": 46,
+      "endFrame": 73,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Native",
+      "startFrame": 74,
+      "endFrame": 102,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Cloud Native es diseñar",
+      "startFrame": 103,
+      "endFrame": 162,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "software desde cero para",
+      "startFrame": 163,
+      "endFrame": 192,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "la nube",
+      "startFrame": 193,
+      "endFrame": 228,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "asumiendo que todo falla",
+      "startFrame": 229,
+      "endFrame": 278,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y escalando automáticamente",
+      "startFrame": 279,
+      "endFrame": 354,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En la arquitectura tradicional",
+      "startFrame": 355,
+      "endFrame": 414,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "si un software cae",
+      "startFrame": 415,
+      "endFrame": 463,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "todo se detiene",
+      "startFrame": 464,
+      "endFrame": 516,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Es como cuidar una",
+      "startFrame": 517,
+      "endFrame": 547,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "mascota única",
+      "startFrame": 548,
+      "endFrame": 581,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "si se enferma",
+      "startFrame": 582,
+      "endFrame": 618,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "entras en pánico",
+      "startFrame": 619,
+      "endFrame": 678,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En Cloud Native",
+      "startFrame": 679,
+      "endFrame": 724,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu infraestructura es reemplazable",
+      "startFrame": 725,
+      "endFrame": 777,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "empaquetas servicios",
+      "startFrame": 778,
+      "endFrame": 822,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en contenedores y un",
+      "startFrame": 823,
+      "endFrame": 862,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "orquestador como Kubernetes lo",
+      "startFrame": 863,
+      "endFrame": 910,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "vigila",
+      "startFrame": 911,
+      "endFrame": 949,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si sube el tráfico",
+      "startFrame": 950,
+      "endFrame": 1000,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "crea copias",
+      "startFrame": 1001,
+      "endFrame": 1038,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "si una instancia muere",
+      "startFrame": 1039,
+      "endFrame": 1078,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "otra la reemplaza en",
+      "startFrame": 1079,
+      "endFrame": 1112,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "segundos",
+      "startFrame": 1113,
+      "endFrame": 1150,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "No importa dónde corre",
+      "startFrame": 1151,
+      "endFrame": 1201,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu código",
+      "startFrame": 1202,
+      "endFrame": 1231,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "sino cómo lo construyes",
+      "startFrame": 1232,
+      "endFrame": 1305,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "sin estado",
+      "startFrame": 1306,
+      "endFrame": 1343,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "observable y automatizado",
+      "startFrame": 1344,
+      "endFrame": 1426,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Haz la prueba",
+      "startFrame": 1427,
+      "endFrame": 1471,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "apaga un servidor y",
+      "startFrame": 1472,
+      "endFrame": 1504,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "mira si tu aplicación",
+      "startFrame": 1505,
+      "endFrame": 1526,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "sobrevive",
+      "startFrame": 1527,
+      "endFrame": 1557,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "¿Quieres aplicarlo bien?",
+      "startFrame": 1558,
+      "endFrame": 1605,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En el próximo video",
+      "startFrame": 1606,
+      "endFrame": 1636,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "veremos los 12 factores",
+      "startFrame": 1637,
+      "endFrame": 1689,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "svc-onprem",
+      "type": "service",
+      "x": 290,
+      "y": 540,
+      "width": 420,
+      "enterAtFrame": 5,
+      "exitAtFrame": 103,
+      "data": {
+        "label": "Servidor On-Premise",
+        "subtitle": "Monolito tradicional",
+        "icon": "microservice",
+        "badge": "VM",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-cloud-vm",
+      "type": "service",
+      "x": 790,
+      "y": 540,
+      "width": 420,
+      "enterAtFrame": 20,
+      "exitAtFrame": 103,
+      "data": {
+        "label": "VM en la Nube",
+        "subtitle": "Mismo monolito",
+        "icon": "cloud",
+        "badge": "LIFT & SHIFT",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "callout-hook",
+      "type": "callout",
+      "x": 540,
+      "y": 860,
+      "width": 760,
+      "enterAtFrame": 46,
+      "exitAtFrame": 103,
+      "data": {
+        "badge": "MITO",
+        "title": "Lift & Shift ≠ Cloud Native",
+        "body": "Mover un servidor a la nube no cambia su arquitectura",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-gw-def",
+      "type": "service",
+      "x": 540,
+      "y": 360,
+      "width": 460,
+      "enterAtFrame": 105,
+      "exitAtFrame": 355,
+      "data": {
+        "label": "API Gateway",
+        "subtitle": "Tráfico distribuido",
+        "icon": "api-gateway",
+        "badge": "INGRESS",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-rep-1",
+      "type": "service",
+      "x": 220,
+      "y": 740,
+      "width": 290,
+      "enterAtFrame": 130,
+      "exitAtFrame": 355,
+      "data": {
+        "label": "Pod A",
+        "subtitle": "v2.4",
+        "icon": "microservice",
+        "badge": "READY",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-rep-2",
+      "type": "service",
+      "x": 540,
+      "y": 740,
+      "width": 290,
+      "enterAtFrame": 145,
+      "exitAtFrame": 355,
+      "data": {
+        "label": "Pod B",
+        "subtitle": "v2.4",
+        "icon": "microservice",
+        "badge": "READY",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-rep-3",
+      "type": "service",
+      "x": 860,
+      "y": 740,
+      "width": 290,
+      "enterAtFrame": 160,
+      "exitAtFrame": 355,
+      "data": {
+        "label": "Pod C",
+        "subtitle": "v2.4",
+        "icon": "microservice",
+        "badge": "READY",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-def",
+      "type": "callout",
+      "x": 540,
+      "y": 1080,
+      "width": 780,
+      "enterAtFrame": 225,
+      "exitAtFrame": 355,
+      "data": {
+        "badge": "CLOUD NATIVE",
+        "title": "Diseñado para fallar y escalar",
+        "body": "Resiliencia nativa + auto-scaling desde el día cero",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-client-trad",
+      "type": "service",
+      "x": 540,
+      "y": 360,
+      "width": 440,
+      "enterAtFrame": 355,
+      "exitAtFrame": 517,
+      "data": {
+        "label": "Usuarios / Tráfico",
+        "subtitle": "100% de peticiones",
+        "icon": "client",
+        "badge": "CLIENT",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-spof",
+      "type": "service",
+      "x": 540,
+      "y": 720,
+      "width": 520,
+      "enterAtFrame": 370,
+      "exitAtFrame": 517,
+      "data": {
+        "label": "Servidor Único",
+        "subtitle": "Single Point of Failure",
+        "icon": "microservice",
+        "badge": "OFFLINE",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-trad",
+      "type": "callout",
+      "x": 540,
+      "y": 1060,
+      "width": 740,
+      "enterAtFrame": 445,
+      "exitAtFrame": 517,
+      "data": {
+        "badge": "DOWNTIME",
+        "title": "Si cae un servidor, todo se detiene",
+        "body": "Sin réplicas ni recuperación automática",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "cat-pet",
+      "type": "cat-actor",
+      "x": 340,
+      "y": 740,
+      "enterAtFrame": 517,
+      "exitAtFrame": 679,
+      "data": {
+        "character": "host",
+        "pose": "thinking",
+        "expression": "surprised",
+        "facing": "right",
+        "scale": 1.08,
+        "triggers": [
+          545,
+          590,
+          620
+        ]
+      }
+    },
+    {
+      "id": "prop-pet",
+      "type": "prop-2d",
+      "x": 740,
+      "y": 700,
+      "width": 390,
+      "enterAtFrame": 517,
+      "exitAtFrame": 679,
+      "data": {
+        "prop": "lock-shield",
+        "label": "Servidor 'Mascota'",
+        "counterLabel": "Alertas",
+        "stateText": "ÚNICO · CRÍTICO",
+        "accent": "rose",
+        "triggers": [
+          545,
+          590,
+          620
+        ]
+      }
+    },
+    {
+      "id": "callout-pet",
+      "type": "callout",
+      "x": 540,
+      "y": 1120,
+      "width": 760,
+      "enterAtFrame": 540,
+      "exitAtFrame": 679,
+      "data": {
+        "badge": "ANALOGÍA",
+        "title": "Pets vs Cattle",
+        "body": "Si tu servidor es único y se enferma, entras en pánico",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-k8s",
+      "type": "service",
+      "x": 540,
+      "y": 330,
+      "width": 520,
+      "enterAtFrame": 679,
+      "exitAtFrame": 950,
+      "data": {
+        "label": "Kubernetes Control Plane",
+        "subtitle": "Orquestador · Self-healing",
+        "icon": "cloud",
+        "badge": "K8S",
+        "accent": "violet"
+      }
+    },
+    {
+      "id": "code-k8s",
+      "type": "code-block",
+      "x": 540,
+      "y": 880,
+      "width": 860,
+      "enterAtFrame": 780,
+      "exitAtFrame": 950,
+      "data": {
+        "filename": "deployment.yaml",
+        "language": "yaml",
+        "code": "apiVersion: apps/v1\nkind: Deployment\nspec:\n  replicas: 3\n  template:\n    spec:\n      containers:\n        - name: api-service\n          livenessProbe:\n            httpGet: { path: /health }",
+        "typing": {
+          "startFrame": 785,
+          "endFrame": 910
+        }
+      }
+    },
+    {
+      "id": "svc-gw-scale",
+      "type": "service",
+      "x": 540,
+      "y": 340,
+      "width": 460,
+      "enterAtFrame": 950,
+      "exitAtFrame": 1151,
+      "data": {
+        "label": "Load Balancer",
+        "subtitle": "Tráfico en aumento",
+        "icon": "api-gateway",
+        "badge": "TRAFFIC ↑",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-pod-1",
+      "type": "service",
+      "x": 310,
+      "y": 660,
+      "width": 380,
+      "enterAtFrame": 955,
+      "exitAtFrame": 1065,
+      "data": {
+        "label": "Pod #1",
+        "subtitle": "Contenedor activo",
+        "icon": "microservice",
+        "badge": "RUNNING",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-pod-2",
+      "type": "service",
+      "x": 770,
+      "y": 660,
+      "width": 380,
+      "enterAtFrame": 955,
+      "exitAtFrame": 1151,
+      "data": {
+        "label": "Pod #2",
+        "subtitle": "Contenedor activo",
+        "icon": "microservice",
+        "badge": "RUNNING",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-pod-3",
+      "type": "service",
+      "x": 310,
+      "y": 920,
+      "width": 380,
+      "enterAtFrame": 995,
+      "exitAtFrame": 1151,
+      "data": {
+        "label": "Pod #3 (Auto-scale)",
+        "subtitle": "Copia por tráfico",
+        "icon": "microservice",
+        "badge": "SCALED",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-pod-4",
+      "type": "service",
+      "x": 770,
+      "y": 920,
+      "width": 380,
+      "enterAtFrame": 1075,
+      "exitAtFrame": 1151,
+      "data": {
+        "label": "Pod #4 (Reemplazo)",
+        "subtitle": "Sustituye a Pod #1",
+        "icon": "microservice",
+        "badge": "HEALTHY",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-scale",
+      "type": "callout",
+      "x": 540,
+      "y": 1200,
+      "width": 780,
+      "enterAtFrame": 1005,
+      "exitAtFrame": 1151,
+      "data": {
+        "badge": "RESILIENCIA",
+        "title": "Scale-out + Self-healing",
+        "body": "Copias automáticas y reemplazo en segundos",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-code-core",
+      "type": "service",
+      "x": 540,
+      "y": 340,
+      "width": 480,
+      "enterAtFrame": 1151,
+      "exitAtFrame": 1427,
+      "data": {
+        "label": "Tu Código Cloud Native",
+        "subtitle": "Portable a cualquier nube",
+        "icon": "microservice",
+        "badge": "APP",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "callout-p1",
+      "type": "callout",
+      "x": 540,
+      "y": 630,
+      "width": 780,
+      "enterAtFrame": 1300,
+      "exitAtFrame": 1427,
+      "data": {
+        "badge": "PILAR 1",
+        "title": "Sin estado (Stateless)",
+        "body": "Cualquier réplica puede atender cualquier petición",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "callout-p2",
+      "type": "callout",
+      "x": 540,
+      "y": 850,
+      "width": 780,
+      "enterAtFrame": 1338,
+      "exitAtFrame": 1427,
+      "data": {
+        "badge": "PILAR 2",
+        "title": "Observable",
+        "body": "Logs, métricas y trazas en tiempo real",
+        "accent": "violet"
+      }
+    },
+    {
+      "id": "callout-p3",
+      "type": "callout",
+      "x": 540,
+      "y": 1070,
+      "width": 780,
+      "enterAtFrame": 1372,
+      "exitAtFrame": 1427,
+      "data": {
+        "badge": "PILAR 3",
+        "title": "Automatizado",
+        "body": "CI/CD, despliegue y recuperación sin intervención",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "cat-outro",
+      "type": "cat-actor",
+      "x": 330,
+      "y": 760,
+      "enterAtFrame": 1427,
+      "exitAtFrame": 1716,
+      "data": {
+        "character": "host",
+        "pose": "celebrating",
+        "expression": "wink",
+        "facing": "right",
+        "scale": 1.08,
+        "triggers": [
+          1472,
+          1558,
+          1606
+        ]
+      }
+    },
+    {
+      "id": "prop-outro",
+      "type": "prop-2d",
+      "x": 750,
+      "y": 700,
+      "width": 390,
+      "enterAtFrame": 1427,
+      "exitAtFrame": 1716,
+      "data": {
+        "prop": "button-panel",
+        "label": "Chaos Test",
+        "counterLabel": "Nodos caídos",
+        "stateText": "APP ONLINE",
+        "accent": "emerald",
+        "triggers": [
+          1472,
+          1558
+        ]
+      }
+    },
+    {
+      "id": "callout-outro",
+      "type": "callout",
+      "x": 540,
+      "y": 1140,
+      "width": 800,
+      "enterAtFrame": 1595,
+      "exitAtFrame": 1716,
+      "data": {
+        "badge": "PRÓXIMO VIDEO",
+        "title": "Los 12 Factores (12-Factor App)",
+        "body": "Las reglas prácticas para construir software Cloud Native",
+        "accent": "cyan"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "c-hook",
+      "from": "svc-onprem",
+      "fromAnchor": "right",
+      "to": "svc-cloud-vm",
+      "toAnchor": "left",
+      "label": "Copiar",
+      "startFrame": 25,
+      "endFrame": 103,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-def-1",
+      "from": "svc-gw-def",
+      "fromAnchor": "bottom",
+      "to": "svc-rep-1",
+      "toAnchor": "top",
+      "startFrame": 165,
+      "endFrame": 355,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-def-2",
+      "from": "svc-gw-def",
+      "fromAnchor": "bottom",
+      "to": "svc-rep-2",
+      "toAnchor": "top",
+      "startFrame": 165,
+      "endFrame": 355,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-def-3",
+      "from": "svc-gw-def",
+      "fromAnchor": "bottom",
+      "to": "svc-rep-3",
+      "toAnchor": "top",
+      "startFrame": 165,
+      "endFrame": 355,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-trad",
+      "from": "svc-client-trad",
+      "fromAnchor": "bottom",
+      "to": "svc-spof",
+      "toAnchor": "top",
+      "label": "HTTP",
+      "startFrame": 375,
+      "endFrame": 430,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-k8s-code",
+      "from": "svc-k8s",
+      "fromAnchor": "bottom",
+      "to": "code-k8s",
+      "toAnchor": "top",
+      "label": "Vigila estado",
+      "startFrame": 790,
+      "endFrame": 950,
+      "color": "violet",
+      "packets": {
+        "enabled": true,
+        "speed": 1.1,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-scale-1",
+      "from": "svc-gw-scale",
+      "fromAnchor": "bottom",
+      "to": "svc-pod-1",
+      "toAnchor": "top",
+      "startFrame": 960,
+      "endFrame": 1060,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-scale-2",
+      "from": "svc-gw-scale",
+      "fromAnchor": "bottom",
+      "to": "svc-pod-2",
+      "toAnchor": "top",
+      "startFrame": 960,
+      "endFrame": 1151,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-scale-3",
+      "from": "svc-gw-scale",
+      "fromAnchor": "bottom",
+      "to": "svc-pod-3",
+      "toAnchor": "top",
+      "startFrame": 1000,
+      "endFrame": 1151,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-scale-4",
+      "from": "svc-gw-scale",
+      "fromAnchor": "bottom",
+      "to": "svc-pod-4",
+      "toAnchor": "top",
+      "startFrame": 1080,
+      "endFrame": 1151,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "svc-spof",
+      "startFrame": 430,
+      "endFrame": 517,
+      "color": "rose",
+      "badgeText": "CAÍDA TOTAL"
+    },
+    {
+      "targetId": "code-k8s",
+      "subTarget": "4",
+      "startFrame": 860,
+      "endFrame": 950,
+      "color": "cyan",
+      "badgeText": "3 RÉPLICAS"
+    }
+  ],
+  "camera": [
+    {
+      "startFrame": 370,
+      "endFrame": 517,
+      "targetId": "svc-spof",
+      "zoom": 1.06
+    },
+    {
+      "startFrame": 780,
+      "endFrame": 950,
+      "targetId": "code-k8s",
+      "zoom": 1.04
+    }
+  ]
+}

@@ -3,13 +3,17 @@ import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ACCENTS, FONT_MONO, FONT_SANS, THEME } from "../engine/theme/tokens";
 import type { NodeHighlightResult } from "../engine/timeline/state";
 import type { ServiceIconType, ServiceSceneNode } from "../engine/timeline/schema";
+import { BrandIcon, resolveSimpleIcon } from "./icons/BrandIcon";
 
 type ServiceNodeProps = {
   node: ServiceSceneNode;
   highlight: NodeHighlightResult;
 };
 
-const renderIcon = (icon: ServiceIconType, color: string) => {
+const renderIcon = (icon: ServiceIconType, color: string, useBrandColor?: boolean) => {
+  if (icon.startsWith("brand:") && resolveSimpleIcon(icon)) {
+    return <BrandIcon slug={icon} size={32} color={color} useBrandColor={useBrandColor} />;
+  }
   switch (icon) {
     case "api-gateway":
       return (
@@ -146,7 +150,7 @@ export const ServiceNode: React.FC<ServiceNodeProps> = ({ node, highlight }) => 
             opacity: pulse,
           }}
         >
-          {renderIcon(node.data.icon, palette.text)}
+          {renderIcon(node.data.icon, palette.text, node.data.useBrandColor)}
         </div>
 
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>

@@ -53,11 +53,11 @@ Usa esta referencia en lugar de abrir `src/engine/`.
 }
 ```
 
-### `service`
+### `service` (acepta iconos base o `"brand:<slug>"` de `simple-icons`)
 ```json
 {
   "id": "svc-redis", "type": "service", "x": 540, "y": 320, "width": 460, "enterAtFrame": 60,
-  "data": { "label": "Redis Cache", "subtitle": "TTL 60s", "icon": "redis", "badge": "CACHE", "accent": "rose" }
+  "data": { "label": "Git Flow", "subtitle": "main <- feature", "icon": "brand:git", "useBrandColor": true, "badge": "VCS", "accent": "amber" }
 }
 ```
 

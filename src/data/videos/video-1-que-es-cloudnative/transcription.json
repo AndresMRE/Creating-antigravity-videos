@@ -1,0 +1,962 @@
+{
+  "slug": "video-1-que-es-cloudnative",
+  "durationSec": 57.2,
+  "durationInFrames": 1716,
+  "fps": 30,
+  "words": [
+    {
+      "word": "Subir",
+      "start": 0.0,
+      "end": 0.44,
+      "startFrame": 0,
+      "endFrame": 13
+    },
+    {
+      "word": "tu",
+      "start": 0.44,
+      "end": 0.56,
+      "startFrame": 13,
+      "endFrame": 17
+    },
+    {
+      "word": "servidor",
+      "start": 0.56,
+      "end": 0.86,
+      "startFrame": 17,
+      "endFrame": 26
+    },
+    {
+      "word": "a",
+      "start": 0.86,
+      "end": 0.96,
+      "startFrame": 26,
+      "endFrame": 29
+    },
+    {
+      "word": "la",
+      "start": 0.96,
+      "end": 1.04,
+      "startFrame": 29,
+      "endFrame": 31
+    },
+    {
+      "word": "nube,",
+      "start": 1.04,
+      "end": 1.26,
+      "startFrame": 31,
+      "endFrame": 38
+    },
+    {
+      "word": "no",
+      "start": 1.54,
+      "end": 1.92,
+      "startFrame": 46,
+      "endFrame": 58
+    },
+    {
+      "word": "te",
+      "start": 1.92,
+      "end": 2.12,
+      "startFrame": 58,
+      "endFrame": 64
+    },
+    {
+      "word": "hace",
+      "start": 2.12,
+      "end": 2.26,
+      "startFrame": 64,
+      "endFrame": 68
+    },
+    {
+      "word": "Cloud",
+      "start": 2.26,
+      "end": 2.48,
+      "startFrame": 68,
+      "endFrame": 74
+    },
+    {
+      "word": "Native.",
+      "start": 2.48,
+      "end": 2.82,
+      "startFrame": 74,
+      "endFrame": 85
+    },
+    {
+      "word": "Cloud",
+      "start": 3.44,
+      "end": 3.98,
+      "startFrame": 103,
+      "endFrame": 119
+    },
+    {
+      "word": "Native",
+      "start": 3.98,
+      "end": 4.32,
+      "startFrame": 119,
+      "endFrame": 130
+    },
+    {
+      "word": "es",
+      "start": 4.32,
+      "end": 5.0,
+      "startFrame": 130,
+      "endFrame": 150
+    },
+    {
+      "word": "diseñar",
+      "start": 5.0,
+      "end": 5.42,
+      "startFrame": 150,
+      "endFrame": 163
+    },
+    {
+      "word": "software",
+      "start": 5.42,
+      "end": 5.68,
+      "startFrame": 163,
+      "endFrame": 170
+    },
+    {
+      "word": "desde",
+      "start": 5.68,
+      "end": 5.84,
+      "startFrame": 170,
+      "endFrame": 175
+    },
+    {
+      "word": "cero",
+      "start": 5.84,
+      "end": 6.16,
+      "startFrame": 175,
+      "endFrame": 185
+    },
+    {
+      "word": "para",
+      "start": 6.16,
+      "end": 6.44,
+      "startFrame": 185,
+      "endFrame": 193
+    },
+    {
+      "word": "la",
+      "start": 6.44,
+      "end": 6.58,
+      "startFrame": 193,
+      "endFrame": 197
+    },
+    {
+      "word": "nube,",
+      "start": 6.58,
+      "end": 6.88,
+      "startFrame": 197,
+      "endFrame": 206
+    },
+    {
+      "word": "asumiendo",
+      "start": 7.62,
+      "end": 8.3,
+      "startFrame": 229,
+      "endFrame": 249
+    },
+    {
+      "word": "que",
+      "start": 8.3,
+      "end": 8.44,
+      "startFrame": 249,
+      "endFrame": 253
+    },
+    {
+      "word": "todo",
+      "start": 8.44,
+      "end": 8.74,
+      "startFrame": 253,
+      "endFrame": 262
+    },
+    {
+      "word": "falla",
+      "start": 8.74,
+      "end": 9.3,
+      "startFrame": 262,
+      "endFrame": 279
+    },
+    {
+      "word": "y",
+      "start": 9.3,
+      "end": 9.64,
+      "startFrame": 279,
+      "endFrame": 289
+    },
+    {
+      "word": "escalando",
+      "start": 9.64,
+      "end": 10.04,
+      "startFrame": 289,
+      "endFrame": 301
+    },
+    {
+      "word": "automáticamente.",
+      "start": 10.04,
+      "end": 10.78,
+      "startFrame": 301,
+      "endFrame": 323
+    },
+    {
+      "word": "En",
+      "start": 11.82,
+      "end": 12.08,
+      "startFrame": 355,
+      "endFrame": 362
+    },
+    {
+      "word": "la",
+      "start": 12.08,
+      "end": 12.14,
+      "startFrame": 362,
+      "endFrame": 364
+    },
+    {
+      "word": "arquitectura",
+      "start": 12.14,
+      "end": 12.54,
+      "startFrame": 364,
+      "endFrame": 376
+    },
+    {
+      "word": "tradicional,",
+      "start": 12.54,
+      "end": 13.12,
+      "startFrame": 376,
+      "endFrame": 394
+    },
+    {
+      "word": "si",
+      "start": 13.84,
+      "end": 13.92,
+      "startFrame": 415,
+      "endFrame": 418
+    },
+    {
+      "word": "un",
+      "start": 13.92,
+      "end": 14.02,
+      "startFrame": 418,
+      "endFrame": 421
+    },
+    {
+      "word": "software",
+      "start": 14.02,
+      "end": 14.32,
+      "startFrame": 421,
+      "endFrame": 430
+    },
+    {
+      "word": "cae,",
+      "start": 14.32,
+      "end": 14.84,
+      "startFrame": 430,
+      "endFrame": 445
+    },
+    {
+      "word": "todo",
+      "start": 15.46,
+      "end": 15.74,
+      "startFrame": 464,
+      "endFrame": 472
+    },
+    {
+      "word": "se",
+      "start": 15.74,
+      "end": 15.94,
+      "startFrame": 472,
+      "endFrame": 478
+    },
+    {
+      "word": "detiene.",
+      "start": 15.94,
+      "end": 16.3,
+      "startFrame": 478,
+      "endFrame": 489
+    },
+    {
+      "word": "Es",
+      "start": 17.22,
+      "end": 17.7,
+      "startFrame": 517,
+      "endFrame": 531
+    },
+    {
+      "word": "como",
+      "start": 17.7,
+      "end": 17.92,
+      "startFrame": 531,
+      "endFrame": 538
+    },
+    {
+      "word": "cuidar",
+      "start": 17.92,
+      "end": 18.14,
+      "startFrame": 538,
+      "endFrame": 544
+    },
+    {
+      "word": "una",
+      "start": 18.14,
+      "end": 18.28,
+      "startFrame": 544,
+      "endFrame": 548
+    },
+    {
+      "word": "mascota",
+      "start": 18.28,
+      "end": 18.56,
+      "startFrame": 548,
+      "endFrame": 557
+    },
+    {
+      "word": "única,",
+      "start": 18.56,
+      "end": 18.9,
+      "startFrame": 557,
+      "endFrame": 567
+    },
+    {
+      "word": "si",
+      "start": 19.4,
+      "end": 19.56,
+      "startFrame": 582,
+      "endFrame": 587
+    },
+    {
+      "word": "se",
+      "start": 19.56,
+      "end": 19.68,
+      "startFrame": 587,
+      "endFrame": 590
+    },
+    {
+      "word": "enferma,",
+      "start": 19.68,
+      "end": 20.14,
+      "startFrame": 590,
+      "endFrame": 604
+    },
+    {
+      "word": "entras",
+      "start": 20.64,
+      "end": 20.86,
+      "startFrame": 619,
+      "endFrame": 626
+    },
+    {
+      "word": "en",
+      "start": 20.86,
+      "end": 21.06,
+      "startFrame": 626,
+      "endFrame": 632
+    },
+    {
+      "word": "pánico.",
+      "start": 21.06,
+      "end": 21.4,
+      "startFrame": 632,
+      "endFrame": 642
+    },
+    {
+      "word": "En",
+      "start": 22.62,
+      "end": 23.08,
+      "startFrame": 679,
+      "endFrame": 692
+    },
+    {
+      "word": "Cloud",
+      "start": 23.08,
+      "end": 23.28,
+      "startFrame": 692,
+      "endFrame": 698
+    },
+    {
+      "word": "Native,",
+      "start": 23.28,
+      "end": 23.62,
+      "startFrame": 698,
+      "endFrame": 709
+    },
+    {
+      "word": "tu",
+      "start": 24.16,
+      "end": 24.28,
+      "startFrame": 725,
+      "endFrame": 728
+    },
+    {
+      "word": "infraestructura",
+      "start": 24.28,
+      "end": 24.9,
+      "startFrame": 728,
+      "endFrame": 747
+    },
+    {
+      "word": "es",
+      "start": 24.9,
+      "end": 25.28,
+      "startFrame": 747,
+      "endFrame": 758
+    },
+    {
+      "word": "reemplazable,",
+      "start": 25.28,
+      "end": 25.94,
+      "startFrame": 758,
+      "endFrame": 778
+    },
+    {
+      "word": "empaquetas",
+      "start": 25.94,
+      "end": 26.94,
+      "startFrame": 778,
+      "endFrame": 808
+    },
+    {
+      "word": "servicios,",
+      "start": 26.94,
+      "end": 27.24,
+      "startFrame": 808,
+      "endFrame": 817
+    },
+    {
+      "word": "en",
+      "start": 27.42,
+      "end": 27.48,
+      "startFrame": 823,
+      "endFrame": 824
+    },
+    {
+      "word": "contenedores",
+      "start": 27.48,
+      "end": 28.0,
+      "startFrame": 824,
+      "endFrame": 840
+    },
+    {
+      "word": "y",
+      "start": 28.0,
+      "end": 28.52,
+      "startFrame": 840,
+      "endFrame": 856
+    },
+    {
+      "word": "un",
+      "start": 28.52,
+      "end": 28.76,
+      "startFrame": 856,
+      "endFrame": 863
+    },
+    {
+      "word": "orquestador",
+      "start": 28.76,
+      "end": 29.26,
+      "startFrame": 863,
+      "endFrame": 878
+    },
+    {
+      "word": "como",
+      "start": 29.26,
+      "end": 29.54,
+      "startFrame": 878,
+      "endFrame": 886
+    },
+    {
+      "word": "Kubernetes",
+      "start": 29.54,
+      "end": 30.12,
+      "startFrame": 886,
+      "endFrame": 904
+    },
+    {
+      "word": "lo",
+      "start": 30.12,
+      "end": 30.36,
+      "startFrame": 904,
+      "endFrame": 911
+    },
+    {
+      "word": "vigila.",
+      "start": 30.36,
+      "end": 30.72,
+      "startFrame": 911,
+      "endFrame": 922
+    },
+    {
+      "word": "Si",
+      "start": 31.68,
+      "end": 32.02,
+      "startFrame": 950,
+      "endFrame": 961
+    },
+    {
+      "word": "sube",
+      "start": 32.02,
+      "end": 32.24,
+      "startFrame": 961,
+      "endFrame": 967
+    },
+    {
+      "word": "el",
+      "start": 32.24,
+      "end": 32.4,
+      "startFrame": 967,
+      "endFrame": 972
+    },
+    {
+      "word": "tráfico,",
+      "start": 32.4,
+      "end": 33.02,
+      "startFrame": 972,
+      "endFrame": 991
+    },
+    {
+      "word": "crea",
+      "start": 33.38,
+      "end": 33.62,
+      "startFrame": 1001,
+      "endFrame": 1009
+    },
+    {
+      "word": "copias,",
+      "start": 33.62,
+      "end": 34.08,
+      "startFrame": 1009,
+      "endFrame": 1022
+    },
+    {
+      "word": "si",
+      "start": 34.62,
+      "end": 34.9,
+      "startFrame": 1039,
+      "endFrame": 1047
+    },
+    {
+      "word": "una",
+      "start": 34.9,
+      "end": 35.0,
+      "startFrame": 1047,
+      "endFrame": 1050
+    },
+    {
+      "word": "instancia",
+      "start": 35.0,
+      "end": 35.32,
+      "startFrame": 1050,
+      "endFrame": 1060
+    },
+    {
+      "word": "muere,",
+      "start": 35.32,
+      "end": 35.68,
+      "startFrame": 1060,
+      "endFrame": 1070
+    },
+    {
+      "word": "otra",
+      "start": 35.98,
+      "end": 36.44,
+      "startFrame": 1079,
+      "endFrame": 1093
+    },
+    {
+      "word": "la",
+      "start": 36.44,
+      "end": 36.62,
+      "startFrame": 1093,
+      "endFrame": 1099
+    },
+    {
+      "word": "reemplaza",
+      "start": 36.62,
+      "end": 36.96,
+      "startFrame": 1099,
+      "endFrame": 1109
+    },
+    {
+      "word": "en",
+      "start": 36.96,
+      "end": 37.1,
+      "startFrame": 1109,
+      "endFrame": 1113
+    },
+    {
+      "word": "segundos.",
+      "start": 37.1,
+      "end": 37.5,
+      "startFrame": 1113,
+      "endFrame": 1125
+    },
+    {
+      "word": "No",
+      "start": 38.38,
+      "end": 38.76,
+      "startFrame": 1151,
+      "endFrame": 1163
+    },
+    {
+      "word": "importa",
+      "start": 38.76,
+      "end": 39.32,
+      "startFrame": 1163,
+      "endFrame": 1180
+    },
+    {
+      "word": "dónde",
+      "start": 39.32,
+      "end": 39.78,
+      "startFrame": 1180,
+      "endFrame": 1193
+    },
+    {
+      "word": "corre",
+      "start": 39.78,
+      "end": 40.08,
+      "startFrame": 1193,
+      "endFrame": 1202
+    },
+    {
+      "word": "tu",
+      "start": 40.08,
+      "end": 40.24,
+      "startFrame": 1202,
+      "endFrame": 1207
+    },
+    {
+      "word": "código,",
+      "start": 40.24,
+      "end": 40.48,
+      "startFrame": 1207,
+      "endFrame": 1214
+    },
+    {
+      "word": "sino",
+      "start": 41.08,
+      "end": 41.4,
+      "startFrame": 1232,
+      "endFrame": 1242
+    },
+    {
+      "word": "cómo",
+      "start": 41.4,
+      "end": 42.3,
+      "startFrame": 1242,
+      "endFrame": 1269
+    },
+    {
+      "word": "lo",
+      "start": 42.3,
+      "end": 42.44,
+      "startFrame": 1269,
+      "endFrame": 1273
+    },
+    {
+      "word": "construyes,",
+      "start": 42.44,
+      "end": 42.86,
+      "startFrame": 1273,
+      "endFrame": 1286
+    },
+    {
+      "word": "sin",
+      "start": 43.52,
+      "end": 43.74,
+      "startFrame": 1306,
+      "endFrame": 1312
+    },
+    {
+      "word": "estado,",
+      "start": 43.74,
+      "end": 44.16,
+      "startFrame": 1312,
+      "endFrame": 1325
+    },
+    {
+      "word": "observable",
+      "start": 44.8,
+      "end": 45.3,
+      "startFrame": 1344,
+      "endFrame": 1359
+    },
+    {
+      "word": "y",
+      "start": 45.3,
+      "end": 45.92,
+      "startFrame": 1359,
+      "endFrame": 1378
+    },
+    {
+      "word": "automatizado.",
+      "start": 45.92,
+      "end": 46.52,
+      "startFrame": 1378,
+      "endFrame": 1396
+    },
+    {
+      "word": "Haz",
+      "start": 47.58,
+      "end": 47.88,
+      "startFrame": 1427,
+      "endFrame": 1436
+    },
+    {
+      "word": "la",
+      "start": 47.88,
+      "end": 48.06,
+      "startFrame": 1436,
+      "endFrame": 1442
+    },
+    {
+      "word": "prueba,",
+      "start": 48.06,
+      "end": 48.32,
+      "startFrame": 1442,
+      "endFrame": 1450
+    },
+    {
+      "word": "apaga",
+      "start": 49.08,
+      "end": 49.26,
+      "startFrame": 1472,
+      "endFrame": 1478
+    },
+    {
+      "word": "un",
+      "start": 49.26,
+      "end": 49.4,
+      "startFrame": 1478,
+      "endFrame": 1482
+    },
+    {
+      "word": "servidor",
+      "start": 49.4,
+      "end": 49.78,
+      "startFrame": 1482,
+      "endFrame": 1493
+    },
+    {
+      "word": "y",
+      "start": 49.78,
+      "end": 50.16,
+      "startFrame": 1493,
+      "endFrame": 1505
+    },
+    {
+      "word": "mira",
+      "start": 50.16,
+      "end": 50.32,
+      "startFrame": 1505,
+      "endFrame": 1510
+    },
+    {
+      "word": "si",
+      "start": 50.32,
+      "end": 50.48,
+      "startFrame": 1510,
+      "endFrame": 1514
+    },
+    {
+      "word": "tu",
+      "start": 50.48,
+      "end": 50.52,
+      "startFrame": 1514,
+      "endFrame": 1516
+    },
+    {
+      "word": "aplicación",
+      "start": 50.52,
+      "end": 50.9,
+      "startFrame": 1516,
+      "endFrame": 1527
+    },
+    {
+      "word": "sobrevive.",
+      "start": 50.9,
+      "end": 51.36,
+      "startFrame": 1527,
+      "endFrame": 1541
+    },
+    {
+      "word": "¿Quieres",
+      "start": 51.94,
+      "end": 52.52,
+      "startFrame": 1558,
+      "endFrame": 1576
+    },
+    {
+      "word": "aplicarlo",
+      "start": 52.52,
+      "end": 52.9,
+      "startFrame": 1576,
+      "endFrame": 1587
+    },
+    {
+      "word": "bien?",
+      "start": 52.9,
+      "end": 53.06,
+      "startFrame": 1587,
+      "endFrame": 1592
+    },
+    {
+      "word": "En",
+      "start": 53.52,
+      "end": 53.64,
+      "startFrame": 1606,
+      "endFrame": 1609
+    },
+    {
+      "word": "el",
+      "start": 53.64,
+      "end": 53.74,
+      "startFrame": 1609,
+      "endFrame": 1612
+    },
+    {
+      "word": "próximo",
+      "start": 53.74,
+      "end": 53.92,
+      "startFrame": 1612,
+      "endFrame": 1618
+    },
+    {
+      "word": "video,",
+      "start": 53.92,
+      "end": 54.34,
+      "startFrame": 1618,
+      "endFrame": 1630
+    },
+    {
+      "word": "veremos",
+      "start": 54.56,
+      "end": 55.0,
+      "startFrame": 1637,
+      "endFrame": 1650
+    },
+    {
+      "word": "los",
+      "start": 55.0,
+      "end": 55.2,
+      "startFrame": 1650,
+      "endFrame": 1656
+    },
+    {
+      "word": "12",
+      "start": 55.2,
+      "end": 55.46,
+      "startFrame": 1656,
+      "endFrame": 1664
+    },
+    {
+      "word": "factores.",
+      "start": 55.46,
+      "end": 55.9,
+      "startFrame": 1664,
+      "endFrame": 1677
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Subir tu servidor a la nube, no te hace Cloud Native.",
+      "start": 0.0,
+      "end": 2.82,
+      "startFrame": 0,
+      "endFrame": 85
+    },
+    {
+      "text": "Cloud Native es diseñar software desde cero para la nube, asumiendo que",
+      "start": 3.44,
+      "end": 8.44,
+      "startFrame": 103,
+      "endFrame": 253
+    },
+    {
+      "text": "todo falla y escalando automáticamente.",
+      "start": 8.44,
+      "end": 10.78,
+      "startFrame": 253,
+      "endFrame": 323
+    },
+    {
+      "text": "En la arquitectura tradicional, si un software cae, todo se detiene.",
+      "start": 11.82,
+      "end": 16.3,
+      "startFrame": 355,
+      "endFrame": 489
+    },
+    {
+      "text": "Es como cuidar una mascota única, si se enferma, entras en pánico.",
+      "start": 17.22,
+      "end": 21.4,
+      "startFrame": 517,
+      "endFrame": 642
+    },
+    {
+      "text": "En Cloud Native, tu infraestructura es reemplazable, empaquetas servicios, en contenedores",
+      "start": 22.62,
+      "end": 28.0,
+      "startFrame": 679,
+      "endFrame": 840
+    },
+    {
+      "text": "y un orquestador como Kubernetes lo vigila.",
+      "start": 28.0,
+      "end": 30.72,
+      "startFrame": 840,
+      "endFrame": 922
+    },
+    {
+      "text": "Si sube el tráfico, crea copias, si una instancia muere, otra la",
+      "start": 31.68,
+      "end": 36.62,
+      "startFrame": 950,
+      "endFrame": 1099
+    },
+    {
+      "text": "reemplaza en segundos.",
+      "start": 36.62,
+      "end": 37.5,
+      "startFrame": 1099,
+      "endFrame": 1125
+    },
+    {
+      "text": "No importa dónde corre tu código, sino cómo lo construyes, sin estado,",
+      "start": 38.38,
+      "end": 44.16,
+      "startFrame": 1151,
+      "endFrame": 1325
+    },
+    {
+      "text": "observable y automatizado.",
+      "start": 44.8,
+      "end": 46.52,
+      "startFrame": 1344,
+      "endFrame": 1396
+    },
+    {
+      "text": "Haz la prueba, apaga un servidor y mira si tu aplicación sobrevive.",
+      "start": 47.58,
+      "end": 51.36,
+      "startFrame": 1427,
+      "endFrame": 1541
+    },
+    {
+      "text": "¿Quieres aplicarlo bien?",
+      "start": 51.94,
+      "end": 53.06,
+      "startFrame": 1558,
+      "endFrame": 1592
+    },
+    {
+      "text": "En el próximo video, veremos los 12 factores.",
+      "start": 53.52,
+      "end": 55.9,
+      "startFrame": 1606,
+      "endFrame": 1677
+    }
+  ]
+}

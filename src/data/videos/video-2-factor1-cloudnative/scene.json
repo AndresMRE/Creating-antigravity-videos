@@ -1,0 +1,897 @@
+{
+  "id": "video-2-factor1-cloudnative",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1561,
+  "audio": {
+    "voiceSrc": "videos/video-2-factor1-cloudnative/input/cloudnative-fator-1.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.12,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.25
+      },
+      {
+        "frame": 102,
+        "sound": "bleep",
+        "volume": 0.24
+      },
+      {
+        "frame": 150,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 240,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 350,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 540,
+        "sound": "golpe",
+        "volume": 0.24
+      },
+      {
+        "frame": 660,
+        "sound": "whoosh2",
+        "volume": 0.22
+      },
+      {
+        "frame": 795,
+        "sound": "cristal",
+        "volume": 0.22
+      },
+      {
+        "frame": 860,
+        "sound": "pop2",
+        "volume": 0.22
+      },
+      {
+        "frame": 1098,
+        "sound": "click",
+        "volume": 0.22
+      },
+      {
+        "frame": 1242,
+        "sound": "ok",
+        "volume": 0.24
+      },
+      {
+        "frame": 1295,
+        "sound": "whoosh3",
+        "volume": 0.22
+      },
+      {
+        "frame": 1485,
+        "sound": "tech_chime",
+        "volume": 0.25
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "Cloud Native",
+    "Factor 1",
+    "código base",
+    "despliegues",
+    "bugs",
+    "franquicia",
+    "Git",
+    "repositorio",
+    "staging",
+    "producción",
+    "configuración",
+    "commit"
+  ],
+  "captions": [
+    {
+      "text": "¿Tenés un repo para",
+      "startFrame": 0,
+      "endFrame": 37,
+      "variant": "hero",
+      "accent": "cyan"
+    },
+    {
+      "text": "pruebas?",
+      "startFrame": 38,
+      "endFrame": 55,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "¿Y otro para producción?",
+      "startFrame": 56,
+      "endFrame": 101,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Error",
+      "startFrame": 102,
+      "endFrame": 144,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "El factor 1 de",
+      "startFrame": 145,
+      "endFrame": 169,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Cloud Native es claro",
+      "startFrame": 170,
+      "endFrame": 236,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Un solo código base",
+      "startFrame": 237,
+      "endFrame": 288,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "múltiples despliegues",
+      "startFrame": 289,
+      "endFrame": 346,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si duplicás el proyecto",
+      "startFrame": 347,
+      "endFrame": 382,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "por cada entorno",
+      "startFrame": 383,
+      "endFrame": 436,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "los bugs aparecen solos",
+      "startFrame": 437,
+      "endFrame": 501,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Lo que funciona en",
+      "startFrame": 502,
+      "endFrame": 528,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu PC falla en",
+      "startFrame": 529,
+      "endFrame": 563,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "la nube",
+      "startFrame": 564,
+      "endFrame": 585,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "porque el código ya",
+      "startFrame": 586,
+      "endFrame": 618,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "no es idéntico",
+      "startFrame": 619,
+      "endFrame": 664,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Piénsalo como una franquicia",
+      "startFrame": 665,
+      "endFrame": 699,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "café",
+      "startFrame": 700,
+      "endFrame": 727,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "la receta es una",
+      "startFrame": 728,
+      "endFrame": 751,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "sola",
+      "startFrame": 752,
+      "endFrame": 780,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "pero se prepara igual",
+      "startFrame": 781,
+      "endFrame": 817,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en cada sucursal",
+      "startFrame": 818,
+      "endFrame": 859,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En Git",
+      "startFrame": 860,
+      "endFrame": 895,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu aplicación vive en",
+      "startFrame": 896,
+      "endFrame": 928,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "un único repositorio",
+      "startFrame": 929,
+      "endFrame": 974,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Para llevarla a desarrollo",
+      "startFrame": 975,
+      "endFrame": 1025,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "staging o producción",
+      "startFrame": 1026,
+      "endFrame": 1097,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "¿Solo cambias la configuración",
+      "startFrame": 1098,
+      "endFrame": 1143,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "externa o el commit",
+      "startFrame": 1144,
+      "endFrame": 1194,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "que despliegas?",
+      "startFrame": 1195,
+      "endFrame": 1241,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Nunca el código base",
+      "startFrame": 1242,
+      "endFrame": 1294,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Revisá tu repo hoy",
+      "startFrame": 1295,
+      "endFrame": 1344,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si tenés copia por",
+      "startFrame": 1345,
+      "endFrame": 1372,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "entorno",
+      "startFrame": 1373,
+      "endFrame": 1404,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "unifícalas en uno solo",
+      "startFrame": 1405,
+      "endFrame": 1446,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y controla todo con",
+      "startFrame": 1447,
+      "endFrame": 1492,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Git",
+      "startFrame": 1493,
+      "endFrame": 1511,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "svc-repo-test",
+      "type": "service",
+      "x": 290,
+      "y": 520,
+      "width": 400,
+      "enterAtFrame": 5,
+      "exitAtFrame": 135,
+      "data": {
+        "label": "repo-pruebas",
+        "subtitle": "Copia QA / Testing",
+        "icon": "client",
+        "badge": "REPO A",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-repo-prod",
+      "type": "service",
+      "x": 790,
+      "y": 520,
+      "width": 400,
+      "enterAtFrame": 48,
+      "exitAtFrame": 135,
+      "data": {
+        "label": "repo-prod",
+        "subtitle": "Copia Producción",
+        "icon": "cloud",
+        "badge": "REPO B",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-hook",
+      "type": "callout",
+      "x": 540,
+      "y": 860,
+      "width": 780,
+      "enterAtFrame": 100,
+      "exitAtFrame": 135,
+      "data": {
+        "title": "ANTI-PATRÓN",
+        "body": "❌ Duplicar repositorios por entorno rompe la consistencia",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-f1",
+      "type": "callout",
+      "x": 540,
+      "y": 280,
+      "width": 780,
+      "enterAtFrame": 140,
+      "exitAtFrame": 345,
+      "data": {
+        "title": "12-FACTOR #1",
+        "body": "CODEBASE: 1 solo código base → múltiples despliegues",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-master",
+      "type": "service",
+      "x": 540,
+      "y": 520,
+      "width": 460,
+      "enterAtFrame": 150,
+      "exitAtFrame": 345,
+      "data": {
+        "label": "mi-app (Git)",
+        "subtitle": "Única fuente de verdad",
+        "icon": "microservice",
+        "badge": "1 REPO",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-dev",
+      "type": "service",
+      "x": 210,
+      "y": 960,
+      "width": 280,
+      "enterAtFrame": 235,
+      "exitAtFrame": 345,
+      "data": {
+        "label": "Dev",
+        "subtitle": "Local / Feature",
+        "icon": "client",
+        "badge": "DEPLOY 1",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-stg",
+      "type": "service",
+      "x": 540,
+      "y": 960,
+      "width": 280,
+      "enterAtFrame": 255,
+      "exitAtFrame": 345,
+      "data": {
+        "label": "Staging",
+        "subtitle": "Pre-prod QA",
+        "icon": "api-gateway",
+        "badge": "DEPLOY 2",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-prd",
+      "type": "service",
+      "x": 870,
+      "y": 960,
+      "width": 280,
+      "enterAtFrame": 275,
+      "exitAtFrame": 345,
+      "data": {
+        "label": "Prod",
+        "subtitle": "Nube / Users",
+        "icon": "cloud",
+        "badge": "DEPLOY 3",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-local",
+      "type": "service",
+      "x": 290,
+      "y": 420,
+      "width": 400,
+      "enterAtFrame": 350,
+      "exitAtFrame": 658,
+      "data": {
+        "label": "Tu PC (Local)",
+        "subtitle": "commit a1b2c3 · OK",
+        "icon": "client",
+        "badge": "FUNCIONA",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-cloud-bug",
+      "type": "service",
+      "x": 790,
+      "y": 420,
+      "width": 400,
+      "enterAtFrame": 375,
+      "exitAtFrame": 658,
+      "data": {
+        "label": "Nube (Prod)",
+        "subtitle": "commit f9e8d7 · FAIL",
+        "icon": "cloud",
+        "badge": "FALLA",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "code-drift",
+      "type": "code-block",
+      "x": 540,
+      "y": 820,
+      "width": 860,
+      "enterAtFrame": 420,
+      "exitAtFrame": 658,
+      "data": {
+        "filename": "diff-entornos.bash",
+        "language": "bash",
+        "code": "# Local PC (repo-dev)\ngit rev-parse --short HEAD  # a1b2c3\n\n# Nube Prod (repo-prod copiado)\ngit rev-parse --short HEAD  # f9e8d7 (hotfix manual)\n# ❌ Código divergente = bugs ocultos"
+      }
+    },
+    {
+      "id": "callout-drift",
+      "type": "callout",
+      "x": 540,
+      "y": 1190,
+      "width": 820,
+      "enterAtFrame": 530,
+      "exitAtFrame": 658,
+      "data": {
+        "title": "ERROR DE ENTORNO",
+        "body": "⚠️ Lo que funciona en tu PC falla en la nube",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "cat-host",
+      "type": "cat-actor",
+      "x": 340,
+      "y": 640,
+      "enterAtFrame": 660,
+      "exitAtFrame": 855,
+      "data": {
+        "character": "host",
+        "pose": "explaining",
+        "expression": "happy",
+        "facing": "right",
+        "scale": 1.05,
+        "triggers": [
+          720,
+          795
+        ]
+      }
+    },
+    {
+      "id": "prop-receta",
+      "type": "prop-2d",
+      "x": 740,
+      "y": 620,
+      "width": 380,
+      "enterAtFrame": 665,
+      "exitAtFrame": 855,
+      "data": {
+        "prop": "parcel-box",
+        "label": "Receta Única",
+        "counterLabel": "Sucursales",
+        "stateText": "ESTÁNDAR 1:1",
+        "accent": "amber",
+        "triggers": [
+          740,
+          790,
+          825
+        ]
+      }
+    },
+    {
+      "id": "svc-suc-1",
+      "type": "service",
+      "x": 210,
+      "y": 1060,
+      "width": 280,
+      "enterAtFrame": 760,
+      "exitAtFrame": 855,
+      "data": {
+        "label": "Sucursal A",
+        "subtitle": "Misma receta",
+        "icon": "microservice",
+        "badge": "100%",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-suc-2",
+      "type": "service",
+      "x": 540,
+      "y": 1060,
+      "width": 280,
+      "enterAtFrame": 780,
+      "exitAtFrame": 855,
+      "data": {
+        "label": "Sucursal B",
+        "subtitle": "Misma receta",
+        "icon": "microservice",
+        "badge": "100%",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-suc-3",
+      "type": "service",
+      "x": 870,
+      "y": 1060,
+      "width": 280,
+      "enterAtFrame": 800,
+      "exitAtFrame": 855,
+      "data": {
+        "label": "Sucursal C",
+        "subtitle": "Misma receta",
+        "icon": "microservice",
+        "badge": "100%",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-git-one",
+      "type": "service",
+      "x": 540,
+      "y": 330,
+      "width": 480,
+      "enterAtFrame": 860,
+      "exitAtFrame": 1280,
+      "data": {
+        "label": "github.com/org/mi-app",
+        "subtitle": "Único repositorio Git",
+        "icon": "microservice",
+        "badge": "SINGLE REPO",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-env-dev",
+      "type": "service",
+      "x": 210,
+      "y": 640,
+      "width": 280,
+      "enterAtFrame": 970,
+      "exitAtFrame": 1280,
+      "data": {
+        "label": "Dev",
+        "subtitle": "branch: main",
+        "icon": "client",
+        "badge": "DEV",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-env-stg",
+      "type": "service",
+      "x": 540,
+      "y": 640,
+      "width": 280,
+      "enterAtFrame": 990,
+      "exitAtFrame": 1280,
+      "data": {
+        "label": "Staging",
+        "subtitle": "commit: 8f2d1a",
+        "icon": "api-gateway",
+        "badge": "STG",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-env-prd",
+      "type": "service",
+      "x": 870,
+      "y": 640,
+      "width": 280,
+      "enterAtFrame": 1010,
+      "exitAtFrame": 1280,
+      "data": {
+        "label": "Prod",
+        "subtitle": "tag: v1.4.2",
+        "icon": "cloud",
+        "badge": "PROD",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "code-deploy",
+      "type": "code-block",
+      "x": 540,
+      "y": 1010,
+      "width": 860,
+      "enterAtFrame": 1085,
+      "exitAtFrame": 1280,
+      "data": {
+        "filename": "deploy.yaml",
+        "language": "yaml",
+        "code": "deploy:\n  repo: github.com/org/mi-app\n  commit: v1.4.2\n  env:\n    APP_ENV: production\n    DATABASE_URL: ${PROD_DB_SECRET}"
+      }
+    },
+    {
+      "id": "callout-rule",
+      "type": "callout",
+      "x": 540,
+      "y": 1290,
+      "width": 820,
+      "enterAtFrame": 1235,
+      "exitAtFrame": 1280,
+      "data": {
+        "title": "REGLA DE ORO",
+        "body": "✅ Mismo código base · Distinta config externa",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-final",
+      "type": "service",
+      "x": 540,
+      "y": 540,
+      "width": 540,
+      "enterAtFrame": 1290,
+      "exitAtFrame": 1561,
+      "data": {
+        "label": "1 Repo Git → N Entornos",
+        "subtitle": "Dev · Staging · Producción",
+        "icon": "cloud",
+        "badge": "FACTOR 1 OK",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-cta",
+      "type": "callout",
+      "x": 540,
+      "y": 900,
+      "width": 820,
+      "enterAtFrame": 1345,
+      "exitAtFrame": 1561,
+      "data": {
+        "title": "ACCIÓN INMEDIATA",
+        "body": "🚀 Unifica copias por entorno en un solo repo Git",
+        "accent": "emerald"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-f1-dev",
+      "from": "svc-master",
+      "fromAnchor": "bottom",
+      "to": "svc-dev",
+      "toAnchor": "top",
+      "label": "Dev",
+      "startFrame": 245,
+      "endFrame": 345,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-f1-stg",
+      "from": "svc-master",
+      "fromAnchor": "bottom",
+      "to": "svc-stg",
+      "toAnchor": "top",
+      "label": "Staging",
+      "startFrame": 260,
+      "endFrame": 345,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-f1-prd",
+      "from": "svc-master",
+      "fromAnchor": "bottom",
+      "to": "svc-prd",
+      "toAnchor": "top",
+      "label": "Prod",
+      "startFrame": 275,
+      "endFrame": 345,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-git-dev",
+      "from": "svc-git-one",
+      "fromAnchor": "bottom",
+      "to": "svc-env-dev",
+      "toAnchor": "top",
+      "label": "main",
+      "startFrame": 975,
+      "endFrame": 1280,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-git-stg",
+      "from": "svc-git-one",
+      "fromAnchor": "bottom",
+      "to": "svc-env-stg",
+      "toAnchor": "top",
+      "label": "8f2d1a",
+      "startFrame": 995,
+      "endFrame": 1280,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-git-prd",
+      "from": "svc-git-one",
+      "fromAnchor": "bottom",
+      "to": "svc-env-prd",
+      "toAnchor": "top",
+      "label": "v1.4.2",
+      "startFrame": 1015,
+      "endFrame": 1280,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "code-drift",
+      "subTarget": "5",
+      "startFrame": 500,
+      "endFrame": 655,
+      "color": "rose",
+      "dimOthers": true,
+      "badgeText": "DIVERGE"
+    },
+    {
+      "targetId": "code-deploy",
+      "subTarget": "5-6",
+      "startFrame": 1095,
+      "endFrame": 1165,
+      "color": "cyan",
+      "dimOthers": true,
+      "badgeText": "CONFIG"
+    },
+    {
+      "targetId": "code-deploy",
+      "subTarget": "3",
+      "startFrame": 1165,
+      "endFrame": 1235,
+      "color": "emerald",
+      "dimOthers": true,
+      "badgeText": "COMMIT"
+    }
+  ],
+  "camera": [
+    {
+      "startFrame": 0,
+      "endFrame": 135,
+      "zoom": 1.03
+    },
+    {
+      "startFrame": 420,
+      "endFrame": 658,
+      "targetId": "code-drift",
+      "zoom": 1.05
+    },
+    {
+      "startFrame": 1085,
+      "endFrame": 1280,
+      "targetId": "code-deploy",
+      "zoom": 1.04
+    }
+  ]
+}

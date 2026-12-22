@@ -34,7 +34,7 @@ Redacta un guion fluido pensado para leer en voz alta (95–130 palabras) eligie
 ## Fase 3 · Transcripción Local y Planning con Equilibrio Visual (Gate)
 1. Ejecuta `npm run transcribir -- <slug>`.
 2. Lee **`INDICE.md`** y aplica la **regla de equilibrio 70/30**:
-   - **70–80% Ingeniería:** diagramas, tablas SQL, conectores y código (`DbTableNode`, `ServiceNode`, `AnimatedConnector`, `CodeBlockOverlay`).
+   - **70–80% Ingeniería:** diagramas, tablas SQL, conectores y código (`DbTableNode`, `ServiceNode`, `AnimatedConnector`, `CodeBlockOverlay`). Siempre que el guion nombre una herramienta o marca tech (Git, AWS, Google Cloud, Docker, Kubernetes, PostgreSQL, Redis, OpenAI...), usa su icono `"brand:<slug>"` en `ServiceNode` o `CalloutBadge` para identificación visual inmediata.
    - **20–30% Escenarios 2D Vivos (solo cuando haya analogías físicas):** usa `cat-actor` (avatar `host` o personajes del catálogo) + `prop-2d` únicamente si la analogía cotidiana gana claridad al verse animada (máximo 1–2 tramos cortos por short).
 3. Presenta el **Planning por segundos** y **espera confirmación** del usuario antes de escribir `scene.json`.
 

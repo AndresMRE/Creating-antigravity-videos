@@ -25,7 +25,8 @@ export type ServiceIconType =
   | "s3"
   | "llm-agent"
   | "client"
-  | "cloud";
+  | "cloud"
+  | `brand:${string}`;
 
 export type ServiceNodeData = {
   label: string;
@@ -34,6 +35,7 @@ export type ServiceNodeData = {
   badge?: string;
   status?: "active" | "idle" | "warning";
   accent?: AccentName;
+  useBrandColor?: boolean;
 };
 
 export type CodeLanguage = "sql" | "typescript" | "json" | "yaml" | "bash";
@@ -53,6 +55,8 @@ export type CalloutData = {
   body?: string;
   badge?: string;
   accent?: AccentName;
+  icon?: `brand:${string}`;
+  useBrandColor?: boolean;
 };
 
 export type CatActorData = {

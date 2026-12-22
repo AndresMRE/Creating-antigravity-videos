@@ -1,0 +1,948 @@
+{
+  "slug": "video-2-factor1-cloudnative",
+  "durationSec": 52.04,
+  "durationInFrames": 1561,
+  "fps": 30,
+  "words": [
+    {
+      "word": "¿Tenés",
+      "start": 0.0,
+      "end": 0.48,
+      "startFrame": 0,
+      "endFrame": 14
+    },
+    {
+      "word": "un",
+      "start": 0.48,
+      "end": 0.76,
+      "startFrame": 14,
+      "endFrame": 23
+    },
+    {
+      "word": "repo",
+      "start": 0.76,
+      "end": 1.02,
+      "startFrame": 23,
+      "endFrame": 31
+    },
+    {
+      "word": "para",
+      "start": 1.02,
+      "end": 1.26,
+      "startFrame": 31,
+      "endFrame": 38
+    },
+    {
+      "word": "pruebas?",
+      "start": 1.26,
+      "end": 1.54,
+      "startFrame": 38,
+      "endFrame": 46
+    },
+    {
+      "word": "¿Y",
+      "start": 1.88,
+      "end": 1.96,
+      "startFrame": 56,
+      "endFrame": 59
+    },
+    {
+      "word": "otro",
+      "start": 1.96,
+      "end": 2.1,
+      "startFrame": 59,
+      "endFrame": 63
+    },
+    {
+      "word": "para",
+      "start": 2.1,
+      "end": 2.26,
+      "startFrame": 63,
+      "endFrame": 68
+    },
+    {
+      "word": "producción?",
+      "start": 2.26,
+      "end": 2.58,
+      "startFrame": 68,
+      "endFrame": 77
+    },
+    {
+      "word": "Error.",
+      "start": 3.4,
+      "end": 4.02,
+      "startFrame": 102,
+      "endFrame": 121
+    },
+    {
+      "word": "El",
+      "start": 4.82,
+      "end": 5.04,
+      "startFrame": 145,
+      "endFrame": 151
+    },
+    {
+      "word": "factor",
+      "start": 5.04,
+      "end": 5.28,
+      "startFrame": 151,
+      "endFrame": 158
+    },
+    {
+      "word": "1",
+      "start": 5.28,
+      "end": 5.52,
+      "startFrame": 158,
+      "endFrame": 166
+    },
+    {
+      "word": "de",
+      "start": 5.52,
+      "end": 5.66,
+      "startFrame": 166,
+      "endFrame": 170
+    },
+    {
+      "word": "Cloud",
+      "start": 5.66,
+      "end": 5.84,
+      "startFrame": 170,
+      "endFrame": 175
+    },
+    {
+      "word": "Native",
+      "start": 5.84,
+      "end": 6.38,
+      "startFrame": 175,
+      "endFrame": 191
+    },
+    {
+      "word": "es",
+      "start": 6.38,
+      "end": 6.7,
+      "startFrame": 191,
+      "endFrame": 201
+    },
+    {
+      "word": "claro.",
+      "start": 6.7,
+      "end": 7.1,
+      "startFrame": 201,
+      "endFrame": 213
+    },
+    {
+      "word": "Un",
+      "start": 7.9,
+      "end": 8.1,
+      "startFrame": 237,
+      "endFrame": 243
+    },
+    {
+      "word": "solo",
+      "start": 8.1,
+      "end": 8.36,
+      "startFrame": 243,
+      "endFrame": 251
+    },
+    {
+      "word": "código",
+      "start": 8.36,
+      "end": 8.62,
+      "startFrame": 251,
+      "endFrame": 259
+    },
+    {
+      "word": "base,",
+      "start": 8.62,
+      "end": 8.98,
+      "startFrame": 259,
+      "endFrame": 269
+    },
+    {
+      "word": "múltiples",
+      "start": 9.62,
+      "end": 10.22,
+      "startFrame": 289,
+      "endFrame": 307
+    },
+    {
+      "word": "despliegues.",
+      "start": 10.22,
+      "end": 10.96,
+      "startFrame": 307,
+      "endFrame": 329
+    },
+    {
+      "word": "Si",
+      "start": 11.58,
+      "end": 11.84,
+      "startFrame": 347,
+      "endFrame": 355
+    },
+    {
+      "word": "duplicás",
+      "start": 11.84,
+      "end": 12.28,
+      "startFrame": 355,
+      "endFrame": 368
+    },
+    {
+      "word": "el",
+      "start": 12.28,
+      "end": 12.42,
+      "startFrame": 368,
+      "endFrame": 373
+    },
+    {
+      "word": "proyecto",
+      "start": 12.42,
+      "end": 12.76,
+      "startFrame": 373,
+      "endFrame": 383
+    },
+    {
+      "word": "por",
+      "start": 12.76,
+      "end": 13.24,
+      "startFrame": 383,
+      "endFrame": 397
+    },
+    {
+      "word": "cada",
+      "start": 13.24,
+      "end": 13.54,
+      "startFrame": 397,
+      "endFrame": 406
+    },
+    {
+      "word": "entorno,",
+      "start": 13.54,
+      "end": 13.98,
+      "startFrame": 406,
+      "endFrame": 419
+    },
+    {
+      "word": "los",
+      "start": 14.56,
+      "end": 14.68,
+      "startFrame": 437,
+      "endFrame": 440
+    },
+    {
+      "word": "bugs",
+      "start": 14.68,
+      "end": 15.28,
+      "startFrame": 440,
+      "endFrame": 458
+    },
+    {
+      "word": "aparecen",
+      "start": 15.28,
+      "end": 15.68,
+      "startFrame": 458,
+      "endFrame": 470
+    },
+    {
+      "word": "solos.",
+      "start": 15.68,
+      "end": 16.06,
+      "startFrame": 470,
+      "endFrame": 482
+    },
+    {
+      "word": "Lo",
+      "start": 16.74,
+      "end": 17.0,
+      "startFrame": 502,
+      "endFrame": 510
+    },
+    {
+      "word": "que",
+      "start": 17.0,
+      "end": 17.12,
+      "startFrame": 510,
+      "endFrame": 514
+    },
+    {
+      "word": "funciona",
+      "start": 17.12,
+      "end": 17.46,
+      "startFrame": 514,
+      "endFrame": 524
+    },
+    {
+      "word": "en",
+      "start": 17.46,
+      "end": 17.62,
+      "startFrame": 524,
+      "endFrame": 529
+    },
+    {
+      "word": "tu",
+      "start": 17.62,
+      "end": 17.7,
+      "startFrame": 529,
+      "endFrame": 531
+    },
+    {
+      "word": "PC",
+      "start": 17.7,
+      "end": 17.98,
+      "startFrame": 531,
+      "endFrame": 539
+    },
+    {
+      "word": "falla",
+      "start": 17.98,
+      "end": 18.64,
+      "startFrame": 539,
+      "endFrame": 559
+    },
+    {
+      "word": "en",
+      "start": 18.64,
+      "end": 18.8,
+      "startFrame": 559,
+      "endFrame": 564
+    },
+    {
+      "word": "la",
+      "start": 18.8,
+      "end": 18.86,
+      "startFrame": 564,
+      "endFrame": 566
+    },
+    {
+      "word": "nube,",
+      "start": 18.86,
+      "end": 19.02,
+      "startFrame": 566,
+      "endFrame": 571
+    },
+    {
+      "word": "porque",
+      "start": 19.52,
+      "end": 19.94,
+      "startFrame": 586,
+      "endFrame": 598
+    },
+    {
+      "word": "el",
+      "start": 19.94,
+      "end": 20.1,
+      "startFrame": 598,
+      "endFrame": 603
+    },
+    {
+      "word": "código",
+      "start": 20.1,
+      "end": 20.3,
+      "startFrame": 603,
+      "endFrame": 609
+    },
+    {
+      "word": "ya",
+      "start": 20.3,
+      "end": 20.64,
+      "startFrame": 609,
+      "endFrame": 619
+    },
+    {
+      "word": "no",
+      "start": 20.64,
+      "end": 20.78,
+      "startFrame": 619,
+      "endFrame": 623
+    },
+    {
+      "word": "es",
+      "start": 20.78,
+      "end": 20.86,
+      "startFrame": 623,
+      "endFrame": 626
+    },
+    {
+      "word": "idéntico.",
+      "start": 20.86,
+      "end": 21.3,
+      "startFrame": 626,
+      "endFrame": 639
+    },
+    {
+      "word": "Piénsalo",
+      "start": 22.18,
+      "end": 22.7,
+      "startFrame": 665,
+      "endFrame": 681
+    },
+    {
+      "word": "como",
+      "start": 22.7,
+      "end": 22.86,
+      "startFrame": 681,
+      "endFrame": 686
+    },
+    {
+      "word": "una",
+      "start": 22.86,
+      "end": 22.98,
+      "startFrame": 686,
+      "endFrame": 689
+    },
+    {
+      "word": "franquicia",
+      "start": 22.98,
+      "end": 23.32,
+      "startFrame": 689,
+      "endFrame": 700
+    },
+    {
+      "word": "café,",
+      "start": 23.32,
+      "end": 23.64,
+      "startFrame": 700,
+      "endFrame": 709
+    },
+    {
+      "word": "la",
+      "start": 24.28,
+      "end": 24.44,
+      "startFrame": 728,
+      "endFrame": 733
+    },
+    {
+      "word": "receta",
+      "start": 24.44,
+      "end": 24.84,
+      "startFrame": 733,
+      "endFrame": 745
+    },
+    {
+      "word": "es",
+      "start": 24.84,
+      "end": 24.94,
+      "startFrame": 745,
+      "endFrame": 748
+    },
+    {
+      "word": "una",
+      "start": 24.94,
+      "end": 25.06,
+      "startFrame": 748,
+      "endFrame": 752
+    },
+    {
+      "word": "sola,",
+      "start": 25.06,
+      "end": 25.36,
+      "startFrame": 752,
+      "endFrame": 761
+    },
+    {
+      "word": "pero",
+      "start": 26.04,
+      "end": 26.36,
+      "startFrame": 781,
+      "endFrame": 791
+    },
+    {
+      "word": "se",
+      "start": 26.36,
+      "end": 26.56,
+      "startFrame": 791,
+      "endFrame": 797
+    },
+    {
+      "word": "prepara",
+      "start": 26.56,
+      "end": 27.04,
+      "startFrame": 797,
+      "endFrame": 811
+    },
+    {
+      "word": "igual",
+      "start": 27.04,
+      "end": 27.28,
+      "startFrame": 811,
+      "endFrame": 818
+    },
+    {
+      "word": "en",
+      "start": 27.28,
+      "end": 27.46,
+      "startFrame": 818,
+      "endFrame": 824
+    },
+    {
+      "word": "cada",
+      "start": 27.46,
+      "end": 27.6,
+      "startFrame": 824,
+      "endFrame": 828
+    },
+    {
+      "word": "sucursal.",
+      "start": 27.6,
+      "end": 28.08,
+      "startFrame": 828,
+      "endFrame": 842
+    },
+    {
+      "word": "En",
+      "start": 28.68,
+      "end": 29.24,
+      "startFrame": 860,
+      "endFrame": 877
+    },
+    {
+      "word": "Git,",
+      "start": 29.24,
+      "end": 29.46,
+      "startFrame": 877,
+      "endFrame": 884
+    },
+    {
+      "word": "tu",
+      "start": 29.86,
+      "end": 30.02,
+      "startFrame": 896,
+      "endFrame": 901
+    },
+    {
+      "word": "aplicación",
+      "start": 30.02,
+      "end": 30.46,
+      "startFrame": 901,
+      "endFrame": 914
+    },
+    {
+      "word": "vive",
+      "start": 30.46,
+      "end": 30.76,
+      "startFrame": 914,
+      "endFrame": 923
+    },
+    {
+      "word": "en",
+      "start": 30.76,
+      "end": 30.98,
+      "startFrame": 923,
+      "endFrame": 929
+    },
+    {
+      "word": "un",
+      "start": 30.98,
+      "end": 31.08,
+      "startFrame": 929,
+      "endFrame": 932
+    },
+    {
+      "word": "único",
+      "start": 31.08,
+      "end": 31.32,
+      "startFrame": 932,
+      "endFrame": 940
+    },
+    {
+      "word": "repositorio.",
+      "start": 31.32,
+      "end": 32.0,
+      "startFrame": 940,
+      "endFrame": 960
+    },
+    {
+      "word": "Para",
+      "start": 32.5,
+      "end": 32.82,
+      "startFrame": 975,
+      "endFrame": 985
+    },
+    {
+      "word": "llevarla",
+      "start": 32.82,
+      "end": 33.22,
+      "startFrame": 985,
+      "endFrame": 997
+    },
+    {
+      "word": "a",
+      "start": 33.22,
+      "end": 33.42,
+      "startFrame": 997,
+      "endFrame": 1003
+    },
+    {
+      "word": "desarrollo,",
+      "start": 33.42,
+      "end": 33.82,
+      "startFrame": 1003,
+      "endFrame": 1015
+    },
+    {
+      "word": "staging",
+      "start": 34.2,
+      "end": 34.6,
+      "startFrame": 1026,
+      "endFrame": 1038
+    },
+    {
+      "word": "o",
+      "start": 34.6,
+      "end": 35.16,
+      "startFrame": 1038,
+      "endFrame": 1055
+    },
+    {
+      "word": "producción.",
+      "start": 35.16,
+      "end": 35.64,
+      "startFrame": 1055,
+      "endFrame": 1069
+    },
+    {
+      "word": "¿Solo",
+      "start": 36.6,
+      "end": 37.0,
+      "startFrame": 1098,
+      "endFrame": 1110
+    },
+    {
+      "word": "cambias",
+      "start": 37.0,
+      "end": 37.36,
+      "startFrame": 1110,
+      "endFrame": 1121
+    },
+    {
+      "word": "la",
+      "start": 37.36,
+      "end": 37.48,
+      "startFrame": 1121,
+      "endFrame": 1124
+    },
+    {
+      "word": "configuración",
+      "start": 37.48,
+      "end": 38.14,
+      "startFrame": 1124,
+      "endFrame": 1144
+    },
+    {
+      "word": "externa",
+      "start": 38.14,
+      "end": 38.9,
+      "startFrame": 1144,
+      "endFrame": 1167
+    },
+    {
+      "word": "o",
+      "start": 38.9,
+      "end": 39.36,
+      "startFrame": 1167,
+      "endFrame": 1181
+    },
+    {
+      "word": "el",
+      "start": 39.36,
+      "end": 39.5,
+      "startFrame": 1181,
+      "endFrame": 1185
+    },
+    {
+      "word": "commit",
+      "start": 39.5,
+      "end": 39.82,
+      "startFrame": 1185,
+      "endFrame": 1195
+    },
+    {
+      "word": "que",
+      "start": 39.82,
+      "end": 40.1,
+      "startFrame": 1195,
+      "endFrame": 1203
+    },
+    {
+      "word": "despliegas?",
+      "start": 40.1,
+      "end": 40.6,
+      "startFrame": 1203,
+      "endFrame": 1218
+    },
+    {
+      "word": "Nunca",
+      "start": 41.4,
+      "end": 41.7,
+      "startFrame": 1242,
+      "endFrame": 1251
+    },
+    {
+      "word": "el",
+      "start": 41.7,
+      "end": 41.8,
+      "startFrame": 1251,
+      "endFrame": 1254
+    },
+    {
+      "word": "código",
+      "start": 41.8,
+      "end": 41.94,
+      "startFrame": 1254,
+      "endFrame": 1258
+    },
+    {
+      "word": "base.",
+      "start": 41.94,
+      "end": 42.26,
+      "startFrame": 1258,
+      "endFrame": 1268
+    },
+    {
+      "word": "Revisá",
+      "start": 43.16,
+      "end": 43.6,
+      "startFrame": 1295,
+      "endFrame": 1308
+    },
+    {
+      "word": "tu",
+      "start": 43.6,
+      "end": 43.7,
+      "startFrame": 1308,
+      "endFrame": 1311
+    },
+    {
+      "word": "repo",
+      "start": 43.7,
+      "end": 43.94,
+      "startFrame": 1311,
+      "endFrame": 1318
+    },
+    {
+      "word": "hoy.",
+      "start": 43.94,
+      "end": 44.18,
+      "startFrame": 1318,
+      "endFrame": 1325
+    },
+    {
+      "word": "Si",
+      "start": 44.84,
+      "end": 45.0,
+      "startFrame": 1345,
+      "endFrame": 1350
+    },
+    {
+      "word": "tenés",
+      "start": 45.0,
+      "end": 45.22,
+      "startFrame": 1350,
+      "endFrame": 1357
+    },
+    {
+      "word": "copia",
+      "start": 45.22,
+      "end": 45.62,
+      "startFrame": 1357,
+      "endFrame": 1369
+    },
+    {
+      "word": "por",
+      "start": 45.62,
+      "end": 45.76,
+      "startFrame": 1369,
+      "endFrame": 1373
+    },
+    {
+      "word": "entorno,",
+      "start": 45.76,
+      "end": 46.14,
+      "startFrame": 1373,
+      "endFrame": 1384
+    },
+    {
+      "word": "unifícalas",
+      "start": 46.84,
+      "end": 47.56,
+      "startFrame": 1405,
+      "endFrame": 1427
+    },
+    {
+      "word": "en",
+      "start": 47.56,
+      "end": 47.78,
+      "startFrame": 1427,
+      "endFrame": 1433
+    },
+    {
+      "word": "uno",
+      "start": 47.78,
+      "end": 47.94,
+      "startFrame": 1433,
+      "endFrame": 1438
+    },
+    {
+      "word": "solo",
+      "start": 47.94,
+      "end": 48.22,
+      "startFrame": 1438,
+      "endFrame": 1447
+    },
+    {
+      "word": "y",
+      "start": 48.22,
+      "end": 48.66,
+      "startFrame": 1447,
+      "endFrame": 1460
+    },
+    {
+      "word": "controla",
+      "start": 48.66,
+      "end": 49.14,
+      "startFrame": 1460,
+      "endFrame": 1474
+    },
+    {
+      "word": "todo",
+      "start": 49.14,
+      "end": 49.56,
+      "startFrame": 1474,
+      "endFrame": 1487
+    },
+    {
+      "word": "con",
+      "start": 49.56,
+      "end": 49.78,
+      "startFrame": 1487,
+      "endFrame": 1493
+    },
+    {
+      "word": "Git.",
+      "start": 49.78,
+      "end": 49.98,
+      "startFrame": 1493,
+      "endFrame": 1499
+    }
+  ],
+  "phrases": [
+    {
+      "text": "¿Tenés un repo para pruebas?",
+      "start": 0.0,
+      "end": 1.54,
+      "startFrame": 0,
+      "endFrame": 46
+    },
+    {
+      "text": "¿Y otro para producción?",
+      "start": 1.88,
+      "end": 2.58,
+      "startFrame": 56,
+      "endFrame": 77
+    },
+    {
+      "text": "Error.",
+      "start": 3.4,
+      "end": 4.02,
+      "startFrame": 102,
+      "endFrame": 121
+    },
+    {
+      "text": "El factor 1 de Cloud Native es claro.",
+      "start": 4.82,
+      "end": 7.1,
+      "startFrame": 145,
+      "endFrame": 213
+    },
+    {
+      "text": "Un solo código base, múltiples despliegues.",
+      "start": 7.9,
+      "end": 10.96,
+      "startFrame": 237,
+      "endFrame": 329
+    },
+    {
+      "text": "Si duplicás el proyecto por cada entorno, los bugs aparecen solos.",
+      "start": 11.58,
+      "end": 16.06,
+      "startFrame": 347,
+      "endFrame": 482
+    },
+    {
+      "text": "Lo que funciona en tu PC falla en la nube, porque el",
+      "start": 16.74,
+      "end": 20.1,
+      "startFrame": 502,
+      "endFrame": 603
+    },
+    {
+      "text": "código ya no es idéntico.",
+      "start": 20.1,
+      "end": 21.3,
+      "startFrame": 603,
+      "endFrame": 639
+    },
+    {
+      "text": "Piénsalo como una franquicia café, la receta es una sola, pero se",
+      "start": 22.18,
+      "end": 26.56,
+      "startFrame": 665,
+      "endFrame": 797
+    },
+    {
+      "text": "prepara igual en cada sucursal.",
+      "start": 26.56,
+      "end": 28.08,
+      "startFrame": 797,
+      "endFrame": 842
+    },
+    {
+      "text": "En Git, tu aplicación vive en un único repositorio.",
+      "start": 28.68,
+      "end": 32.0,
+      "startFrame": 860,
+      "endFrame": 960
+    },
+    {
+      "text": "Para llevarla a desarrollo, staging o producción.",
+      "start": 32.5,
+      "end": 35.64,
+      "startFrame": 975,
+      "endFrame": 1069
+    },
+    {
+      "text": "¿Solo cambias la configuración externa o el commit que despliegas?",
+      "start": 36.6,
+      "end": 40.6,
+      "startFrame": 1098,
+      "endFrame": 1218
+    },
+    {
+      "text": "Nunca el código base.",
+      "start": 41.4,
+      "end": 42.26,
+      "startFrame": 1242,
+      "endFrame": 1268
+    },
+    {
+      "text": "Revisá tu repo hoy.",
+      "start": 43.16,
+      "end": 44.18,
+      "startFrame": 1295,
+      "endFrame": 1325
+    },
+    {
+      "text": "Si tenés copia por entorno, unifícalas en uno solo y controla todo",
+      "start": 44.84,
+      "end": 49.56,
+      "startFrame": 1345,
+      "endFrame": 1487
+    },
+    {
+      "text": "con Git.",
+      "start": 49.56,
+      "end": 49.98,
+      "startFrame": 1487,
+      "endFrame": 1499
+    }
+  ]
+}

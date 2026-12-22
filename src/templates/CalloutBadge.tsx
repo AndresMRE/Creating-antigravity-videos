@@ -3,6 +3,7 @@ import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ACCENTS, FONT_MONO, FONT_SANS, THEME } from "../engine/theme/tokens";
 import type { NodeHighlightResult } from "../engine/timeline/state";
 import type { CalloutSceneNode } from "../engine/timeline/schema";
+import { BrandIcon, resolveSimpleIcon } from "./icons/BrandIcon";
 
 type CalloutBadgeProps = {
   node: CalloutSceneNode;
@@ -52,6 +53,14 @@ export const CalloutBadge: React.FC<CalloutBadgeProps> = ({ node, highlight }) =
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+        {node.data.icon && resolveSimpleIcon(node.data.icon) ? (
+          <BrandIcon
+            slug={node.data.icon}
+            size={28}
+            color={palette.text}
+            useBrandColor={node.data.useBrandColor}
+          />
+        ) : null}
         {node.data.badge ? (
           <span
             style={{

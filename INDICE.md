@@ -8,7 +8,8 @@ Registro: `src/templates/registry.ts` · Molde para nuevas: `src/templates/_plan
 - `db-table` (`DbTableNode.tsx`): Tabla SQL con cabecera, badge de motor, columnas con iconos `PK` / `FK`, `UNIQUE`, highlight por columna (`subTarget: "<nombre_columna>"`) y `dimOthers`.
   - Anchors para conectores: `top`, `bottom`, `left`, `right`, `col:<nombre_columna>`.
 - `service` (`ServiceNode.tsx`): Caja de microservicio, API, broker, caché o agente IA con badge y LED de estado.
-  - Iconos disponibles: `api-gateway`, `microservice`, `redis`, `rabbitmq`, `kafka`, `postgres`, `s3`, `llm-agent`, `client`, `cloud`.
+  - Iconos base: `api-gateway`, `microservice`, `redis`, `rabbitmq`, `kafka`, `postgres`, `s3`, `llm-agent`, `client`, `cloud`.
+  - **Iconos de marcas tech (`simple-icons` CC0):** usa `"brand:<slug>"` (ej. `brand:git`, `brand:github`, `brand:docker`, `brand:kubernetes`, `brand:googlecloud`, `brand:amazonwebservices`, `brand:postgresql`, `brand:redis`, `brand:openai`, `brand:python`, `brand:typescript`) + opcional `"useBrandColor": true`. También funciona en `callout`.
 - `code-block` (`CodeBlockOverlay.tsx`): Ventana oscura con resaltado de sintaxis básico (`sql`, `typescript`, `json`, `yaml`, `bash`), modo `typing` opcional y highlight por líneas (`subTarget: "4"` o `"3-5"`).
 - `callout` (`CalloutBadge.tsx`): Tarjeta de nota/métrica/alerta con badge y cuerpo en mono.
 - `AnimatedConnector` (`AnimatedConnector.tsx`): Flechas SVG animadas (`strokeDashoffset`) entre dos nodos/columnas con paquetes de datos viajando y etiqueta opcional.
@@ -38,3 +39,5 @@ Registro: `src/templates/registry.ts` · Molde para nuevas: `src/templates/_plan
 ## 6. Videos Registrados (`src/data/videos/index.ts`)
 - `example-db-video` | 24.0s (720f) | JSON: `src/data/example-db-video.json` | PostgreSQL `users` -> `orders` con Foreign Key `ON DELETE RESTRICT` (demo sin locución).
 - `video-0-healthcheck` | 45.6s (1368f) | JSON: `src/data/videos/video-0-healthcheck/scene.json` | Audio: `public/videos/video-0-healthcheck/input/healtcheck-que-es-laidempotencia.wav` | Health Check end-to-end: ¿Qué es la idempotencia? (2D + 3D).
+- `video-1-que-es-cloudnative` | 57.2s (1716f) | JSON: `src/data/videos/video-1-que-es-cloudnative/scene.json` | Audio: `public/videos/video-1-que-es-cloudnative/input/que-es-cloud-native.wav` | ¿Qué es Cloud Native? (Lift & Shift vs Cloud Native, Pets vs Cattle, Kubernetes, Stateless/Observable/Automatizado).
+- `video-2-factor1-cloudnative` | 52.0s (1561f) | JSON: `src/data/videos/video-2-factor1-cloudnative/scene.json` | Audio: `public/videos/video-2-factor1-cloudnative/input/cloudnative-fator-1.wav` | Cloud Native Factor 1: Codebase (1 repo Git → múltiples despliegues, config externa y analogía franquicia).
