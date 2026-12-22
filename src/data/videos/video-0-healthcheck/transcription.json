@@ -1,0 +1,1074 @@
+{
+  "slug": "video-0-healthcheck",
+  "durationSec": 45.59,
+  "durationInFrames": 1368,
+  "fps": 30,
+  "words": [
+    {
+      "word": "Hoy",
+      "start": 0.0,
+      "end": 0.16,
+      "startFrame": 0,
+      "endFrame": 5
+    },
+    {
+      "word": "te",
+      "start": 0.16,
+      "end": 0.26,
+      "startFrame": 5,
+      "endFrame": 8
+    },
+    {
+      "word": "explico,",
+      "start": 0.26,
+      "end": 0.66,
+      "startFrame": 8,
+      "endFrame": 20
+    },
+    {
+      "word": "en",
+      "start": 0.8,
+      "end": 0.94,
+      "startFrame": 24,
+      "endFrame": 28
+    },
+    {
+      "word": "un",
+      "start": 0.94,
+      "end": 1.04,
+      "startFrame": 28,
+      "endFrame": 31
+    },
+    {
+      "word": "minuto,",
+      "start": 1.04,
+      "end": 1.44,
+      "startFrame": 31,
+      "endFrame": 43
+    },
+    {
+      "word": "qué",
+      "start": 1.72,
+      "end": 1.8,
+      "startFrame": 52,
+      "endFrame": 54
+    },
+    {
+      "word": "es",
+      "start": 1.8,
+      "end": 1.98,
+      "startFrame": 54,
+      "endFrame": 59
+    },
+    {
+      "word": "la",
+      "start": 1.98,
+      "end": 2.1,
+      "startFrame": 59,
+      "endFrame": 63
+    },
+    {
+      "word": "idempotencia",
+      "start": 2.1,
+      "end": 2.76,
+      "startFrame": 63,
+      "endFrame": 83
+    },
+    {
+      "word": "en",
+      "start": 2.76,
+      "end": 3.0,
+      "startFrame": 83,
+      "endFrame": 90
+    },
+    {
+      "word": "desarrollo",
+      "start": 3.0,
+      "end": 3.38,
+      "startFrame": 90,
+      "endFrame": 101
+    },
+    {
+      "word": "de",
+      "start": 3.38,
+      "end": 3.54,
+      "startFrame": 101,
+      "endFrame": 106
+    },
+    {
+      "word": "software.",
+      "start": 3.54,
+      "end": 3.88,
+      "startFrame": 106,
+      "endFrame": 116
+    },
+    {
+      "word": "Una",
+      "start": 4.62,
+      "end": 4.98,
+      "startFrame": 139,
+      "endFrame": 149
+    },
+    {
+      "word": "operación",
+      "start": 4.98,
+      "end": 5.44,
+      "startFrame": 149,
+      "endFrame": 163
+    },
+    {
+      "word": "es",
+      "start": 5.44,
+      "end": 5.66,
+      "startFrame": 163,
+      "endFrame": 170
+    },
+    {
+      "word": "idempotente,",
+      "start": 5.66,
+      "end": 6.3,
+      "startFrame": 170,
+      "endFrame": 189
+    },
+    {
+      "word": "cuando",
+      "start": 6.48,
+      "end": 6.7,
+      "startFrame": 194,
+      "endFrame": 201
+    },
+    {
+      "word": "la",
+      "start": 6.7,
+      "end": 6.9,
+      "startFrame": 201,
+      "endFrame": 207
+    },
+    {
+      "word": "ejecutas",
+      "start": 6.9,
+      "end": 7.42,
+      "startFrame": 207,
+      "endFrame": 223
+    },
+    {
+      "word": "una",
+      "start": 7.42,
+      "end": 7.76,
+      "startFrame": 223,
+      "endFrame": 233
+    },
+    {
+      "word": "vez",
+      "start": 7.76,
+      "end": 8.02,
+      "startFrame": 233,
+      "endFrame": 241
+    },
+    {
+      "word": "o",
+      "start": 8.02,
+      "end": 8.26,
+      "startFrame": 241,
+      "endFrame": 248
+    },
+    {
+      "word": "la",
+      "start": 8.26,
+      "end": 8.34,
+      "startFrame": 248,
+      "endFrame": 250
+    },
+    {
+      "word": "repetís",
+      "start": 8.34,
+      "end": 8.74,
+      "startFrame": 250,
+      "endFrame": 262
+    },
+    {
+      "word": "cinco",
+      "start": 8.74,
+      "end": 9.08,
+      "startFrame": 262,
+      "endFrame": 272
+    },
+    {
+      "word": "veces,",
+      "start": 9.08,
+      "end": 9.38,
+      "startFrame": 272,
+      "endFrame": 281
+    },
+    {
+      "word": "y",
+      "start": 9.9,
+      "end": 10.0,
+      "startFrame": 297,
+      "endFrame": 300
+    },
+    {
+      "word": "al",
+      "start": 10.0,
+      "end": 10.12,
+      "startFrame": 300,
+      "endFrame": 304
+    },
+    {
+      "word": "final",
+      "start": 10.12,
+      "end": 10.34,
+      "startFrame": 304,
+      "endFrame": 310
+    },
+    {
+      "word": "el",
+      "start": 10.34,
+      "end": 10.72,
+      "startFrame": 310,
+      "endFrame": 322
+    },
+    {
+      "word": "resultado",
+      "start": 10.72,
+      "end": 11.18,
+      "startFrame": 322,
+      "endFrame": 335
+    },
+    {
+      "word": "y",
+      "start": 11.18,
+      "end": 11.4,
+      "startFrame": 335,
+      "endFrame": 342
+    },
+    {
+      "word": "el",
+      "start": 11.4,
+      "end": 11.5,
+      "startFrame": 342,
+      "endFrame": 345
+    },
+    {
+      "word": "estado",
+      "start": 11.5,
+      "end": 11.8,
+      "startFrame": 345,
+      "endFrame": 354
+    },
+    {
+      "word": "del",
+      "start": 11.8,
+      "end": 11.96,
+      "startFrame": 354,
+      "endFrame": 359
+    },
+    {
+      "word": "sistema",
+      "start": 11.96,
+      "end": 12.34,
+      "startFrame": 359,
+      "endFrame": 370
+    },
+    {
+      "word": "quedan",
+      "start": 12.34,
+      "end": 12.8,
+      "startFrame": 370,
+      "endFrame": 384
+    },
+    {
+      "word": "exactamente",
+      "start": 12.8,
+      "end": 13.52,
+      "startFrame": 384,
+      "endFrame": 406
+    },
+    {
+      "word": "iguales.",
+      "start": 13.52,
+      "end": 14.3,
+      "startFrame": 406,
+      "endFrame": 429
+    },
+    {
+      "word": "Fíjate",
+      "start": 14.88,
+      "end": 15.24,
+      "startFrame": 446,
+      "endFrame": 457
+    },
+    {
+      "word": "en",
+      "start": 15.24,
+      "end": 15.38,
+      "startFrame": 457,
+      "endFrame": 461
+    },
+    {
+      "word": "el",
+      "start": 15.38,
+      "end": 15.48,
+      "startFrame": 461,
+      "endFrame": 464
+    },
+    {
+      "word": "botón",
+      "start": 15.48,
+      "end": 15.72,
+      "startFrame": 464,
+      "endFrame": 472
+    },
+    {
+      "word": "de",
+      "start": 15.72,
+      "end": 15.8,
+      "startFrame": 472,
+      "endFrame": 474
+    },
+    {
+      "word": "un",
+      "start": 15.8,
+      "end": 15.9,
+      "startFrame": 474,
+      "endFrame": 477
+    },
+    {
+      "word": "ascensor,",
+      "start": 15.9,
+      "end": 16.22,
+      "startFrame": 477,
+      "endFrame": 487
+    },
+    {
+      "word": "apretarlo",
+      "start": 16.72,
+      "end": 17.16,
+      "startFrame": 502,
+      "endFrame": 515
+    },
+    {
+      "word": "una",
+      "start": 17.16,
+      "end": 17.42,
+      "startFrame": 515,
+      "endFrame": 523
+    },
+    {
+      "word": "vez",
+      "start": 17.42,
+      "end": 17.68,
+      "startFrame": 523,
+      "endFrame": 530
+    },
+    {
+      "word": "o",
+      "start": 17.68,
+      "end": 17.92,
+      "startFrame": 530,
+      "endFrame": 538
+    },
+    {
+      "word": "darle",
+      "start": 17.92,
+      "end": 18.12,
+      "startFrame": 538,
+      "endFrame": 544
+    },
+    {
+      "word": "varias",
+      "start": 18.12,
+      "end": 18.46,
+      "startFrame": 544,
+      "endFrame": 554
+    },
+    {
+      "word": "seguidas,",
+      "start": 18.46,
+      "end": 18.9,
+      "startFrame": 554,
+      "endFrame": 567
+    },
+    {
+      "word": "no",
+      "start": 19.22,
+      "end": 19.38,
+      "startFrame": 577,
+      "endFrame": 581
+    },
+    {
+      "word": "lo",
+      "start": 19.38,
+      "end": 19.5,
+      "startFrame": 581,
+      "endFrame": 585
+    },
+    {
+      "word": "hace",
+      "start": 19.5,
+      "end": 19.68,
+      "startFrame": 585,
+      "endFrame": 590
+    },
+    {
+      "word": "venir",
+      "start": 19.68,
+      "end": 19.96,
+      "startFrame": 590,
+      "endFrame": 599
+    },
+    {
+      "word": "cinco",
+      "start": 19.96,
+      "end": 20.28,
+      "startFrame": 599,
+      "endFrame": 608
+    },
+    {
+      "word": "veces",
+      "start": 20.28,
+      "end": 20.64,
+      "startFrame": 608,
+      "endFrame": 619
+    },
+    {
+      "word": "ni",
+      "start": 20.64,
+      "end": 21.0,
+      "startFrame": 619,
+      "endFrame": 630
+    },
+    {
+      "word": "cambia",
+      "start": 21.0,
+      "end": 21.4,
+      "startFrame": 630,
+      "endFrame": 642
+    },
+    {
+      "word": "a",
+      "start": 21.4,
+      "end": 21.52,
+      "startFrame": 642,
+      "endFrame": 646
+    },
+    {
+      "word": "qué",
+      "start": 21.52,
+      "end": 21.6,
+      "startFrame": 646,
+      "endFrame": 648
+    },
+    {
+      "word": "piso",
+      "start": 21.6,
+      "end": 21.82,
+      "startFrame": 648,
+      "endFrame": 655
+    },
+    {
+      "word": "va.",
+      "start": 21.82,
+      "end": 21.94,
+      "startFrame": 655,
+      "endFrame": 658
+    },
+    {
+      "word": "En",
+      "start": 22.56,
+      "end": 22.82,
+      "startFrame": 677,
+      "endFrame": 685
+    },
+    {
+      "word": "sistemas",
+      "start": 22.82,
+      "end": 23.1,
+      "startFrame": 685,
+      "endFrame": 693
+    },
+    {
+      "word": "distribuidos,",
+      "start": 23.1,
+      "end": 23.72,
+      "startFrame": 693,
+      "endFrame": 712
+    },
+    {
+      "word": "esto",
+      "start": 23.86,
+      "end": 24.16,
+      "startFrame": 716,
+      "endFrame": 725
+    },
+    {
+      "word": "es",
+      "start": 24.16,
+      "end": 24.32,
+      "startFrame": 725,
+      "endFrame": 730
+    },
+    {
+      "word": "clave,",
+      "start": 24.32,
+      "end": 24.74,
+      "startFrame": 730,
+      "endFrame": 742
+    },
+    {
+      "word": "porque",
+      "start": 24.98,
+      "end": 25.14,
+      "startFrame": 749,
+      "endFrame": 754
+    },
+    {
+      "word": "el",
+      "start": 25.14,
+      "end": 25.26,
+      "startFrame": 754,
+      "endFrame": 758
+    },
+    {
+      "word": "internet",
+      "start": 25.26,
+      "end": 25.58,
+      "startFrame": 758,
+      "endFrame": 767
+    },
+    {
+      "word": "falla,",
+      "start": 25.58,
+      "end": 26.0,
+      "startFrame": 767,
+      "endFrame": 780
+    },
+    {
+      "word": "el",
+      "start": 26.38,
+      "end": 26.52,
+      "startFrame": 791,
+      "endFrame": 796
+    },
+    {
+      "word": "cliente",
+      "start": 26.52,
+      "end": 26.88,
+      "startFrame": 796,
+      "endFrame": 806
+    },
+    {
+      "word": "reintenta",
+      "start": 26.88,
+      "end": 27.32,
+      "startFrame": 806,
+      "endFrame": 820
+    },
+    {
+      "word": "a",
+      "start": 27.32,
+      "end": 27.4,
+      "startFrame": 820,
+      "endFrame": 822
+    },
+    {
+      "word": "la",
+      "start": 27.4,
+      "end": 27.46,
+      "startFrame": 822,
+      "endFrame": 824
+    },
+    {
+      "word": "petición",
+      "start": 27.46,
+      "end": 27.94,
+      "startFrame": 824,
+      "endFrame": 838
+    },
+    {
+      "word": "y",
+      "start": 27.94,
+      "end": 28.2,
+      "startFrame": 838,
+      "endFrame": 846
+    },
+    {
+      "word": "los",
+      "start": 28.2,
+      "end": 28.3,
+      "startFrame": 846,
+      "endFrame": 849
+    },
+    {
+      "word": "mensajes",
+      "start": 28.3,
+      "end": 28.72,
+      "startFrame": 849,
+      "endFrame": 862
+    },
+    {
+      "word": "se",
+      "start": 28.72,
+      "end": 28.92,
+      "startFrame": 862,
+      "endFrame": 868
+    },
+    {
+      "word": "pueden",
+      "start": 28.92,
+      "end": 29.16,
+      "startFrame": 868,
+      "endFrame": 875
+    },
+    {
+      "word": "duplicar.",
+      "start": 29.16,
+      "end": 29.58,
+      "startFrame": 875,
+      "endFrame": 887
+    },
+    {
+      "word": "Por",
+      "start": 30.24,
+      "end": 30.38,
+      "startFrame": 907,
+      "endFrame": 911
+    },
+    {
+      "word": "ejemplo,",
+      "start": 30.38,
+      "end": 30.56,
+      "startFrame": 911,
+      "endFrame": 917
+    },
+    {
+      "word": "si",
+      "start": 30.92,
+      "end": 31.02,
+      "startFrame": 928,
+      "endFrame": 931
+    },
+    {
+      "word": "usas",
+      "start": 31.02,
+      "end": 31.26,
+      "startFrame": 931,
+      "endFrame": 938
+    },
+    {
+      "word": "una",
+      "start": 31.26,
+      "end": 31.4,
+      "startFrame": 938,
+      "endFrame": 942
+    },
+    {
+      "word": "clave",
+      "start": 31.4,
+      "end": 31.72,
+      "startFrame": 942,
+      "endFrame": 952
+    },
+    {
+      "word": "de",
+      "start": 31.72,
+      "end": 31.88,
+      "startFrame": 952,
+      "endFrame": 956
+    },
+    {
+      "word": "idempotencia",
+      "start": 31.88,
+      "end": 32.52,
+      "startFrame": 956,
+      "endFrame": 976
+    },
+    {
+      "word": "en",
+      "start": 32.52,
+      "end": 32.62,
+      "startFrame": 976,
+      "endFrame": 979
+    },
+    {
+      "word": "un",
+      "start": 32.62,
+      "end": 32.72,
+      "startFrame": 979,
+      "endFrame": 982
+    },
+    {
+      "word": "pago,",
+      "start": 32.72,
+      "end": 33.02,
+      "startFrame": 982,
+      "endFrame": 991
+    },
+    {
+      "word": "te",
+      "start": 33.28,
+      "end": 33.3,
+      "startFrame": 998,
+      "endFrame": 999
+    },
+    {
+      "word": "aseguras",
+      "start": 33.3,
+      "end": 33.66,
+      "startFrame": 999,
+      "endFrame": 1010
+    },
+    {
+      "word": "de",
+      "start": 33.66,
+      "end": 33.8,
+      "startFrame": 1010,
+      "endFrame": 1014
+    },
+    {
+      "word": "no",
+      "start": 33.8,
+      "end": 33.88,
+      "startFrame": 1014,
+      "endFrame": 1016
+    },
+    {
+      "word": "cobrarle",
+      "start": 33.88,
+      "end": 34.3,
+      "startFrame": 1016,
+      "endFrame": 1029
+    },
+    {
+      "word": "doble",
+      "start": 34.3,
+      "end": 34.58,
+      "startFrame": 1029,
+      "endFrame": 1037
+    },
+    {
+      "word": "a",
+      "start": 34.58,
+      "end": 34.78,
+      "startFrame": 1037,
+      "endFrame": 1043
+    },
+    {
+      "word": "nadie,",
+      "start": 34.78,
+      "end": 35.06,
+      "startFrame": 1043,
+      "endFrame": 1052
+    },
+    {
+      "word": "y",
+      "start": 35.66,
+      "end": 35.82,
+      "startFrame": 1070,
+      "endFrame": 1075
+    },
+    {
+      "word": "un",
+      "start": 35.82,
+      "end": 35.98,
+      "startFrame": 1075,
+      "endFrame": 1079
+    },
+    {
+      "word": "put",
+      "start": 35.98,
+      "end": 36.22,
+      "startFrame": 1079,
+      "endFrame": 1087
+    },
+    {
+      "word": "o",
+      "start": 36.22,
+      "end": 36.5,
+      "startFrame": 1087,
+      "endFrame": 1095
+    },
+    {
+      "word": "un",
+      "start": 36.5,
+      "end": 36.62,
+      "startFrame": 1095,
+      "endFrame": 1099
+    },
+    {
+      "word": "delete",
+      "start": 36.62,
+      "end": 36.8,
+      "startFrame": 1099,
+      "endFrame": 1104
+    },
+    {
+      "word": "bien",
+      "start": 36.8,
+      "end": 37.1,
+      "startFrame": 1104,
+      "endFrame": 1113
+    },
+    {
+      "word": "hecho",
+      "start": 37.1,
+      "end": 37.32,
+      "startFrame": 1113,
+      "endFrame": 1120
+    },
+    {
+      "word": "mantiene",
+      "start": 37.32,
+      "end": 37.84,
+      "startFrame": 1120,
+      "endFrame": 1135
+    },
+    {
+      "word": "todo",
+      "start": 37.84,
+      "end": 38.14,
+      "startFrame": 1135,
+      "endFrame": 1144
+    },
+    {
+      "word": "consistente",
+      "start": 38.14,
+      "end": 38.88,
+      "startFrame": 1144,
+      "endFrame": 1166
+    },
+    {
+      "word": "ante",
+      "start": 38.88,
+      "end": 39.2,
+      "startFrame": 1166,
+      "endFrame": 1176
+    },
+    {
+      "word": "cualquier",
+      "start": 39.2,
+      "end": 39.64,
+      "startFrame": 1176,
+      "endFrame": 1189
+    },
+    {
+      "word": "reintento.",
+      "start": 39.64,
+      "end": 40.18,
+      "startFrame": 1189,
+      "endFrame": 1205
+    },
+    {
+      "word": "Si",
+      "start": 40.88,
+      "end": 41.1,
+      "startFrame": 1226,
+      "endFrame": 1233
+    },
+    {
+      "word": "estás",
+      "start": 41.1,
+      "end": 41.34,
+      "startFrame": 1233,
+      "endFrame": 1240
+    },
+    {
+      "word": "escuchando",
+      "start": 41.34,
+      "end": 41.78,
+      "startFrame": 1240,
+      "endFrame": 1253
+    },
+    {
+      "word": "esto",
+      "start": 41.78,
+      "end": 41.92,
+      "startFrame": 1253,
+      "endFrame": 1258
+    },
+    {
+      "word": "completo,",
+      "start": 41.92,
+      "end": 42.22,
+      "startFrame": 1258,
+      "endFrame": 1267
+    },
+    {
+      "word": "el",
+      "start": 42.64,
+      "end": 42.72,
+      "startFrame": 1279,
+      "endFrame": 1282
+    },
+    {
+      "word": "audio",
+      "start": 42.72,
+      "end": 42.94,
+      "startFrame": 1282,
+      "endFrame": 1288
+    },
+    {
+      "word": "y",
+      "start": 42.94,
+      "end": 43.06,
+      "startFrame": 1288,
+      "endFrame": 1292
+    },
+    {
+      "word": "el",
+      "start": 43.06,
+      "end": 43.14,
+      "startFrame": 1292,
+      "endFrame": 1294
+    },
+    {
+      "word": "video",
+      "start": 43.14,
+      "end": 43.34,
+      "startFrame": 1294,
+      "endFrame": 1300
+    },
+    {
+      "word": "están",
+      "start": 43.34,
+      "end": 43.58,
+      "startFrame": 1300,
+      "endFrame": 1307
+    },
+    {
+      "word": "saliendo",
+      "start": 43.58,
+      "end": 44.06,
+      "startFrame": 1307,
+      "endFrame": 1322
+    },
+    {
+      "word": "todo",
+      "start": 44.06,
+      "end": 44.44,
+      "startFrame": 1322,
+      "endFrame": 1333
+    },
+    {
+      "word": "en",
+      "start": 44.44,
+      "end": 44.64,
+      "startFrame": 1333,
+      "endFrame": 1339
+    },
+    {
+      "word": "orden.",
+      "start": 44.64,
+      "end": 44.78,
+      "startFrame": 1339,
+      "endFrame": 1343
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Hoy te explico, en un minuto, qué es la idempotencia en desarrollo",
+      "start": 0.0,
+      "end": 3.38,
+      "startFrame": 0,
+      "endFrame": 101
+    },
+    {
+      "text": "de software.",
+      "start": 3.38,
+      "end": 3.88,
+      "startFrame": 101,
+      "endFrame": 116
+    },
+    {
+      "text": "Una operación es idempotente, cuando la ejecutas una vez o la repetís",
+      "start": 4.62,
+      "end": 8.74,
+      "startFrame": 139,
+      "endFrame": 262
+    },
+    {
+      "text": "cinco veces, y al final el resultado y el estado del sistema",
+      "start": 8.74,
+      "end": 12.34,
+      "startFrame": 262,
+      "endFrame": 370
+    },
+    {
+      "text": "quedan exactamente iguales.",
+      "start": 12.34,
+      "end": 14.3,
+      "startFrame": 370,
+      "endFrame": 429
+    },
+    {
+      "text": "Fíjate en el botón de un ascensor, apretarlo una vez o darle",
+      "start": 14.88,
+      "end": 18.12,
+      "startFrame": 446,
+      "endFrame": 544
+    },
+    {
+      "text": "varias seguidas, no lo hace venir cinco veces ni cambia a qué",
+      "start": 18.12,
+      "end": 21.6,
+      "startFrame": 544,
+      "endFrame": 648
+    },
+    {
+      "text": "piso va.",
+      "start": 21.6,
+      "end": 21.94,
+      "startFrame": 648,
+      "endFrame": 658
+    },
+    {
+      "text": "En sistemas distribuidos, esto es clave, porque el internet falla, el cliente",
+      "start": 22.56,
+      "end": 26.88,
+      "startFrame": 677,
+      "endFrame": 806
+    },
+    {
+      "text": "reintenta a la petición y los mensajes se pueden duplicar.",
+      "start": 26.88,
+      "end": 29.58,
+      "startFrame": 806,
+      "endFrame": 887
+    },
+    {
+      "text": "Por ejemplo, si usas una clave de idempotencia en un pago, te",
+      "start": 30.24,
+      "end": 33.3,
+      "startFrame": 907,
+      "endFrame": 999
+    },
+    {
+      "text": "aseguras de no cobrarle doble a nadie, y un put o un",
+      "start": 33.3,
+      "end": 36.62,
+      "startFrame": 999,
+      "endFrame": 1099
+    },
+    {
+      "text": "delete bien hecho mantiene todo consistente ante cualquier reintento.",
+      "start": 36.62,
+      "end": 40.18,
+      "startFrame": 1099,
+      "endFrame": 1205
+    },
+    {
+      "text": "Si estás escuchando esto completo, el audio y el video están saliendo",
+      "start": 40.88,
+      "end": 44.06,
+      "startFrame": 1226,
+      "endFrame": 1322
+    },
+    {
+      "text": "todo en orden.",
+      "start": 44.06,
+      "end": 44.78,
+      "startFrame": 1322,
+      "endFrame": 1343
+    }
+  ]
+}

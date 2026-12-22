@@ -1,0 +1,758 @@
+{
+  "id": "video-0-healthcheck",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1368,
+  "audio": {
+    "voiceSrc": "videos/video-0-healthcheck/input/healtcheck-que-es-laidempotencia.wav",
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "whoosh",
+        "volume": 0.26
+      },
+      {
+        "frame": 135,
+        "sound": "pop",
+        "volume": 0.28
+      },
+      {
+        "frame": 260,
+        "sound": "ok",
+        "volume": 0.28
+      },
+      {
+        "frame": 440,
+        "sound": "whoosh2",
+        "volume": 0.24
+      },
+      {
+        "frame": 465,
+        "sound": "click",
+        "volume": 0.28
+      },
+      {
+        "frame": 675,
+        "sound": "whoosh3",
+        "volume": 0.24
+      },
+      {
+        "frame": 700,
+        "sound": "bleep",
+        "volume": 0.26
+      },
+      {
+        "frame": 905,
+        "sound": "whoosh4",
+        "volume": 0.24
+      },
+      {
+        "frame": 930,
+        "sound": "pop2",
+        "volume": 0.28
+      },
+      {
+        "frame": 1220,
+        "sound": "cristal",
+        "volume": 0.3
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "idempotencia",
+    "idempotente",
+    "iguales",
+    "ascensor",
+    "distribuidos",
+    "duplicar",
+    "clave",
+    "pago",
+    "put",
+    "delete",
+    "orden"
+  ],
+  "captions": [
+    {
+      "text": "Hoy te explico",
+      "startFrame": 0,
+      "endFrame": 23,
+      "variant": "hero",
+      "accent": "cyan"
+    },
+    {
+      "text": "en un minuto",
+      "startFrame": 24,
+      "endFrame": 51,
+      "variant": "hero",
+      "accent": "cyan"
+    },
+    {
+      "text": "qué es la idempotencia",
+      "startFrame": 52,
+      "endFrame": 82,
+      "variant": "hero",
+      "accent": "cyan"
+    },
+    {
+      "text": "en desarrollo de software",
+      "startFrame": 83,
+      "endFrame": 138,
+      "variant": "hero",
+      "accent": "cyan"
+    },
+    {
+      "text": "Una operación es idempotente",
+      "startFrame": 139,
+      "endFrame": 193,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cuando la ejecutas una",
+      "startFrame": 194,
+      "endFrame": 232,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "vez o la repetís",
+      "startFrame": 233,
+      "endFrame": 261,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cinco veces",
+      "startFrame": 262,
+      "endFrame": 296,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y al final el",
+      "startFrame": 297,
+      "endFrame": 321,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "resultado y el estado",
+      "startFrame": 322,
+      "endFrame": 353,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "del sistema quedan exactamente",
+      "startFrame": 354,
+      "endFrame": 405,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "iguales",
+      "startFrame": 406,
+      "endFrame": 445,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Fíjate en el botón",
+      "startFrame": 446,
+      "endFrame": 471,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de un ascensor",
+      "startFrame": 472,
+      "endFrame": 501,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "apretarlo una vez o",
+      "startFrame": 502,
+      "endFrame": 537,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "darle varias seguidas",
+      "startFrame": 538,
+      "endFrame": 576,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "no lo hace venir",
+      "startFrame": 577,
+      "endFrame": 598,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cinco veces ni cambia",
+      "startFrame": 599,
+      "endFrame": 641,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "a qué piso va",
+      "startFrame": 642,
+      "endFrame": 676,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En sistemas distribuidos",
+      "startFrame": 677,
+      "endFrame": 715,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "esto es clave",
+      "startFrame": 716,
+      "endFrame": 748,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "porque el internet falla",
+      "startFrame": 749,
+      "endFrame": 790,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el cliente reintenta a",
+      "startFrame": 791,
+      "endFrame": 821,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "la petición y los",
+      "startFrame": 822,
+      "endFrame": 848,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "mensajes se pueden duplicar",
+      "startFrame": 849,
+      "endFrame": 906,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Por ejemplo",
+      "startFrame": 907,
+      "endFrame": 927,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "si usas una clave",
+      "startFrame": 928,
+      "endFrame": 951,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de idempotencia en un",
+      "startFrame": 952,
+      "endFrame": 981,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "pago",
+      "startFrame": 982,
+      "endFrame": 997,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "te aseguras de no",
+      "startFrame": 998,
+      "endFrame": 1015,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cobrarle doble a nadie",
+      "startFrame": 1016,
+      "endFrame": 1069,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y un put o",
+      "startFrame": 1070,
+      "endFrame": 1094,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "un delete bien hecho",
+      "startFrame": 1095,
+      "endFrame": 1119,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "mantiene todo consistente ante",
+      "startFrame": 1120,
+      "endFrame": 1175,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cualquier reintento",
+      "startFrame": 1176,
+      "endFrame": 1225,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si estás escuchando esto",
+      "startFrame": 1226,
+      "endFrame": 1257,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "completo",
+      "startFrame": 1258,
+      "endFrame": 1278,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el audio y el",
+      "startFrame": 1279,
+      "endFrame": 1293,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "video están saliendo todo",
+      "startFrame": 1294,
+      "endFrame": 1332,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en orden",
+      "startFrame": 1333,
+      "endFrame": 1355,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "svc-client-1",
+      "type": "service",
+      "x": 540,
+      "y": 320,
+      "width": 520,
+      "enterAtFrame": 135,
+      "exitAtFrame": 438,
+      "data": {
+        "label": "Cliente / Request",
+        "subtitle": "Ejecutar 1x o 5x",
+        "icon": "client",
+        "badge": "REQ x5",
+        "status": "active",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-system-1",
+      "type": "service",
+      "x": 540,
+      "y": 680,
+      "width": 540,
+      "enterAtFrame": 165,
+      "exitAtFrame": 438,
+      "data": {
+        "label": "Sistema / Estado",
+        "subtitle": "Mismo resultado final",
+        "icon": "microservice",
+        "badge": "IDEMPOTENT",
+        "status": "active",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-math",
+      "type": "callout",
+      "x": 540,
+      "y": 1030,
+      "width": 720,
+      "enterAtFrame": 260,
+      "exitAtFrame": 438,
+      "data": {
+        "badge": "f(f(x)) = f(x)",
+        "title": "Estado Final = Idéntico",
+        "body": "Repetir la operación no genera efectos extra",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-elevator",
+      "type": "callout",
+      "x": 540,
+      "y": 420,
+      "width": 760,
+      "enterAtFrame": 445,
+      "exitAtFrame": 674,
+      "data": {
+        "badge": "ANALOGÍA",
+        "title": "Botón de Ascensor",
+        "body": "5 clics seguidos = 1 sola llamada al piso",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-elevator",
+      "type": "service",
+      "x": 540,
+      "y": 820,
+      "width": 560,
+      "enterAtFrame": 475,
+      "exitAtFrame": 674,
+      "data": {
+        "label": "Controlador Ascensor",
+        "subtitle": "Destino fijado: Piso 4",
+        "icon": "microservice",
+        "badge": "PISO 4",
+        "status": "active",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-dist-app",
+      "type": "service",
+      "x": 540,
+      "y": 290,
+      "width": 520,
+      "enterAtFrame": 680,
+      "exitAtFrame": 904,
+      "data": {
+        "label": "App Cliente",
+        "subtitle": "Timeout de red · Reintentando...",
+        "icon": "client",
+        "badge": "RETRY x3",
+        "status": "warning",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-dist-gw",
+      "type": "service",
+      "x": 540,
+      "y": 640,
+      "width": 520,
+      "enterAtFrame": 705,
+      "exitAtFrame": 904,
+      "data": {
+        "label": "API Gateway",
+        "subtitle": "Recibe peticiones duplicadas",
+        "icon": "api-gateway",
+        "badge": "HTTP",
+        "status": "active",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-dist-broker",
+      "type": "service",
+      "x": 540,
+      "y": 990,
+      "width": 540,
+      "enterAtFrame": 735,
+      "exitAtFrame": 904,
+      "data": {
+        "label": "Message Broker",
+        "subtitle": "At-least-once delivery",
+        "icon": "rabbitmq",
+        "badge": "QUEUE",
+        "status": "active",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "tbl-payments",
+      "type": "db-table",
+      "x": 540,
+      "y": 530,
+      "width": 820,
+      "enterAtFrame": 910,
+      "exitAtFrame": 1218,
+      "data": {
+        "tableName": "payments",
+        "engine": "PostgreSQL",
+        "columns": [
+          {
+            "name": "id",
+            "type": "UUID",
+            "isPk": true,
+            "nullable": false
+          },
+          {
+            "name": "idempotency_key",
+            "type": "VARCHAR(64)",
+            "isUnique": true
+          },
+          {
+            "name": "amount_cents",
+            "type": "INTEGER"
+          },
+          {
+            "name": "status",
+            "type": "VARCHAR(24)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "code-http",
+      "type": "code-block",
+      "x": 540,
+      "y": 1030,
+      "width": 880,
+      "enterAtFrame": 960,
+      "exitAtFrame": 1218,
+      "data": {
+        "filename": "api/idempotent-routes.ts",
+        "language": "typescript",
+        "code": "POST /v1/payments  // Header: Idempotency-Key\nPUT  /v1/orders/42 // Mismo estado siempre\nDELETE /v1/orders/42 // Seguro ante reintentos",
+        "typing": {
+          "startFrame": 965,
+          "endFrame": 1085
+        }
+      }
+    },
+    {
+      "id": "callout-final",
+      "type": "callout",
+      "x": 540,
+      "y": 1160,
+      "width": 780,
+      "enterAtFrame": 1225,
+      "data": {
+        "badge": "HEALTH CHECK OK",
+        "title": "Audio y Video Sincronizados",
+        "body": "1080x1920 · 30fps · Motor Declarativo Arquitech",
+        "accent": "emerald"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1x5x",
+      "from": "svc-client-1",
+      "fromAnchor": "bottom",
+      "to": "svc-system-1",
+      "toAnchor": "top",
+      "label": "1x -> 5x",
+      "startFrame": 180,
+      "endFrame": 438,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 3,
+        "direction": "forward"
+      }
+    },
+    {
+      "id": "conn-elevator",
+      "from": "callout-elevator",
+      "fromAnchor": "bottom",
+      "to": "svc-elevator",
+      "toAnchor": "top",
+      "label": "5 clics",
+      "startFrame": 490,
+      "endFrame": 674,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 3,
+        "direction": "forward"
+      }
+    },
+    {
+      "id": "conn-dist-1",
+      "from": "svc-dist-app",
+      "fromAnchor": "bottom",
+      "to": "svc-dist-gw",
+      "toAnchor": "top",
+      "label": "Retry",
+      "startFrame": 720,
+      "endFrame": 904,
+      "color": "rose",
+      "packets": {
+        "enabled": true,
+        "speed": 1.6,
+        "count": 3,
+        "direction": "forward"
+      }
+    },
+    {
+      "id": "conn-dist-2",
+      "from": "svc-dist-gw",
+      "fromAnchor": "bottom",
+      "to": "svc-dist-broker",
+      "toAnchor": "top",
+      "label": "Duplicado",
+      "startFrame": 755,
+      "endFrame": 904,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2,
+        "direction": "forward"
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "svc-system-1",
+      "startFrame": 255,
+      "endFrame": 435,
+      "color": "emerald",
+      "dimOthers": false
+    },
+    {
+      "targetId": "svc-elevator",
+      "startFrame": 540,
+      "endFrame": 670,
+      "color": "amber",
+      "dimOthers": false
+    },
+    {
+      "targetId": "svc-dist-broker",
+      "startFrame": 815,
+      "endFrame": 900,
+      "color": "rose",
+      "dimOthers": true
+    },
+    {
+      "targetId": "tbl-payments",
+      "subTarget": "idempotency_key",
+      "startFrame": 925,
+      "endFrame": 1070,
+      "color": "emerald",
+      "dimOthers": true,
+      "badgeText": "No cobra doble"
+    },
+    {
+      "targetId": "code-http",
+      "subTarget": "2-3",
+      "startFrame": 1075,
+      "endFrame": 1215,
+      "color": "cyan",
+      "dimOthers": true
+    }
+  ],
+  "camera": [
+    {
+      "startFrame": 0,
+      "endFrame": 135,
+      "x": 540,
+      "y": 960,
+      "zoom": 1
+    },
+    {
+      "startFrame": 135,
+      "endFrame": 440,
+      "fitNodeIds": [
+        "svc-client-1",
+        "svc-system-1",
+        "callout-math"
+      ],
+      "zoom": 1.02
+    },
+    {
+      "startFrame": 440,
+      "endFrame": 675,
+      "fitNodeIds": [
+        "callout-elevator",
+        "svc-elevator"
+      ],
+      "zoom": 1.04
+    },
+    {
+      "startFrame": 675,
+      "endFrame": 905,
+      "fitNodeIds": [
+        "svc-dist-app",
+        "svc-dist-gw",
+        "svc-dist-broker"
+      ],
+      "zoom": 0.98
+    },
+    {
+      "startFrame": 905,
+      "endFrame": 1075,
+      "targetId": "tbl-payments",
+      "zoom": 1.08
+    },
+    {
+      "startFrame": 1075,
+      "endFrame": 1218,
+      "targetId": "code-http",
+      "zoom": 1.06
+    },
+    {
+      "startFrame": 1218,
+      "endFrame": 1368,
+      "x": 540,
+      "y": 960,
+      "zoom": 1
+    }
+  ],
+  "layer3d": {
+    "enabled": true,
+    "startFrame": 1218,
+    "endFrame": 1368,
+    "opacity": 0.92,
+    "rotationSpeed": 0.025,
+    "layers": [
+      {
+        "id": "l1",
+        "label": "Client",
+        "y": 2,
+        "color": "cyan",
+        "width": 3.4,
+        "depth": 2.2
+      },
+      {
+        "id": "l2",
+        "label": "Idempotency",
+        "y": 0.5,
+        "color": "emerald",
+        "width": 3.8,
+        "depth": 2.5
+      },
+      {
+        "id": "l3",
+        "label": "Storage",
+        "y": -1,
+        "color": "amber",
+        "width": 4.2,
+        "depth": 2.8
+      }
+    ]
+  }
+}

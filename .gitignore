@@ -1,0 +1,6 @@
+node_modules/
+salidas/
+out/
+.remotion/
+*.log
+.DS_Store

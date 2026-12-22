@@ -1,0 +1,180 @@
+{
+  "id": "example-db-video",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 720,
+  "audio": {
+    "voiceSrc": null,
+    "sfx": [
+      { "frame": 15, "sound": "pop", "volume": 0.28 },
+      { "frame": 120, "sound": "pop2", "volume": 0.26 },
+      { "frame": 230, "sound": "whoosh", "volume": 0.24 },
+      { "frame": 420, "sound": "click", "volume": 0.28 },
+      { "frame": 560, "sound": "ok", "volume": 0.3 }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "svc-api",
+      "type": "service",
+      "x": 540,
+      "y": 250,
+      "width": 520,
+      "enterAtFrame": 120,
+      "data": {
+        "label": "Orders API",
+        "subtitle": "POST /v1/orders",
+        "icon": "api-gateway",
+        "badge": "REST",
+        "status": "active",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "tbl-users",
+      "type": "db-table",
+      "x": 540,
+      "y": 585,
+      "width": 780,
+      "enterAtFrame": 15,
+      "data": {
+        "tableName": "users",
+        "engine": "PostgreSQL",
+        "columns": [
+          { "name": "id", "type": "UUID", "isPk": true, "nullable": false },
+          { "name": "email", "type": "VARCHAR(255)", "isUnique": true },
+          { "name": "created_at", "type": "TIMESTAMPTZ" }
+        ]
+      }
+    },
+    {
+      "id": "tbl-orders",
+      "type": "db-table",
+      "x": 540,
+      "y": 985,
+      "width": 780,
+      "enterAtFrame": 150,
+      "data": {
+        "tableName": "orders",
+        "engine": "PostgreSQL",
+        "columns": [
+          { "name": "id", "type": "UUID", "isPk": true, "nullable": false },
+          { "name": "user_id", "type": "UUID", "isFk": true, "nullable": false },
+          { "name": "total_cents", "type": "INTEGER" },
+          { "name": "status", "type": "VARCHAR(32)" }
+        ]
+      }
+    },
+    {
+      "id": "code-fk",
+      "type": "code-block",
+      "x": 540,
+      "y": 1310,
+      "width": 880,
+      "enterAtFrame": 410,
+      "data": {
+        "filename": "migrations/002_orders_fk.sql",
+        "language": "sql",
+        "code": "ALTER TABLE orders\nADD CONSTRAINT fk_orders_user\nFOREIGN KEY (user_id)\nREFERENCES users(id) ON DELETE RESTRICT;",
+        "typing": {
+          "startFrame": 415,
+          "endFrame": 510
+        }
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-api-orders",
+      "from": "svc-api",
+      "fromAnchor": "right",
+      "to": "tbl-orders",
+      "toAnchor": "right",
+      "label": "INSERT order",
+      "startFrame": 180,
+      "endFrame": 710,
+      "color": "emerald",
+      "packets": { "enabled": true, "speed": 1.1, "count": 2, "direction": "forward" }
+    },
+    {
+      "id": "conn-orders-users",
+      "from": "tbl-orders",
+      "fromAnchor": "col:user_id",
+      "to": "tbl-users",
+      "toAnchor": "col:id",
+      "label": "FK -> users.id",
+      "startFrame": 230,
+      "endFrame": 710,
+      "color": "cyan",
+      "packets": { "enabled": true, "speed": 1.3, "count": 2, "direction": "forward" }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "tbl-users",
+      "subTarget": "id",
+      "startFrame": 35,
+      "endFrame": 140,
+      "color": "amber",
+      "dimOthers": true,
+      "badgeText": "Primary Key"
+    },
+    {
+      "targetId": "tbl-orders",
+      "subTarget": "user_id",
+      "startFrame": 240,
+      "endFrame": 395,
+      "color": "cyan",
+      "dimOthers": true,
+      "badgeText": "Foreign Key"
+    },
+    {
+      "targetId": "code-fk",
+      "subTarget": "3-4",
+      "startFrame": 520,
+      "endFrame": 710,
+      "color": "emerald",
+      "dimOthers": true
+    }
+  ],
+  "camera": [
+    { "startFrame": 0, "endFrame": 145, "targetId": "tbl-users", "zoom": 1.08 },
+    { "startFrame": 145, "endFrame": 405, "fitNodeIds": ["tbl-users", "tbl-orders"], "zoom": 0.98 },
+    { "startFrame": 405, "endFrame": 720, "fitNodeIds": ["tbl-orders", "code-fk"], "zoom": 0.96 }
+  ],
+  "layer3d": {
+    "enabled": false
+  },
+  "captionHighlights": ["PostgreSQL", "Foreign Key", "users.id", "huérfanos", "RESTRICT"],
+  "captions": [
+    {
+      "text": "Tu tabla users ya tiene su llave primaria",
+      "startFrame": 10,
+      "endFrame": 135,
+      "accent": "amber",
+      "highlightWords": ["users"]
+    },
+    {
+      "text": "Cada pedido guarda el user_id del cliente",
+      "startFrame": 145,
+      "endFrame": 295,
+      "accent": "cyan",
+      "highlightWords": ["user_id"]
+    },
+    {
+      "text": "La Foreign Key valida contra users.id en PostgreSQL",
+      "startFrame": 300,
+      "endFrame": 445,
+      "accent": "cyan",
+      "highlightWords": ["Foreign", "Key", "users.id", "PostgreSQL"]
+    },
+    {
+      "text": "ON DELETE RESTRICT evita pedidos huérfanos",
+      "startFrame": 455,
+      "endFrame": 700,
+      "accent": "emerald",
+      "highlightWords": ["RESTRICT", "huérfanos"]
+    }
+  ]
+}
