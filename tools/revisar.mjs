@@ -1,6 +1,7 @@
-// Arquitech · REVISIÓN AUTOMÁTICA + MATRIZ 6x6 (36 fotogramas en 1 sola imagen)
+// Arquitech · REVISIÓN AUTOMÁTICA EN 2 NIVELES (ahorro máximo de tokens)
 // Uso:
-//   npm run revisar -- <slug>
+//   npm run revisar -- <slug>         → Modo rápido: 16 puntos clave + informe.txt (0 tokens de visión si todo está bien)
+//   npm run revisar -- <slug> --full  → Modo completo: matriz 6x6 (36 fotogramas) para inspección visual bajo demanda
 import { bundle } from "@remotion/bundler";
 import { renderStill, selectComposition } from "@remotion/renderer";
 import { spawnSync } from "child_process";
@@ -8,13 +9,20 @@ import path from "path";
 import fs from "fs";
 import { leerVideoActivo } from "./videoActivo.mjs";
 
-const slug = process.argv[2] ?? leerVideoActivo();
+const args = process.argv.slice(2);
+const isFull = args.includes("--full");
+const slug = args.find((a) => !a.startsWith("--")) ?? leerVideoActivo();
+
 const outDir = path.resolve("salidas", slug, "revision");
 const fotosDir = path.join(outDir, "fotos");
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(fotosDir, { recursive: true });
 
-console.log(`🔍 Preparando revisión 6x6 de «${slug}»…`);
+const totalCells = isFull ? 36 : 16;
+const cols = isFull ? 6 : 4;
+const rows = isFull ? 6 : 4;
+
+console.log(`🔍 Revisión ${isFull ? "6x6 completa" : "4x4 rápida"} de «${slug}» (${totalCells} puntos)…`);
 const serveUrl = await bundle({
   entryPoint: path.resolve("src/index.ts"),
   publicDir: path.resolve("public"),
@@ -28,9 +36,7 @@ const comp = await selectComposition({
 
 const totalFrames = comp.durationInFrames;
 const fps = comp.fps || 30;
-const totalCells = 36;
 
-// Distribuir 36 frames uniformemente cubriendo inicio, medio y fin
 const sampleFrames = [];
 for (let i = 0; i < totalCells; i++) {
   const f = Math.min(
@@ -83,13 +89,13 @@ for (let i = 0; i < sampleFrames.length; i++) {
     label: `#${String(i + 1).padStart(2, "0")} ${sec}s (f${frame})${tag}`,
     mal: avisos.length > 0,
   });
-  process.stdout.write(`\rCapturados ${i + 1}/36 fotogramas`);
+  process.stdout.write(`\rCapturados ${i + 1}/${totalCells} fotogramas`);
 }
 
 fs.rmSync(serveUrl, { recursive: true, force: true });
 
-let txt = `REVISIÓN 6x6 · ${slug} · ${new Date().toLocaleString("es-ES")}\n`;
-txt += `36 fotogramas analizados (duración total: ${(totalFrames / fps).toFixed(1)}s / ${totalFrames} frames).\n\n`;
+let txt = `REVISIÓN ${isFull ? "6x6" : "4x4"} · ${slug} · ${new Date().toLocaleString("es-ES")}\n`;
+txt += `${totalCells} fotogramas analizados (duración total: ${(totalFrames / fps).toFixed(1)}s / ${totalFrames} frames).\n\n`;
 if (logs.length === 0) {
   txt += "✅ Todo bien: 0 textos recortados, 0 nodos fuera de encuadre y 0 solapes críticos.\n";
 } else {
@@ -104,21 +110,21 @@ if (logs.length === 0) {
 
 fs.writeFileSync(path.join(outDir, "informe.txt"), txt, "utf8");
 
-let html = `<!doctype html><meta charset="utf-8"><title>Revisión 6x6 · ${slug}</title><style>body{background:#0B0F19;color:#F8FAFC;font:14px system-ui;margin:20px}pre{background:#111827;padding:14px;border-radius:10px;white-space:pre-wrap}div.g{display:grid;grid-template-columns:repeat(6,180px);gap:10px}figure{margin:0}img{width:180px;border:2px solid #334155;border-radius:8px}figure.mal img{border-color:#F43F5E}figcaption{font-size:11px;color:#94A3B8;margin-top:4px}</style><h1>Revisión 6x6 · ${slug}</h1><pre>${txt.replace(/</g, "&lt;")}</pre><div class="g">`;
+let html = `<!doctype html><meta charset="utf-8"><title>Revisión · ${slug}</title><style>body{background:#0B0F19;color:#F8FAFC;font:14px system-ui;margin:20px}pre{background:#111827;padding:14px;border-radius:10px;white-space:pre-wrap}div.g{display:grid;grid-template-columns:repeat(${cols},180px);gap:10px}figure{margin:0}img{width:180px;border:2px solid #334155;border-radius:8px}figure.mal img{border-color:#F43F5E}figcaption{font-size:11px;color:#94A3B8;margin-top:4px}</style><h1>Revisión · ${slug}</h1><pre>${txt.replace(/</g, "&lt;")}</pre><div class="g">`;
 for (const it of items) {
   html += `<figure class="${it.mal ? "mal" : ""}"><img src="fotos/${it.name}"><figcaption>${it.label}${it.mal ? " ⚠️" : ""}</figcaption></figure>`;
 }
 fs.writeFileSync(path.join(outDir, "hoja.html"), html + "</div>", "utf8");
 
-const mosaicoPath = path.join(outDir, "mosaico-6x6.png");
+const mosaicoPath = path.join(outDir, isFull ? "mosaico-6x6.png" : "mosaico-4x4.png");
 if (process.platform === "win32") {
   const manifestPath = path.join(outDir, "_mosaico.json");
   fs.writeFileSync(manifestPath, JSON.stringify(items), "utf8");
   const ps = `
 Add-Type -AssemblyName System.Drawing
 $items = Get-Content -Raw -Encoding UTF8 '${manifestPath.replace(/'/g, "''")}' | ConvertFrom-Json
-$cols = 6
-$rows = 6
+$cols = ${cols}
+$rows = ${rows}
 $cw = 180; $ch = 320; $pad = 10; $capH = 32
 $W = $pad + $cols * ($cw + $pad)
 $H = $pad + $rows * ($ch + $capH + $pad)
@@ -151,7 +157,7 @@ $g.Dispose(); $bmp.Dispose()
 }
 
 console.log("\n\n" + txt);
-console.log(`Informe:     ${path.join(outDir, "informe.txt")}`);
-if (fs.existsSync(mosaicoPath)) console.log(`Mosaico 6x6: ${mosaicoPath}`);
-console.log(`Hoja web:    ${path.join(outDir, "hoja.html")}`);
+console.log(`Informe:  ${path.join(outDir, "informe.txt")}`);
+if (fs.existsSync(mosaicoPath)) console.log(`Mosaico:  ${mosaicoPath}`);
+console.log(`Hoja web: ${path.join(outDir, "hoja.html")}`);
 process.exit(0);

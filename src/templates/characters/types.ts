@@ -1,0 +1,30 @@
+export type FurPattern = "tuxedo" | "solid" | "bicolor" | "tabby";
+export type CatHat = "none" | "top-hat" | "cap" | "beanie";
+export type CatGlasses = "none" | "round" | "square";
+export type CatNeckAccessory = "none" | "bowtie" | "tie" | "collar";
+export type CatOutfit = "none" | "hoodie" | "vest" | "lab-coat" | "jacket";
+export type CatShoes = "none" | "sneakers" | "boots" | "dress-shoes";
+export type CatPose = "idle" | "explaining" | "pointing" | "pressing" | "thinking" | "celebrating";
+export type CatExpression = "neutral" | "happy" | "focused" | "surprised" | "wink";
+
+export type Character2DConfig = {
+  id: string;
+  name: string;
+  furPattern: FurPattern;
+  furPrimary: string;
+  furSecondary: string;
+  earInnerColor: string;
+  noseColor: string;
+  eyeColor: string;
+  hat: CatHat;
+  hatColor: string;
+  hatBandColor: string;
+  glasses: CatGlasses;
+  glassesColor: string;
+  neck: CatNeckAccessory;
+  neckColor: string;
+  outfit: CatOutfit;
+  outfitColor: string;
+  shoes: CatShoes;
+  shoesColor: string;
+};

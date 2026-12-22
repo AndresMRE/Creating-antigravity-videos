@@ -1,14 +1,17 @@
-// Arquitech · FICHA RÁPIDA DE PLANTILLA (1 solo PNG)
-// Uso: npm run ficha -- db-table
+// Arquitech · FICHA RÁPIDA DE PLANTILLA O PERSONAJE (1 solo PNG)
+// Uso:
+//   npm run ficha -- db-table
+//   npm run ficha -- char:host
 import { bundle } from "@remotion/bundler";
 import { renderStill, selectComposition } from "@remotion/renderer";
 import path from "path";
 import fs from "fs";
 
 const type = process.argv[2] ?? "db-table";
+const safeName = type.replace(/[^a-zA-Z0-9_-]/g, "_");
 const outDir = path.resolve("salidas/fichas");
 fs.mkdirSync(outDir, { recursive: true });
-const outFile = path.join(outDir, `${type}.png`);
+const outFile = path.join(outDir, `${safeName}.png`);
 
 const serveUrl = await bundle({
   entryPoint: path.resolve("src/index.ts"),
@@ -26,6 +29,7 @@ try {
   await renderStill({
     composition: comp,
     serveUrl,
+    frame: 15,
     output: outFile,
     inputProps,
     imageFormat: "png",

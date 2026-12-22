@@ -1,0 +1,21 @@
+{
+  "id": "host",
+  "name": "Gato Arquitecto (Host)",
+  "furPattern": "tuxedo",
+  "furPrimary": "#1E2430",
+  "furSecondary": "#F8FAFC",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#F472B6",
+  "eyeColor": "#38BDF8",
+  "hat": "top-hat",
+  "hatColor": "#141821",
+  "hatBandColor": "#334155",
+  "glasses": "round",
+  "glassesColor": "#94A3B8",
+  "neck": "bowtie",
+  "neckColor": "#2563EB",
+  "outfit": "none",
+  "outfitColor": "#1E293B",
+  "shoes": "none",
+  "shoesColor": "#0F172A"
+}

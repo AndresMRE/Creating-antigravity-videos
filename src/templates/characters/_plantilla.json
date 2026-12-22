@@ -1,0 +1,21 @@
+{
+  "id": "plantilla-gato",
+  "name": "Plantilla Personaje Felino",
+  "furPattern": "tabby",
+  "furPrimary": "#EA580C",
+  "furSecondary": "#FED7AA",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#FB7185",
+  "eyeColor": "#10B981",
+  "hat": "cap",
+  "hatColor": "#06B6D4",
+  "hatBandColor": "#0E7490",
+  "glasses": "square",
+  "glassesColor": "#E2E8F0",
+  "neck": "collar",
+  "neckColor": "#F59E0B",
+  "outfit": "hoodie",
+  "outfitColor": "#1E293B",
+  "shoes": "sneakers",
+  "shoesColor": "#38BDF8"
+}

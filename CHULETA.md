@@ -70,6 +70,12 @@ Usa esta referencia en lugar de abrir `src/engine/`.
 }
 ```
 
+### `cat-actor` y `prop-2d` (solo para analogías cotidianas)
+```json
+{ "id": "cat-host", "type": "cat-actor", "x": 360, "y": 680, "enterAtFrame": 445, "exitAtFrame": 674, "data": { "character": "host", "pose": "pressing", "expression": "focused", "facing": "right", "scale": 1.1, "triggers": [495, 520, 545, 570, 595] } }
+{ "id": "prop-btn", "type": "prop-2d", "x": 730, "y": 650, "width": 380, "enterAtFrame": 445, "exitAtFrame": 674, "data": { "prop": "button-panel", "label": "Ascensor", "counterLabel": "Clics", "stateText": "PISO 4 · FIJO", "accent": "amber", "triggers": [495, 520, 545, 570, 595] } }
+```
+
 ### `connections` + `highlights` + `camera`
 ```json
 { "id": "c1", "from": "tbl-orders", "fromAnchor": "col:user_id", "to": "tbl-users", "toAnchor": "col:id", "label": "FK", "startFrame": 180, "endFrame": 880, "color": "cyan", "packets": { "enabled": true, "speed": 1.2, "count": 2 } }

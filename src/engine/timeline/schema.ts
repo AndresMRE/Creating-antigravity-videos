@@ -55,6 +55,24 @@ export type CalloutData = {
   accent?: AccentName;
 };
 
+export type CatActorData = {
+  character?: string;
+  pose?: "idle" | "explaining" | "pointing" | "pressing" | "thinking" | "celebrating";
+  expression?: "neutral" | "happy" | "focused" | "surprised" | "wink";
+  facing?: "left" | "right";
+  scale?: number;
+  triggers?: number[];
+};
+
+export type Prop2DData = {
+  prop: "button-panel" | "traffic-light" | "queue-counter" | "parcel-box" | "lock-shield";
+  label?: string;
+  counterLabel?: string;
+  stateText?: string;
+  accent?: AccentName;
+  triggers?: number[];
+};
+
 type BaseNode = {
   id: string;
   /** Center X in 1080x1920 world space */
@@ -86,6 +104,16 @@ export type CalloutSceneNode = BaseNode & {
   data: CalloutData;
 };
 
+export type CatActorSceneNode = BaseNode & {
+  type: "cat-actor";
+  data: CatActorData;
+};
+
+export type Prop2DSceneNode = BaseNode & {
+  type: "prop-2d";
+  data: Prop2DData;
+};
+
 export type CustomTemplateNode = BaseNode & {
   type: string;
   data: Record<string, unknown>;
@@ -96,6 +124,8 @@ export type SceneNode =
   | ServiceSceneNode
   | CodeBlockSceneNode
   | CalloutSceneNode
+  | CatActorSceneNode
+  | Prop2DSceneNode
   | CustomTemplateNode;
 
 export type ConnectionConfig = {

@@ -30,6 +30,13 @@ export const getNodeDimensions = (node: SceneNode): { width: number; height: num
   if (node.type === "callout") {
     return { width: node.width ?? 680, height: 136 };
   }
+  if (node.type === "cat-actor") {
+    const scale = (node.data as { scale?: number }).scale ?? 1;
+    return { width: 340 * scale, height: 460 * scale };
+  }
+  if (node.type === "prop-2d") {
+    return { width: node.width ?? 380, height: 260 };
+  }
   return { width: node.width ?? 520, height: 180 };
 };
 

@@ -1,52 +1,51 @@
 ---
 name: arquitech-studio
-description: Genera shorts verticales técnicos (1080x1920, 30fps) sobre arquitectura de software, bases de datos, programación, cloud e IA usando Remotion + JSON declarativo + Three.js opcional. Úsala para proponer ideas, redactar guiones, transcribir audios, armar el planning por segundos, compilar scene.json, revisar la matriz 6x6 y renderizar el MP4 final.
+description: Genera shorts verticales técnicos (1080x1920, 30fps) sobre arquitectura de software, bases de datos, programación, cloud e IA usando Remotion + JSON declarativo + personajes felinos 2D + Three.js opcional. Úsala para proponer ideas, redactar guiones, transcribir audios, armar el planning por segundos, compilar scene.json, revisar y renderizar el MP4 final.
 ---
 
 # Arquitech Studio · Flujo Modular de 5 Fases (Bajo Consumo de Tokens)
 
 Este proyecto separa estrictamente:
 - `src/engine/` → **Motor estable (NO LEER ni editar en la producción normal de videos)**.
-- `src/templates/` → **Plantillas reutilizables** (2D HTML/SVG + `Architecture3DScene.tsx` opcional).
+- `src/templates/` → **Plantillas reutilizables** (nodos técnicos 2D, `characters/`, `props/` y `Architecture3DScene.tsx` opcional).
 - `src/data/videos/<slug>/` → **Datos declarativos** (`transcription.json` + `scene.json`).
 
 ## Reglas Obligatorias de Ahorro de Tokens
 1. En **Fase 1 (Ideas)** y **Fase 2 (Guion)**, **NO leas ningún archivo de `src/`**.
 2. Lee **`INDICE.md`** primero antes de abrir cualquier código.
 3. Usa **`CHULETA.md`** para construir `scene.json` en lugar de leer `src/engine/`.
-4. Usa **`npm run transcribir -- <slug>`** para generar `transcription.json` directo en disco (nunca inventes ni copies timestamps a mano).
+4. Usa **`npm run transcribir -- <slug>`** para generar `transcription.json` directo en disco (nunca inventes timestamps).
 5. Usa **`"captionsSource": "./transcription.json"`** y **`npm run compilar -- <slug>`** para hidratar subtítulos automáticamente.
-6. Inspecciona visualmente en **1 sola imagen**: `salidas/<slug>/revision/informe.txt` + `salidas/<slug>/revision/mosaico-6x6.png`.
+6. **QA en 2 niveles:** por defecto lee solo `salidas/<slug>/revision/informe.txt` (0 tokens de visión). Solo abre `mosaico-4x4.png` / `mosaico-6x6.png` si `informe.txt` marca `⚠️` o el usuario pide corregir un detalle visual.
 
 ---
 
 ## Fase 1 · Ideas (Opcional)
 - Propón 10 ideas de shorts técnicos (40–55s) sobre programación, arquitectura, bases de datos, cloud native o agentes de IA.
-- Para cada idea entrega: título, hook inicial (<12 palabras con problema o cifra concreta), concepto visual sugerido y cierre.
+- Para cada idea entrega: título, hook inicial (<12 palabras), concepto visual sugerido y cierre.
 
-## Fase 2 · Guion para Locución
-- Redacta un guion fluido pensado para ser leído en voz alta (aprox. 95–130 palabras para ~40–50s):
-  - Hook directo en los primeros 3 segundos (sin saludos ni relleno).
-  - Frases cortas y claras, fáciles de acompañar con diagramas, tablas o código.
-  - Cierre memorable o regla práctica accionable.
-- Indica al usuario que guarde su audio en `public/videos/<slug>/input/` (`.wav`, `.mp3` o `.m4a`).
+## Fase 2 · Guion para Locución (Estructuras Recomendadas)
+Redacta un guion fluido pensado para leer en voz alta (95–130 palabras) eligiendo la estructura más adecuada:
+- **Estructura A (Técnica + Analogía):** Hook (0–4s) → Explicación técnica real → Analogía cotidiana corta (4–8s) → Código/regla práctica → Cierre.
+- **Estructura B (Error -> Fix):** Hook → Flujo/tabla con el fallo → Zoom al culpable → Fix en código → Flujo sano.
+- **Estructura C (Versus / Decisión):** Hook → Opción A → Opción B → Veredicto visual.
+- Indica al usuario guardar su audio en `public/videos/<slug>/input/`.
 
-## Fase 3 · Transcripción Local y Propuesta de Planning (Gate de Aprobación)
+## Fase 3 · Transcripción Local y Planning con Equilibrio Visual (Gate)
 1. Ejecuta `npm run transcribir -- <slug>`.
-2. Lee **`INDICE.md`** para saber qué plantillas existen y qué conviene reutilizar (o si hace falta una nueva).
-3. Presenta al usuario un **Planning detallado por segundos** alineado con las frases impresas en consola, indicando qué plantilla (`DbTableNode`, `ServiceNode`, `AnimatedConnector`, `CodeBlockOverlay`, `Architecture3DScene`, etc.), qué `highlight` y qué movimiento de cámara ocurrirá en cada tramo.
-4. **Detente y espera** la confirmación o ajustes del usuario antes de generar `scene.json`.
+2. Lee **`INDICE.md`** y aplica la **regla de equilibrio 70/30**:
+   - **70–80% Ingeniería:** diagramas, tablas SQL, conectores y código (`DbTableNode`, `ServiceNode`, `AnimatedConnector`, `CodeBlockOverlay`).
+   - **20–30% Escenarios 2D Vivos (solo cuando haya analogías físicas):** usa `cat-actor` (avatar `host` o personajes del catálogo) + `prop-2d` únicamente si la analogía cotidiana gana claridad al verse animada (máximo 1–2 tramos cortos por short).
+3. Presenta el **Planning por segundos** y **espera confirmación** del usuario antes de escribir `scene.json`.
 
 ## Fase 4 · Construcción Declarativa (`scene.json`)
-1. Si el planning aprobado requiere una plantilla inexistente, créala desde `src/templates/_plantilla.tsx`, regístrala en `src/templates/registry.ts`, verifícala con `npm run ficha -- <type>` y actualiza `INDICE.md`.
-2. Lee `CHULETA.md` y crea `src/data/videos/<slug>/scene.json` usando `"captionsSource": "./transcription.json"`, `nodes`, `connections`, `highlights`, `camera` y `audio` (`sfx` sutiles de `INDICE.md`).
+1. Si hace falta un personaje o plantilla nueva, créala desde `_plantilla.json` / `_plantilla.tsx`, regístrala, verifícala con `npm run ficha -- char:<nombre>` y actualiza `INDICE.md`.
+2. Lee `CHULETA.md` y crea `src/data/videos/<slug>/scene.json` con `"captionsSource": "./transcription.json"`.
 3. Registra la escena en `src/data/videos/index.ts` y actualiza `VIDEO_ACTIVE_DEFAULT = "<slug>"`.
-4. Ejecuta:
-   - `npm run compilar -- <slug>`
-   - `npm run comprobar` (debe terminar con 0 errores).
+4. Ejecuta `npm run compilar -- <slug>` y `npm run comprobar`.
 
-## Fase 5 · QA Matriz 6x6 y Render Final
-1. Ejecuta `npm run revisar -- <slug>`.
-2. Lee `salidas/<slug>/revision/informe.txt` y la única imagen `salidas/<slug>/revision/mosaico-6x6.png`.
-3. Verifica salud técnica (0 avisos) y alto impacto visual (ningún tramo estático largo, zoom/highlights claros, subtítulos legibles sin tapar nodos). Si algo falla, ajusta `scene.json`, re-compila y vuelve a ejecutar `npm run revisar -- <slug>`.
-4. Con todo validado, ejecuta `npm run render -- <slug>` para generar `salidas/<slug>/<slug>.mp4` (1080x1920, 30fps, audio a `-16 LUFS`) y actualiza `INDICE.md`.
+## Fase 5 · QA en 2 Niveles y Render Final
+1. Ejecuta `npm run revisar -- <slug>` (modo rápido 16 puntos; usa `--full` solo si el usuario pide matriz 6x6 completa).
+2. Lee **`salidas/<slug>/revision/informe.txt`**. Si dice `✅ Todo bien`, **no gastes tokens abriendo imágenes** y pasa directo al render.
+3. Si `informe.txt` reporta `⚠️`, o si el usuario ve el video y te pide corregir algo, abre `mosaico-4x4.png` (o `mosaico-6x6.png` con `--full`), corrige `scene.json` y repite.
+4. Ejecuta `npm run render -- <slug>` → `salidas/<slug>/<slug>.mp4` (`-16 LUFS`) y actualiza `INDICE.md`.

@@ -6,5 +6,5 @@
 4. **Transcripción directa a disco:** usa siempre `npm run transcribir -- <slug>`. Nunca inventes ni estimes timestamps manualmente.
 5. **Hidratación automática de subtítulos:** usa `"captionsSource": "./transcription.json"` + `npm run compilar -- <slug>` en lugar de copiar cientos de palabras/frames a mano.
 6. **Gate de Storyboard:** tras transcribir, presenta siempre el planning por segundos y espera la confirmación/edición del usuario antes de escribir `scene.json`.
-7. **Inspección visual en 1 sola imagen:** revisa únicamente `salidas/<slug>/revision/informe.txt` y `salidas/<slug>/revision/mosaico-6x6.png` (36 capturas).
+7. **QA en 2 niveles (0 tokens de visión por defecto):** ejecuta `npm run revisar -- <slug>` y lee solo `salidas/<slug>/revision/informe.txt`. Solo abre `mosaico-4x4.png` o `mosaico-6x6.png` (`--full`) si `informe.txt` reporta `⚠️` o si el usuario pide revisar un error visual concreto.
 8. **Mantén `INDICE.md` actualizado** cada vez que crees una plantilla o video nuevo.

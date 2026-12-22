@@ -1,8 +1,10 @@
 import React from "react";
 import type {
   CalloutSceneNode,
+  CatActorSceneNode,
   CodeBlockSceneNode,
   DbTableSceneNode,
+  Prop2DSceneNode,
   SceneNode,
   ServiceSceneNode,
 } from "../engine/timeline/schema";
@@ -11,6 +13,8 @@ import { DbTableNode } from "./DbTableNode";
 import { ServiceNode } from "./ServiceNode";
 import { CodeBlockOverlay } from "./CodeBlockOverlay";
 import { CalloutBadge } from "./CalloutBadge";
+import { CatActorNode } from "./characters/CatActorNode";
+import { InteractiveProp } from "./props/InteractiveProp";
 
 export const renderTemplateNode = (
   node: SceneNode,
@@ -39,6 +43,18 @@ export const renderTemplateNode = (
       return React.createElement(CalloutBadge, {
         key: node.id,
         node: node as CalloutSceneNode,
+        highlight,
+      });
+    case "cat-actor":
+      return React.createElement(CatActorNode, {
+        key: node.id,
+        node: node as CatActorSceneNode,
+        highlight,
+      });
+    case "prop-2d":
+      return React.createElement(InteractiveProp, {
+        key: node.id,
+        node: node as Prop2DSceneNode,
         highlight,
       });
     default:
