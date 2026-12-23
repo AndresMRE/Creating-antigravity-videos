@@ -1,0 +1,817 @@
+{
+  "id": "video-4-factor3-cloudnative",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1847,
+  "audio": {
+    "voiceSrc": "videos/video-4-factor3-cloudnative/input/factor3-cloudnative.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.12,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.26
+      },
+      {
+        "frame": 127,
+        "sound": "bleep",
+        "volume": 0.24
+      },
+      {
+        "frame": 180,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 390,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 455,
+        "sound": "pop2",
+        "volume": 0.22
+      },
+      {
+        "frame": 532,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 695,
+        "sound": "bleep",
+        "volume": 0.24
+      },
+      {
+        "frame": 760,
+        "sound": "golpe",
+        "volume": 0.2
+      },
+      {
+        "frame": 860,
+        "sound": "whoosh2",
+        "volume": 0.22
+      },
+      {
+        "frame": 920,
+        "sound": "click",
+        "volume": 0.22
+      },
+      {
+        "frame": 1020,
+        "sound": "click",
+        "volume": 0.22
+      },
+      {
+        "frame": 1148,
+        "sound": "cristal",
+        "volume": 0.24
+      },
+      {
+        "frame": 1350,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 1444,
+        "sound": "tick",
+        "volume": 0.22
+      },
+      {
+        "frame": 1635,
+        "sound": "ok",
+        "volume": 0.22
+      },
+      {
+        "frame": 1760,
+        "sound": "tech_chime",
+        "volume": 0.26
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "Cloud Native",
+    "Factor 3",
+    "configuración",
+    "Git",
+    "Wi-Fi",
+    "variables de entorno",
+    ".env",
+    ".gitignore"
+  ],
+  "captions": [
+    {
+      "text": "Si guardas contraseñas en",
+      "startFrame": 0,
+      "endFrame": 60,
+      "variant": "hero",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu código",
+      "startFrame": 61,
+      "endFrame": 96,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu aplicación ya nació",
+      "startFrame": 97,
+      "endFrame": 135,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "rota",
+      "startFrame": 136,
+      "endFrame": 177,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En Cloud Native",
+      "startFrame": 178,
+      "endFrame": 224,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el factor 3 es",
+      "startFrame": 225,
+      "endFrame": 252,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "la configuración",
+      "startFrame": 253,
+      "endFrame": 307,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Todo lo que cambias",
+      "startFrame": 308,
+      "endFrame": 334,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "según donde corra tu",
+      "startFrame": 335,
+      "endFrame": 364,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "aplicación",
+      "startFrame": 365,
+      "endFrame": 401,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "como la base de",
+      "startFrame": 402,
+      "endFrame": 439,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "datos o las llaves",
+      "startFrame": 440,
+      "endFrame": 475,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de tu API",
+      "startFrame": 476,
+      "endFrame": 531,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "El error clásico es",
+      "startFrame": 532,
+      "endFrame": 582,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "escribir esos datos en",
+      "startFrame": 583,
+      "endFrame": 616,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el código",
+      "startFrame": 617,
+      "endFrame": 651,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si lo haces",
+      "startFrame": 652,
+      "endFrame": 690,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "expone secretos en Git",
+      "startFrame": 691,
+      "endFrame": 726,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y debes recompilar cada",
+      "startFrame": 727,
+      "endFrame": 787,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "vez que algo cambia",
+      "startFrame": 788,
+      "endFrame": 859,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Pensá en un televisor",
+      "startFrame": 860,
+      "endFrame": 913,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "no abrís sus circuitos",
+      "startFrame": 914,
+      "endFrame": 950,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "para cambiar el Wi-Fi",
+      "startFrame": 951,
+      "endFrame": 1009,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Lo configurás desde afuera",
+      "startFrame": 1010,
+      "endFrame": 1046,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "según la casa donde",
+      "startFrame": 1047,
+      "endFrame": 1096,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "lo enchufes",
+      "startFrame": 1097,
+      "endFrame": 1147,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "La solución son las",
+      "startFrame": 1148,
+      "endFrame": 1180,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "variables de entorno",
+      "startFrame": 1181,
+      "endFrame": 1230,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Separás el código de",
+      "startFrame": 1231,
+      "endFrame": 1264,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "las credenciales y la",
+      "startFrame": 1265,
+      "endFrame": 1318,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "misma aplicación corre en",
+      "startFrame": 1319,
+      "endFrame": 1358,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu laptop o en",
+      "startFrame": 1359,
+      "endFrame": 1398,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "producción",
+      "startFrame": 1399,
+      "endFrame": 1443,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Hacé esta prueba hoy",
+      "startFrame": 1444,
+      "endFrame": 1498,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si hicieras público tu",
+      "startFrame": 1499,
+      "endFrame": 1534,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "repositorio",
+      "startFrame": 1535,
+      "endFrame": 1572,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "¿se filtraría alguna clave?",
+      "startFrame": 1573,
+      "endFrame": 1630,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Saca las variables de",
+      "startFrame": 1631,
+      "endFrame": 1678,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "entorno y protege tu",
+      "startFrame": 1679,
+      "endFrame": 1719,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": ".env en el .gitignore",
+      "startFrame": 1720,
+      "endFrame": 1804,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "callout-hook-top",
+      "type": "callout",
+      "x": 540,
+      "y": 310,
+      "width": 760,
+      "enterAtFrame": 6,
+      "exitAtFrame": 175,
+      "data": {
+        "badge": "ALERTA DE SEGURIDAD",
+        "title": "Secretos en el código",
+        "body": "Si guardas claves en tu repo, tu app ya nació rota.",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "code-hook",
+      "type": "code-block",
+      "x": 540,
+      "y": 820,
+      "width": 880,
+      "enterAtFrame": 18,
+      "exitAtFrame": 175,
+      "data": {
+        "filename": "config.ts",
+        "language": "typescript",
+        "code": "const DB_PASS = \"prod_12345!\";\nconst API_KEY = \"sk-live-9876\";\n// ⚠️ ¡Nunca hagas esto!"
+      }
+    },
+    {
+      "id": "callout-f3",
+      "type": "callout",
+      "x": 540,
+      "y": 270,
+      "width": 760,
+      "enterAtFrame": 180,
+      "exitAtFrame": 522,
+      "data": {
+        "badge": "12-FACTOR APP · FACTOR 3",
+        "title": "Configuración",
+        "body": "Todo lo que cambia según dónde corra tu app.",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-app-f3",
+      "type": "service",
+      "x": 540,
+      "y": 580,
+      "width": 460,
+      "enterAtFrame": 210,
+      "exitAtFrame": 522,
+      "data": {
+        "label": "Tu Aplicación",
+        "subtitle": "Dev · Staging · Prod",
+        "icon": "cloud",
+        "badge": "APP",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-db-f3",
+      "type": "service",
+      "x": 290,
+      "y": 1020,
+      "width": 420,
+      "enterAtFrame": 390,
+      "exitAtFrame": 522,
+      "data": {
+        "label": "Base de Datos",
+        "subtitle": "URL y credenciales",
+        "icon": "postgres",
+        "badge": "DB",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-api-f3",
+      "type": "service",
+      "x": 790,
+      "y": 1020,
+      "width": 420,
+      "enterAtFrame": 455,
+      "exitAtFrame": 522,
+      "data": {
+        "label": "Llaves de API",
+        "subtitle": "Tokens externos",
+        "icon": "api-gateway",
+        "badge": "KEYS",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "code-err",
+      "type": "code-block",
+      "x": 540,
+      "y": 420,
+      "width": 880,
+      "enterAtFrame": 532,
+      "exitAtFrame": 852,
+      "data": {
+        "filename": "app.ts",
+        "language": "typescript",
+        "code": "export const DB_URL =\n  \"postgres://admin:1234@prod:5432\";\n// Hardcodeado en el código"
+      }
+    },
+    {
+      "id": "svc-git-err",
+      "type": "service",
+      "x": 310,
+      "y": 950,
+      "width": 430,
+      "enterAtFrame": 690,
+      "exitAtFrame": 852,
+      "data": {
+        "label": "Repositorio Git",
+        "subtitle": "Secretos visibles",
+        "icon": "brand:git",
+        "useBrandColor": true,
+        "badge": "LEAK",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-recomp",
+      "type": "callout",
+      "x": 770,
+      "y": 950,
+      "width": 430,
+      "enterAtFrame": 754,
+      "exitAtFrame": 852,
+      "data": {
+        "badge": "FRICCIÓN",
+        "title": "Recompilar",
+        "body": "Cada cambio obliga a hacer nuevo build.",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "callout-tv",
+      "type": "callout",
+      "x": 540,
+      "y": 310,
+      "width": 780,
+      "enterAtFrame": 860,
+      "exitAtFrame": 1138,
+      "data": {
+        "badge": "ANALOGÍA",
+        "title": "Como un televisor",
+        "body": "No abrís los circuitos para cambiar el Wi-Fi; lo configurás desde afuera.",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "cat-host-tv",
+      "type": "cat-actor",
+      "x": 330,
+      "y": 840,
+      "enterAtFrame": 865,
+      "exitAtFrame": 1138,
+      "data": {
+        "character": "host",
+        "pose": "pressing",
+        "expression": "focused",
+        "facing": "right",
+        "scale": 1.1,
+        "triggers": [
+          920,
+          970,
+          1020,
+          1070
+        ]
+      }
+    },
+    {
+      "id": "prop-tv-panel",
+      "type": "prop-2d",
+      "x": 750,
+      "y": 820,
+      "width": 400,
+      "enterAtFrame": 865,
+      "exitAtFrame": 1138,
+      "data": {
+        "prop": "button-panel",
+        "label": "Ajustes TV",
+        "counterLabel": "Redes Wi-Fi",
+        "stateText": "CONFIG EXTERNA",
+        "accent": "cyan",
+        "triggers": [
+          920,
+          970,
+          1020,
+          1070
+        ]
+      }
+    },
+    {
+      "id": "code-env",
+      "type": "code-block",
+      "x": 540,
+      "y": 420,
+      "width": 880,
+      "enterAtFrame": 1148,
+      "exitAtFrame": 1438,
+      "data": {
+        "filename": "config.ts",
+        "language": "typescript",
+        "code": "export const config = {\n  dbUrl: process.env.DATABASE_URL,\n  apiKey: process.env.API_KEY,\n};"
+      }
+    },
+    {
+      "id": "svc-laptop",
+      "type": "service",
+      "x": 300,
+      "y": 1000,
+      "width": 420,
+      "enterAtFrame": 1345,
+      "exitAtFrame": 1438,
+      "data": {
+        "label": "Tu Laptop",
+        "subtitle": "Entorno Local",
+        "icon": "client",
+        "badge": "DEV",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-prod",
+      "type": "service",
+      "x": 780,
+      "y": 1000,
+      "width": 420,
+      "enterAtFrame": 1385,
+      "exitAtFrame": 1438,
+      "data": {
+        "label": "Producción",
+        "subtitle": "Servidor Cloud",
+        "icon": "cloud",
+        "badge": "PROD",
+        "accent": "violet"
+      }
+    },
+    {
+      "id": "svc-github",
+      "type": "service",
+      "x": 540,
+      "y": 450,
+      "width": 500,
+      "enterAtFrame": 1444,
+      "exitAtFrame": 1625,
+      "data": {
+        "label": "GitHub Repo",
+        "subtitle": "¿Qué pasa si lo haces público?",
+        "icon": "brand:github",
+        "useBrandColor": true,
+        "badge": "PRUEBA",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "callout-test",
+      "type": "callout",
+      "x": 540,
+      "y": 920,
+      "width": 780,
+      "enterAtFrame": 1500,
+      "exitAtFrame": 1625,
+      "data": {
+        "badge": "CHECK RÁPIDO",
+        "title": "¿Se filtraría alguna clave?",
+        "body": "Si la respuesta es sí, estás rompiendo el Factor 3.",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "code-gitignore",
+      "type": "code-block",
+      "x": 540,
+      "y": 400,
+      "width": 820,
+      "enterAtFrame": 1630,
+      "exitAtFrame": 1847,
+      "data": {
+        "filename": ".gitignore",
+        "language": "bash",
+        "code": "# Ignorar secretos locales\n.env\n.env.local"
+      }
+    },
+    {
+      "id": "cat-host-end",
+      "type": "cat-actor",
+      "x": 340,
+      "y": 980,
+      "enterAtFrame": 1635,
+      "exitAtFrame": 1847,
+      "data": {
+        "character": "host",
+        "pose": "celebrating",
+        "expression": "wink",
+        "facing": "right",
+        "scale": 1.1,
+        "triggers": [
+          1720
+        ]
+      }
+    },
+    {
+      "id": "prop-lock",
+      "type": "prop-2d",
+      "x": 750,
+      "y": 960,
+      "width": 390,
+      "enterAtFrame": 1635,
+      "exitAtFrame": 1847,
+      "data": {
+        "prop": "lock-shield",
+        "label": "Secretos",
+        "counterLabel": "Protegidos",
+        "stateText": ".env EN .gitignore",
+        "accent": "emerald",
+        "triggers": [
+          1720
+        ]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "c-f3-db",
+      "from": "svc-app-f3",
+      "fromAnchor": "bottom",
+      "to": "svc-db-f3",
+      "toAnchor": "top",
+      "label": "DB_URL",
+      "startFrame": 400,
+      "endFrame": 522,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-f3-api",
+      "from": "svc-app-f3",
+      "fromAnchor": "bottom",
+      "to": "svc-api-f3",
+      "toAnchor": "top",
+      "label": "API_KEY",
+      "startFrame": 465,
+      "endFrame": 522,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-err-git",
+      "from": "code-err",
+      "fromAnchor": "bottom",
+      "to": "svc-git-err",
+      "toAnchor": "top",
+      "label": "git push",
+      "startFrame": 695,
+      "endFrame": 852,
+      "color": "rose",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-env-dev",
+      "from": "code-env",
+      "fromAnchor": "bottom",
+      "to": "svc-laptop",
+      "toAnchor": "top",
+      "label": ".env local",
+      "startFrame": 1350,
+      "endFrame": 1438,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-env-prod",
+      "from": "code-env",
+      "fromAnchor": "bottom",
+      "to": "svc-prod",
+      "toAnchor": "top",
+      "label": "Cloud env",
+      "startFrame": 1390,
+      "endFrame": 1438,
+      "color": "violet",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "code-hook",
+      "subTarget": "1-2",
+      "startFrame": 40,
+      "endFrame": 170,
+      "color": "rose",
+      "dimOthers": false,
+      "badgeText": "EXPUESTO"
+    },
+    {
+      "targetId": "code-env",
+      "subTarget": "2-3",
+      "startFrame": 1180,
+      "endFrame": 1435,
+      "color": "emerald",
+      "dimOthers": false,
+      "badgeText": "ENV VARS"
+    }
+  ],
+  "camera": []
+}

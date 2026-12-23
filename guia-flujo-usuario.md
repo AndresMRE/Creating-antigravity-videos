@@ -19,13 +19,18 @@ Guarda tu grabación en:
 ```text
 public/videos/<slug>/input/voz.wav   (también acepta .mp3 o .m4a)
 ```
-*(Ejemplo: `public/videos/video-1-postgres-fk/input/voz.wav`)*
+*(Si ya lo editaste/filtraste tú mismo, puedes nombrarlo ej. `voz-editado.wav` o simplemente avisarle al agente en el prompt).*
 
-Luego pídele al agente:
-> Ya dejé el audio en `public/videos/<slug>/input/`. Usa `arquitech-studio` para transcribirlo, revisar `INDICE.md` y proponerme el planning detallado por segundos de qué mostrar en pantalla. Espera mi confirmación antes de generar el video.
+- **Si tu audio YA está editado/filtrado por ti (no aplicar filtros):**
+  > Ya dejé el audio en `public/videos/<slug>/input/` (**ya está editado y filtrado, no le apliques filtros de audio**). Usa `arquitech-studio` para transcribirlo, revisar `INDICE.md` y proponerme el planning detallado por segundos de qué mostrar en pantalla. Espera mi confirmación antes de generar el video.
+
+- **Si tu audio está crudo / sin editar (aplicar normalización `-16 LUFS`):**
+  > Ya dejé el audio en `public/videos/<slug>/input/` (**es audio crudo sin filtros, aplica normalización**). Usa `arquitech-studio` para transcribirlo, revisar `INDICE.md` y proponerme el planning detallado por segundos de qué mostrar en pantalla. Espera mi confirmación antes de generar el video.
 
 ---
 
 ### Paso 4 · Confirmar (o ajustar) el Planning y generar el video
 Si quieres cambiar algo, respóndele en lenguaje natural (ej. *"en el segundo 12 muestra mejor un bloque de código SQL y haz zoom a la columna user_id"*). Cuando estés conforme:
-> Confirmado el planning. Genera el video `<slug>`, pasa `npm run revisar` hasta que `informe.txt` y `mosaico-6x6.png` queden perfectos, y renderiza el MP4 final en `salidas/<slug>/<slug>.mp4`.
+> Confirmado el planning. Genera el video `<slug>`, pasa `npm run revisar` hasta que `informe.txt` salga limpio y renderiza el MP4 final en `salidas/<slug>/<slug>.mp4`.
+
+*(Si corres el render manualmente desde terminal y quieres saltarte los filtros de audio: `npm run render -- <slug> --sin-filtros`).*

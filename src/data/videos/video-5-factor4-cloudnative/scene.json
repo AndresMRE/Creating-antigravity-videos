@@ -1,0 +1,1107 @@
+{
+  "id": "video-5-factor4-cloudnative",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2282,
+  "audio": {
+    "voiceSrc": "videos/video-5-factor4-cloudnative/input/factor4-cloudnative.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.12,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.25
+      },
+      {
+        "frame": 115,
+        "sound": "bleep",
+        "volume": 0.22
+      },
+      {
+        "frame": 200,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 455,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 545,
+        "sound": "pop2",
+        "volume": 0.22
+      },
+      {
+        "frame": 650,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 770,
+        "sound": "cristal",
+        "volume": 0.22
+      },
+      {
+        "frame": 965,
+        "sound": "whoosh2",
+        "volume": 0.2
+      },
+      {
+        "frame": 1185,
+        "sound": "enchufe",
+        "volume": 0.25
+      },
+      {
+        "frame": 1280,
+        "sound": "click",
+        "volume": 0.22
+      },
+      {
+        "frame": 1430,
+        "sound": "ok",
+        "volume": 0.22
+      },
+      {
+        "frame": 1540,
+        "sound": "whoosh3",
+        "volume": 0.2
+      },
+      {
+        "frame": 1735,
+        "sound": "tick",
+        "volume": 0.22
+      },
+      {
+        "frame": 1850,
+        "sound": "logro",
+        "volume": 0.22
+      },
+      {
+        "frame": 1915,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 2175,
+        "sound": "tech_chime",
+        "volume": 0.25
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "Factor 4",
+    "Cloud Native",
+    "Backing Services",
+    "PostgreSQL",
+    "Redis",
+    "URL",
+    "variables de entorno",
+    "Factor 5"
+  ],
+  "captions": [
+    {
+      "text": "¿Cambiar de base de",
+      "startFrame": 0,
+      "endFrame": 28,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "datos te obliga a",
+      "startFrame": 29,
+      "endFrame": 49,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tocar tu código?",
+      "startFrame": 50,
+      "endFrame": 93,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Entonces",
+      "startFrame": 94,
+      "endFrame": 114,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "estás rompiendo el Factor",
+      "startFrame": 115,
+      "endFrame": 141,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "4 de Cloud Native",
+      "startFrame": 142,
+      "endFrame": 195,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Este factor habla de",
+      "startFrame": 196,
+      "endFrame": 238,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "los servicios de respaldo",
+      "startFrame": 239,
+      "endFrame": 286,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "o Backing Services",
+      "startFrame": 287,
+      "endFrame": 331,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Son todas las piezas",
+      "startFrame": 332,
+      "endFrame": 361,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "externas que tu aplicación",
+      "startFrame": 362,
+      "endFrame": 394,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "necesita para funcionar",
+      "startFrame": 395,
+      "endFrame": 452,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Una base de datos",
+      "startFrame": 453,
+      "endFrame": 477,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "como PostgreSQL",
+      "startFrame": 478,
+      "endFrame": 540,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "una caché como Redis",
+      "startFrame": 541,
+      "endFrame": 591,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "o un servicio de",
+      "startFrame": 592,
+      "endFrame": 618,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "correos",
+      "startFrame": 619,
+      "endFrame": 648,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "La regla es muy",
+      "startFrame": 649,
+      "endFrame": 681,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "clara",
+      "startFrame": 682,
+      "endFrame": 712,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Tu aplicación debe verlos",
+      "startFrame": 713,
+      "endFrame": 755,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "como recursos intercambiables",
+      "startFrame": 756,
+      "endFrame": 792,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Sin importar si están",
+      "startFrame": 793,
+      "endFrame": 845,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "corriendo en tu propia",
+      "startFrame": 846,
+      "endFrame": 871,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "computadora o en un",
+      "startFrame": 872,
+      "endFrame": 912,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "servidor en la nube",
+      "startFrame": 913,
+      "endFrame": 959,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Pensalo como un enchufe",
+      "startFrame": 960,
+      "endFrame": 996,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "eléctrico",
+      "startFrame": 997,
+      "endFrame": 1029,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si cambias de lámpara",
+      "startFrame": 1030,
+      "endFrame": 1054,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "o la llevas a",
+      "startFrame": 1055,
+      "endFrame": 1074,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "otro cuarto",
+      "startFrame": 1075,
+      "endFrame": 1098,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "no rompes la pared",
+      "startFrame": 1099,
+      "endFrame": 1125,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "para recablear",
+      "startFrame": 1126,
+      "endFrame": 1168,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Solo desconectas una y",
+      "startFrame": 1169,
+      "endFrame": 1221,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "enchufas la otra",
+      "startFrame": 1222,
+      "endFrame": 1275,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En lugar de escribir",
+      "startFrame": 1276,
+      "endFrame": 1303,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "una dirección IP fija",
+      "startFrame": 1304,
+      "endFrame": 1343,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "o credenciales directo en",
+      "startFrame": 1344,
+      "endFrame": 1385,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu código",
+      "startFrame": 1386,
+      "endFrame": 1415,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "usa una URL de",
+      "startFrame": 1416,
+      "endFrame": 1452,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "conexión segura en tus",
+      "startFrame": 1453,
+      "endFrame": 1488,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "variables de entorno",
+      "startFrame": 1489,
+      "endFrame": 1534,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Así",
+      "startFrame": 1535,
+      "endFrame": 1557,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu código solo lee esa",
+      "startFrame": 1558,
+      "endFrame": 1594,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "variable",
+      "startFrame": 1595,
+      "endFrame": 1626,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si mañana pasas de",
+      "startFrame": 1627,
+      "endFrame": 1669,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu base de datos",
+      "startFrame": 1670,
+      "endFrame": 1698,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "local a una en",
+      "startFrame": 1699,
+      "endFrame": 1722,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "la nube",
+      "startFrame": 1723,
+      "endFrame": 1746,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "solo actualizas esa URL",
+      "startFrame": 1747,
+      "endFrame": 1784,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en la configuración sin",
+      "startFrame": 1785,
+      "endFrame": 1835,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "modificar ni una línea",
+      "startFrame": 1836,
+      "endFrame": 1870,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de código",
+      "startFrame": 1871,
+      "endFrame": 1908,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Revisa tu proyecto hoy",
+      "startFrame": 1909,
+      "endFrame": 1960,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si ves IPs fijas",
+      "startFrame": 1961,
+      "endFrame": 2019,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "o rutas fijas en",
+      "startFrame": 2020,
+      "endFrame": 2047,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu código",
+      "startFrame": 2048,
+      "endFrame": 2075,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cámbialas por una URL",
+      "startFrame": 2076,
+      "endFrame": 2110,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en las variables de",
+      "startFrame": 2111,
+      "endFrame": 2136,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "entorno",
+      "startFrame": 2137,
+      "endFrame": 2173,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Guarda este video y",
+      "startFrame": 2174,
+      "endFrame": 2203,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "sígueme para el Factor",
+      "startFrame": 2204,
+      "endFrame": 2227,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "5",
+      "startFrame": 2228,
+      "endFrame": 2251,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "callout-hook",
+      "type": "callout",
+      "x": 540,
+      "y": 270,
+      "width": 840,
+      "enterAtFrame": 0,
+      "exitAtFrame": 190,
+      "data": {
+        "badge": "CLOUD NATIVE · FACTOR 4",
+        "title": "Backing Services",
+        "body": "¿Cambiar de base de datos rompe tu código?",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-hook-app",
+      "type": "service",
+      "x": 300,
+      "y": 580,
+      "width": 400,
+      "enterAtFrame": 10,
+      "exitAtFrame": 190,
+      "data": {
+        "label": "Tu App",
+        "subtitle": "Acoplada a IP fija",
+        "icon": "microservice",
+        "badge": "APP",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-hook-db",
+      "type": "service",
+      "x": 780,
+      "y": 580,
+      "width": 400,
+      "enterAtFrame": 25,
+      "exitAtFrame": 190,
+      "data": {
+        "label": "PostgreSQL",
+        "subtitle": "192.168.1.50:5432",
+        "icon": "brand:postgresql",
+        "useBrandColor": true,
+        "badge": "DB",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "code-hook",
+      "type": "code-block",
+      "x": 540,
+      "y": 980,
+      "width": 860,
+      "enterAtFrame": 55,
+      "exitAtFrame": 190,
+      "data": {
+        "filename": "db.ts",
+        "language": "typescript",
+        "code": "// ❌ Acoplado a una IP fija\nconst db = connect(\"192.168.1.50\", 5432);"
+      }
+    },
+    {
+      "id": "callout-bs",
+      "type": "callout",
+      "x": 540,
+      "y": 260,
+      "width": 840,
+      "enterAtFrame": 196,
+      "exitAtFrame": 640,
+      "data": {
+        "badge": "BACKING SERVICES",
+        "title": "Servicios de respaldo",
+        "body": "Piezas externas que tu app necesita para funcionar",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-app-hub",
+      "type": "service",
+      "x": 540,
+      "y": 540,
+      "width": 440,
+      "enterAtFrame": 215,
+      "exitAtFrame": 640,
+      "data": {
+        "label": "Tu Aplicación",
+        "subtitle": "Consume recursos externos",
+        "icon": "microservice",
+        "badge": "CORE",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-bs-pg",
+      "type": "service",
+      "x": 280,
+      "y": 920,
+      "width": 380,
+      "enterAtFrame": 453,
+      "exitAtFrame": 640,
+      "data": {
+        "label": "PostgreSQL",
+        "subtitle": "Base de datos",
+        "icon": "brand:postgresql",
+        "useBrandColor": true,
+        "badge": "SQL",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-bs-redis",
+      "type": "service",
+      "x": 800,
+      "y": 920,
+      "width": 380,
+      "enterAtFrame": 541,
+      "exitAtFrame": 640,
+      "data": {
+        "label": "Redis",
+        "subtitle": "Caché en memoria",
+        "icon": "brand:redis",
+        "useBrandColor": true,
+        "badge": "CACHE",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-bs-mail",
+      "type": "service",
+      "x": 540,
+      "y": 1220,
+      "width": 440,
+      "enterAtFrame": 595,
+      "exitAtFrame": 640,
+      "data": {
+        "label": "Servicio SMTP",
+        "subtitle": "Envío de correos",
+        "icon": "cloud",
+        "badge": "EMAIL",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "callout-rule",
+      "type": "callout",
+      "x": 540,
+      "y": 260,
+      "width": 840,
+      "enterAtFrame": 649,
+      "exitAtFrame": 950,
+      "data": {
+        "badge": "LA REGLA",
+        "title": "Recursos intercambiables",
+        "body": "Local o en la nube: tu app los trata igual",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-rule-app",
+      "type": "service",
+      "x": 540,
+      "y": 560,
+      "width": 460,
+      "enterAtFrame": 665,
+      "exitAtFrame": 950,
+      "data": {
+        "label": "Tu Aplicación",
+        "subtitle": "Mismo código fuente",
+        "icon": "microservice",
+        "badge": "APP",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-env-local",
+      "type": "service",
+      "x": 290,
+      "y": 1020,
+      "width": 400,
+      "enterAtFrame": 780,
+      "exitAtFrame": 950,
+      "data": {
+        "label": "Entorno Local",
+        "subtitle": "Docker en tu PC",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "LOCAL",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-env-cloud",
+      "type": "service",
+      "x": 790,
+      "y": 1020,
+      "width": 400,
+      "enterAtFrame": 870,
+      "exitAtFrame": 950,
+      "data": {
+        "label": "Servidor Cloud",
+        "subtitle": "AWS / Nube gestionada",
+        "icon": "brand:amazonwebservices",
+        "useBrandColor": true,
+        "badge": "CLOUD",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-plug",
+      "type": "callout",
+      "x": 540,
+      "y": 270,
+      "width": 820,
+      "enterAtFrame": 960,
+      "exitAtFrame": 1260,
+      "data": {
+        "badge": "ANALOGÍA",
+        "title": "Como un enchufe eléctrico",
+        "body": "Cambias la lámpara, no el cableado de la pared",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "cat-host",
+      "type": "cat-actor",
+      "x": 340,
+      "y": 820,
+      "enterAtFrame": 965,
+      "exitAtFrame": 1260,
+      "data": {
+        "character": "host",
+        "pose": "explaining",
+        "expression": "happy",
+        "facing": "right",
+        "scale": 1.15,
+        "triggers": [
+          1035,
+          1175,
+          1220
+        ]
+      }
+    },
+    {
+      "id": "prop-plug",
+      "type": "prop-2d",
+      "x": 740,
+      "y": 790,
+      "width": 380,
+      "enterAtFrame": 965,
+      "exitAtFrame": 1260,
+      "data": {
+        "prop": "button-panel",
+        "label": "Enchufe",
+        "counterLabel": "Cambios",
+        "stateText": "CONECTA / DESCONECTA",
+        "accent": "amber",
+        "triggers": [
+          1175,
+          1220
+        ]
+      }
+    },
+    {
+      "id": "code-vs",
+      "type": "code-block",
+      "x": 540,
+      "y": 580,
+      "width": 880,
+      "enterAtFrame": 1276,
+      "exitAtFrame": 1525,
+      "data": {
+        "filename": "config.ts",
+        "language": "typescript",
+        "code": "// ❌ IP fija y credenciales en código\nconst url = \"postgres://admin:1234@192.168.1.50/app\";\n\n// ✅ URL segura en variable de entorno\nconst url = process.env.DATABASE_URL;",
+        "typing": {
+          "startFrame": 1285,
+          "endFrame": 1440
+        }
+      }
+    },
+    {
+      "id": "callout-env",
+      "type": "callout",
+      "x": 540,
+      "y": 1080,
+      "width": 820,
+      "enterAtFrame": 1415,
+      "exitAtFrame": 1525,
+      "data": {
+        "badge": "VARIABLES DE ENTORNO",
+        "title": "Sin secretos ni IPs en código",
+        "body": "Tu app solo lee process.env.DATABASE_URL",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "code-dotenv",
+      "type": "code-block",
+      "x": 540,
+      "y": 380,
+      "width": 880,
+      "enterAtFrame": 1535,
+      "exitAtFrame": 1900,
+      "data": {
+        "filename": ".env (Configuración)",
+        "language": "bash",
+        "code": "# Cambias aquí, sin tocar el código:\nDATABASE_URL=postgres://user:pass@cloud-db:5432/app"
+      }
+    },
+    {
+      "id": "svc-app-clean",
+      "type": "service",
+      "x": 540,
+      "y": 760,
+      "width": 440,
+      "enterAtFrame": 1550,
+      "exitAtFrame": 1900,
+      "data": {
+        "label": "Tu Aplicación",
+        "subtitle": "0 líneas modificadas ✓",
+        "icon": "microservice",
+        "badge": "APP",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-db-local",
+      "type": "service",
+      "x": 290,
+      "y": 1160,
+      "width": 380,
+      "enterAtFrame": 1627,
+      "exitAtFrame": 1900,
+      "data": {
+        "label": "DB Local",
+        "subtitle": "localhost:5432",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "ANTES",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-db-cloud",
+      "type": "service",
+      "x": 790,
+      "y": 1160,
+      "width": 380,
+      "enterAtFrame": 1720,
+      "exitAtFrame": 1900,
+      "data": {
+        "label": "DB en la Nube",
+        "subtitle": "cloud-db:5432",
+        "icon": "brand:postgresql",
+        "useBrandColor": true,
+        "badge": "AHORA",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-action",
+      "type": "callout",
+      "x": 540,
+      "y": 380,
+      "width": 860,
+      "enterAtFrame": 1909,
+      "exitAtFrame": 2282,
+      "data": {
+        "badge": "CHECKLIST DE HOY",
+        "title": "Audita tus conexiones",
+        "body": "❌ Borra IPs o rutas fijas en código\n✅ Mueve todo a URLs en .env",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-outro",
+      "type": "service",
+      "x": 540,
+      "y": 880,
+      "width": 520,
+      "enterAtFrame": 2150,
+      "exitAtFrame": 2282,
+      "data": {
+        "label": "Factor 4 Completado",
+        "subtitle": "Guarda y sígueme para el Factor 5",
+        "icon": "cloud",
+        "badge": "CLOUD NATIVE",
+        "accent": "violet"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "c-hook",
+      "from": "svc-hook-app",
+      "fromAnchor": "right",
+      "to": "svc-hook-db",
+      "toAnchor": "left",
+      "label": "IP FIJA ❌",
+      "startFrame": 35,
+      "endFrame": 190,
+      "color": "rose",
+      "packets": {
+        "enabled": true,
+        "speed": 1,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-bs-pg",
+      "from": "svc-app-hub",
+      "fromAnchor": "bottom",
+      "to": "svc-bs-pg",
+      "toAnchor": "top",
+      "startFrame": 465,
+      "endFrame": 640,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-bs-redis",
+      "from": "svc-app-hub",
+      "fromAnchor": "bottom",
+      "to": "svc-bs-redis",
+      "toAnchor": "top",
+      "startFrame": 550,
+      "endFrame": 640,
+      "color": "rose",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-bs-mail",
+      "from": "svc-app-hub",
+      "fromAnchor": "bottom",
+      "to": "svc-bs-mail",
+      "toAnchor": "top",
+      "startFrame": 600,
+      "endFrame": 640,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-rule-local",
+      "from": "svc-rule-app",
+      "fromAnchor": "bottom",
+      "to": "svc-env-local",
+      "toAnchor": "top",
+      "label": "DEV",
+      "startFrame": 790,
+      "endFrame": 950,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.1,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-rule-cloud",
+      "from": "svc-rule-app",
+      "fromAnchor": "bottom",
+      "to": "svc-env-cloud",
+      "toAnchor": "top",
+      "label": "PROD",
+      "startFrame": 880,
+      "endFrame": 950,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.1,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-env-app",
+      "from": "code-dotenv",
+      "fromAnchor": "bottom",
+      "to": "svc-app-clean",
+      "toAnchor": "top",
+      "label": "URL",
+      "startFrame": 1560,
+      "endFrame": 1900,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1,
+        "count": 1
+      }
+    },
+    {
+      "id": "c-app-local",
+      "from": "svc-app-clean",
+      "fromAnchor": "bottom",
+      "to": "svc-db-local",
+      "toAnchor": "top",
+      "label": "LOCAL",
+      "startFrame": 1640,
+      "endFrame": 1735,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-app-cloud",
+      "from": "svc-app-clean",
+      "fromAnchor": "bottom",
+      "to": "svc-db-cloud",
+      "toAnchor": "top",
+      "label": "CLOUD ✓",
+      "startFrame": 1740,
+      "endFrame": 1900,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "code-hook",
+      "subTarget": "2",
+      "startFrame": 94,
+      "endFrame": 185,
+      "color": "rose",
+      "dimOthers": false,
+      "badgeText": "ROMPE FACTOR 4"
+    },
+    {
+      "targetId": "code-vs",
+      "subTarget": "2",
+      "startFrame": 1310,
+      "endFrame": 1410,
+      "color": "rose",
+      "dimOthers": false,
+      "badgeText": "❌ IP FIJA"
+    },
+    {
+      "targetId": "code-vs",
+      "subTarget": "5",
+      "startFrame": 1425,
+      "endFrame": 1520,
+      "color": "emerald",
+      "dimOthers": false,
+      "badgeText": "✅ ENV VAR"
+    }
+  ],
+  "camera": []
+}

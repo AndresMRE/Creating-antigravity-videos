@@ -218,6 +218,7 @@ export type SceneConfig = {
     voiceSrc?: string | null;
     musicSrc?: string | null;
     musicVolume?: number;
+    skipFilters?: boolean;
     sfx?: SfxCue[];
   };
   nodes: SceneNode[];

@@ -20,6 +20,7 @@ Usa esta referencia en lugar de abrir `src/engine/`.
     "voiceSrc": "videos/<slug>/input/<archivo_audio>",
     "musicSrc": "sfx/music/tech_pulse.wav",
     "musicVolume": 0.12,
+    "skipFilters": false,
     "sfx": [
       { "frame": 0, "sound": "brand_intro", "volume": 0.25 },
       { "frame": 180, "sound": "whoosh", "volume": 0.22 },

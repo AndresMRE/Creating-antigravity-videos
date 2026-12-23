@@ -1,0 +1,1074 @@
+{
+  "slug": "video-4-factor3-cloudnative",
+  "durationSec": 61.58,
+  "durationInFrames": 1847,
+  "fps": 30,
+  "words": [
+    {
+      "word": "Si",
+      "start": 0.0,
+      "end": 0.98,
+      "startFrame": 0,
+      "endFrame": 29
+    },
+    {
+      "word": "guardas",
+      "start": 0.98,
+      "end": 1.28,
+      "startFrame": 29,
+      "endFrame": 38
+    },
+    {
+      "word": "contraseñas",
+      "start": 1.28,
+      "end": 1.9,
+      "startFrame": 38,
+      "endFrame": 57
+    },
+    {
+      "word": "en",
+      "start": 1.9,
+      "end": 2.04,
+      "startFrame": 57,
+      "endFrame": 61
+    },
+    {
+      "word": "tu",
+      "start": 2.04,
+      "end": 2.14,
+      "startFrame": 61,
+      "endFrame": 64
+    },
+    {
+      "word": "código,",
+      "start": 2.14,
+      "end": 2.36,
+      "startFrame": 64,
+      "endFrame": 71
+    },
+    {
+      "word": "tu",
+      "start": 3.24,
+      "end": 3.36,
+      "startFrame": 97,
+      "endFrame": 101
+    },
+    {
+      "word": "aplicación",
+      "start": 3.36,
+      "end": 3.86,
+      "startFrame": 101,
+      "endFrame": 116
+    },
+    {
+      "word": "ya",
+      "start": 3.86,
+      "end": 4.22,
+      "startFrame": 116,
+      "endFrame": 127
+    },
+    {
+      "word": "nació",
+      "start": 4.22,
+      "end": 4.54,
+      "startFrame": 127,
+      "endFrame": 136
+    },
+    {
+      "word": "rota.",
+      "start": 4.54,
+      "end": 5.0,
+      "startFrame": 136,
+      "endFrame": 150
+    },
+    {
+      "word": "En",
+      "start": 5.92,
+      "end": 6.24,
+      "startFrame": 178,
+      "endFrame": 187
+    },
+    {
+      "word": "Cloud",
+      "start": 6.24,
+      "end": 6.42,
+      "startFrame": 187,
+      "endFrame": 193
+    },
+    {
+      "word": "Native,",
+      "start": 6.42,
+      "end": 6.72,
+      "startFrame": 193,
+      "endFrame": 202
+    },
+    {
+      "word": "el",
+      "start": 7.5,
+      "end": 7.58,
+      "startFrame": 225,
+      "endFrame": 227
+    },
+    {
+      "word": "factor",
+      "start": 7.58,
+      "end": 7.8,
+      "startFrame": 227,
+      "endFrame": 234
+    },
+    {
+      "word": "3",
+      "start": 7.8,
+      "end": 8.16,
+      "startFrame": 234,
+      "endFrame": 245
+    },
+    {
+      "word": "es",
+      "start": 8.16,
+      "end": 8.44,
+      "startFrame": 245,
+      "endFrame": 253
+    },
+    {
+      "word": "la",
+      "start": 8.44,
+      "end": 8.56,
+      "startFrame": 253,
+      "endFrame": 257
+    },
+    {
+      "word": "configuración.",
+      "start": 8.56,
+      "end": 9.08,
+      "startFrame": 257,
+      "endFrame": 272
+    },
+    {
+      "word": "Todo",
+      "start": 10.26,
+      "end": 10.56,
+      "startFrame": 308,
+      "endFrame": 317
+    },
+    {
+      "word": "lo",
+      "start": 10.56,
+      "end": 10.74,
+      "startFrame": 317,
+      "endFrame": 322
+    },
+    {
+      "word": "que",
+      "start": 10.74,
+      "end": 10.84,
+      "startFrame": 322,
+      "endFrame": 325
+    },
+    {
+      "word": "cambias",
+      "start": 10.84,
+      "end": 11.16,
+      "startFrame": 325,
+      "endFrame": 335
+    },
+    {
+      "word": "según",
+      "start": 11.16,
+      "end": 11.52,
+      "startFrame": 335,
+      "endFrame": 346
+    },
+    {
+      "word": "donde",
+      "start": 11.52,
+      "end": 11.76,
+      "startFrame": 346,
+      "endFrame": 353
+    },
+    {
+      "word": "corra",
+      "start": 11.76,
+      "end": 12.04,
+      "startFrame": 353,
+      "endFrame": 361
+    },
+    {
+      "word": "tu",
+      "start": 12.04,
+      "end": 12.16,
+      "startFrame": 361,
+      "endFrame": 365
+    },
+    {
+      "word": "aplicación,",
+      "start": 12.16,
+      "end": 12.72,
+      "startFrame": 365,
+      "endFrame": 382
+    },
+    {
+      "word": "como",
+      "start": 13.4,
+      "end": 14.14,
+      "startFrame": 402,
+      "endFrame": 424
+    },
+    {
+      "word": "la",
+      "start": 14.14,
+      "end": 14.28,
+      "startFrame": 424,
+      "endFrame": 428
+    },
+    {
+      "word": "base",
+      "start": 14.28,
+      "end": 14.52,
+      "startFrame": 428,
+      "endFrame": 436
+    },
+    {
+      "word": "de",
+      "start": 14.52,
+      "end": 14.66,
+      "startFrame": 436,
+      "endFrame": 440
+    },
+    {
+      "word": "datos",
+      "start": 14.66,
+      "end": 14.92,
+      "startFrame": 440,
+      "endFrame": 448
+    },
+    {
+      "word": "o",
+      "start": 14.92,
+      "end": 15.52,
+      "startFrame": 448,
+      "endFrame": 466
+    },
+    {
+      "word": "las",
+      "start": 15.52,
+      "end": 15.64,
+      "startFrame": 466,
+      "endFrame": 469
+    },
+    {
+      "word": "llaves",
+      "start": 15.64,
+      "end": 15.86,
+      "startFrame": 469,
+      "endFrame": 476
+    },
+    {
+      "word": "de",
+      "start": 15.86,
+      "end": 16.12,
+      "startFrame": 476,
+      "endFrame": 484
+    },
+    {
+      "word": "tu",
+      "start": 16.12,
+      "end": 16.46,
+      "startFrame": 484,
+      "endFrame": 494
+    },
+    {
+      "word": "API.",
+      "start": 16.46,
+      "end": 16.72,
+      "startFrame": 494,
+      "endFrame": 502
+    },
+    {
+      "word": "El",
+      "start": 17.72,
+      "end": 18.32,
+      "startFrame": 532,
+      "endFrame": 550
+    },
+    {
+      "word": "error",
+      "start": 18.32,
+      "end": 18.5,
+      "startFrame": 550,
+      "endFrame": 555
+    },
+    {
+      "word": "clásico",
+      "start": 18.5,
+      "end": 19.0,
+      "startFrame": 555,
+      "endFrame": 570
+    },
+    {
+      "word": "es",
+      "start": 19.0,
+      "end": 19.44,
+      "startFrame": 570,
+      "endFrame": 583
+    },
+    {
+      "word": "escribir",
+      "start": 19.44,
+      "end": 19.88,
+      "startFrame": 583,
+      "endFrame": 596
+    },
+    {
+      "word": "esos",
+      "start": 19.88,
+      "end": 20.08,
+      "startFrame": 596,
+      "endFrame": 602
+    },
+    {
+      "word": "datos",
+      "start": 20.08,
+      "end": 20.38,
+      "startFrame": 602,
+      "endFrame": 611
+    },
+    {
+      "word": "en",
+      "start": 20.38,
+      "end": 20.56,
+      "startFrame": 611,
+      "endFrame": 617
+    },
+    {
+      "word": "el",
+      "start": 20.56,
+      "end": 20.68,
+      "startFrame": 617,
+      "endFrame": 620
+    },
+    {
+      "word": "código.",
+      "start": 20.68,
+      "end": 20.98,
+      "startFrame": 620,
+      "endFrame": 629
+    },
+    {
+      "word": "Si",
+      "start": 21.74,
+      "end": 22.0,
+      "startFrame": 652,
+      "endFrame": 660
+    },
+    {
+      "word": "lo",
+      "start": 22.0,
+      "end": 22.12,
+      "startFrame": 660,
+      "endFrame": 664
+    },
+    {
+      "word": "haces,",
+      "start": 22.12,
+      "end": 22.38,
+      "startFrame": 664,
+      "endFrame": 671
+    },
+    {
+      "word": "expone",
+      "start": 23.04,
+      "end": 23.4,
+      "startFrame": 691,
+      "endFrame": 702
+    },
+    {
+      "word": "secretos",
+      "start": 23.4,
+      "end": 23.86,
+      "startFrame": 702,
+      "endFrame": 716
+    },
+    {
+      "word": "en",
+      "start": 23.86,
+      "end": 24.0,
+      "startFrame": 716,
+      "endFrame": 720
+    },
+    {
+      "word": "Git",
+      "start": 24.0,
+      "end": 24.22,
+      "startFrame": 720,
+      "endFrame": 727
+    },
+    {
+      "word": "y",
+      "start": 24.22,
+      "end": 25.14,
+      "startFrame": 727,
+      "endFrame": 754
+    },
+    {
+      "word": "debes",
+      "start": 25.14,
+      "end": 25.38,
+      "startFrame": 754,
+      "endFrame": 761
+    },
+    {
+      "word": "recompilar",
+      "start": 25.38,
+      "end": 25.84,
+      "startFrame": 761,
+      "endFrame": 775
+    },
+    {
+      "word": "cada",
+      "start": 25.84,
+      "end": 26.26,
+      "startFrame": 775,
+      "endFrame": 788
+    },
+    {
+      "word": "vez",
+      "start": 26.26,
+      "end": 26.58,
+      "startFrame": 788,
+      "endFrame": 797
+    },
+    {
+      "word": "que",
+      "start": 26.58,
+      "end": 26.84,
+      "startFrame": 797,
+      "endFrame": 805
+    },
+    {
+      "word": "algo",
+      "start": 26.84,
+      "end": 27.02,
+      "startFrame": 805,
+      "endFrame": 811
+    },
+    {
+      "word": "cambia.",
+      "start": 27.02,
+      "end": 27.46,
+      "startFrame": 811,
+      "endFrame": 824
+    },
+    {
+      "word": "Pensá",
+      "start": 28.66,
+      "end": 29.22,
+      "startFrame": 860,
+      "endFrame": 877
+    },
+    {
+      "word": "en",
+      "start": 29.22,
+      "end": 29.3,
+      "startFrame": 877,
+      "endFrame": 879
+    },
+    {
+      "word": "un",
+      "start": 29.3,
+      "end": 29.38,
+      "startFrame": 879,
+      "endFrame": 881
+    },
+    {
+      "word": "televisor,",
+      "start": 29.38,
+      "end": 29.78,
+      "startFrame": 881,
+      "endFrame": 893
+    },
+    {
+      "word": "no",
+      "start": 30.48,
+      "end": 30.78,
+      "startFrame": 914,
+      "endFrame": 923
+    },
+    {
+      "word": "abrís",
+      "start": 30.78,
+      "end": 31.1,
+      "startFrame": 923,
+      "endFrame": 933
+    },
+    {
+      "word": "sus",
+      "start": 31.1,
+      "end": 31.28,
+      "startFrame": 933,
+      "endFrame": 938
+    },
+    {
+      "word": "circuitos",
+      "start": 31.28,
+      "end": 31.7,
+      "startFrame": 938,
+      "endFrame": 951
+    },
+    {
+      "word": "para",
+      "start": 31.7,
+      "end": 31.92,
+      "startFrame": 951,
+      "endFrame": 958
+    },
+    {
+      "word": "cambiar",
+      "start": 31.92,
+      "end": 32.2,
+      "startFrame": 958,
+      "endFrame": 966
+    },
+    {
+      "word": "el",
+      "start": 32.2,
+      "end": 32.36,
+      "startFrame": 966,
+      "endFrame": 971
+    },
+    {
+      "word": "Wi-Fi.",
+      "start": 32.36,
+      "end": 32.52,
+      "startFrame": 971,
+      "endFrame": 976
+    },
+    {
+      "word": "Lo",
+      "start": 33.66,
+      "end": 33.96,
+      "startFrame": 1010,
+      "endFrame": 1019
+    },
+    {
+      "word": "configurás",
+      "start": 33.96,
+      "end": 34.44,
+      "startFrame": 1019,
+      "endFrame": 1033
+    },
+    {
+      "word": "desde",
+      "start": 34.44,
+      "end": 34.64,
+      "startFrame": 1033,
+      "endFrame": 1039
+    },
+    {
+      "word": "afuera",
+      "start": 34.64,
+      "end": 34.9,
+      "startFrame": 1039,
+      "endFrame": 1047
+    },
+    {
+      "word": "según",
+      "start": 34.9,
+      "end": 35.84,
+      "startFrame": 1047,
+      "endFrame": 1075
+    },
+    {
+      "word": "la",
+      "start": 35.84,
+      "end": 36.04,
+      "startFrame": 1075,
+      "endFrame": 1081
+    },
+    {
+      "word": "casa",
+      "start": 36.04,
+      "end": 36.3,
+      "startFrame": 1081,
+      "endFrame": 1089
+    },
+    {
+      "word": "donde",
+      "start": 36.3,
+      "end": 36.56,
+      "startFrame": 1089,
+      "endFrame": 1097
+    },
+    {
+      "word": "lo",
+      "start": 36.56,
+      "end": 36.68,
+      "startFrame": 1097,
+      "endFrame": 1100
+    },
+    {
+      "word": "enchufes.",
+      "start": 36.68,
+      "end": 37.02,
+      "startFrame": 1100,
+      "endFrame": 1111
+    },
+    {
+      "word": "La",
+      "start": 38.26,
+      "end": 38.54,
+      "startFrame": 1148,
+      "endFrame": 1156
+    },
+    {
+      "word": "solución",
+      "start": 38.54,
+      "end": 38.98,
+      "startFrame": 1156,
+      "endFrame": 1169
+    },
+    {
+      "word": "son",
+      "start": 38.98,
+      "end": 39.26,
+      "startFrame": 1169,
+      "endFrame": 1178
+    },
+    {
+      "word": "las",
+      "start": 39.26,
+      "end": 39.38,
+      "startFrame": 1178,
+      "endFrame": 1181
+    },
+    {
+      "word": "variables",
+      "start": 39.38,
+      "end": 39.56,
+      "startFrame": 1181,
+      "endFrame": 1187
+    },
+    {
+      "word": "de",
+      "start": 39.56,
+      "end": 39.78,
+      "startFrame": 1187,
+      "endFrame": 1193
+    },
+    {
+      "word": "entorno.",
+      "start": 39.78,
+      "end": 40.04,
+      "startFrame": 1193,
+      "endFrame": 1201
+    },
+    {
+      "word": "Separás",
+      "start": 41.04,
+      "end": 41.6,
+      "startFrame": 1231,
+      "endFrame": 1248
+    },
+    {
+      "word": "el",
+      "start": 41.6,
+      "end": 41.72,
+      "startFrame": 1248,
+      "endFrame": 1252
+    },
+    {
+      "word": "código",
+      "start": 41.72,
+      "end": 41.98,
+      "startFrame": 1252,
+      "endFrame": 1259
+    },
+    {
+      "word": "de",
+      "start": 41.98,
+      "end": 42.18,
+      "startFrame": 1259,
+      "endFrame": 1265
+    },
+    {
+      "word": "las",
+      "start": 42.18,
+      "end": 42.3,
+      "startFrame": 1265,
+      "endFrame": 1269
+    },
+    {
+      "word": "credenciales",
+      "start": 42.3,
+      "end": 43.1,
+      "startFrame": 1269,
+      "endFrame": 1293
+    },
+    {
+      "word": "y",
+      "start": 43.1,
+      "end": 43.82,
+      "startFrame": 1293,
+      "endFrame": 1315
+    },
+    {
+      "word": "la",
+      "start": 43.82,
+      "end": 43.96,
+      "startFrame": 1315,
+      "endFrame": 1319
+    },
+    {
+      "word": "misma",
+      "start": 43.96,
+      "end": 44.2,
+      "startFrame": 1319,
+      "endFrame": 1326
+    },
+    {
+      "word": "aplicación",
+      "start": 44.2,
+      "end": 44.76,
+      "startFrame": 1326,
+      "endFrame": 1343
+    },
+    {
+      "word": "corre",
+      "start": 44.76,
+      "end": 45.16,
+      "startFrame": 1343,
+      "endFrame": 1355
+    },
+    {
+      "word": "en",
+      "start": 45.16,
+      "end": 45.3,
+      "startFrame": 1355,
+      "endFrame": 1359
+    },
+    {
+      "word": "tu",
+      "start": 45.3,
+      "end": 45.38,
+      "startFrame": 1359,
+      "endFrame": 1361
+    },
+    {
+      "word": "laptop",
+      "start": 45.38,
+      "end": 45.74,
+      "startFrame": 1361,
+      "endFrame": 1372
+    },
+    {
+      "word": "o",
+      "start": 45.74,
+      "end": 46.42,
+      "startFrame": 1372,
+      "endFrame": 1393
+    },
+    {
+      "word": "en",
+      "start": 46.42,
+      "end": 46.62,
+      "startFrame": 1393,
+      "endFrame": 1399
+    },
+    {
+      "word": "producción.",
+      "start": 46.62,
+      "end": 46.92,
+      "startFrame": 1399,
+      "endFrame": 1408
+    },
+    {
+      "word": "Hacé",
+      "start": 48.14,
+      "end": 48.56,
+      "startFrame": 1444,
+      "endFrame": 1457
+    },
+    {
+      "word": "esta",
+      "start": 48.56,
+      "end": 48.74,
+      "startFrame": 1457,
+      "endFrame": 1462
+    },
+    {
+      "word": "prueba",
+      "start": 48.74,
+      "end": 48.94,
+      "startFrame": 1462,
+      "endFrame": 1468
+    },
+    {
+      "word": "hoy.",
+      "start": 48.94,
+      "end": 49.2,
+      "startFrame": 1468,
+      "endFrame": 1476
+    },
+    {
+      "word": "Si",
+      "start": 49.98,
+      "end": 50.22,
+      "startFrame": 1499,
+      "endFrame": 1507
+    },
+    {
+      "word": "hicieras",
+      "start": 50.22,
+      "end": 50.62,
+      "startFrame": 1507,
+      "endFrame": 1519
+    },
+    {
+      "word": "público",
+      "start": 50.62,
+      "end": 50.98,
+      "startFrame": 1519,
+      "endFrame": 1529
+    },
+    {
+      "word": "tu",
+      "start": 50.98,
+      "end": 51.18,
+      "startFrame": 1529,
+      "endFrame": 1535
+    },
+    {
+      "word": "repositorio,",
+      "start": 51.18,
+      "end": 51.82,
+      "startFrame": 1535,
+      "endFrame": 1555
+    },
+    {
+      "word": "¿se",
+      "start": 52.44,
+      "end": 52.56,
+      "startFrame": 1573,
+      "endFrame": 1577
+    },
+    {
+      "word": "filtraría",
+      "start": 52.56,
+      "end": 53.04,
+      "startFrame": 1577,
+      "endFrame": 1591
+    },
+    {
+      "word": "alguna",
+      "start": 53.04,
+      "end": 53.24,
+      "startFrame": 1591,
+      "endFrame": 1597
+    },
+    {
+      "word": "clave?",
+      "start": 53.24,
+      "end": 53.58,
+      "startFrame": 1597,
+      "endFrame": 1607
+    },
+    {
+      "word": "Saca",
+      "start": 54.36,
+      "end": 55.08,
+      "startFrame": 1631,
+      "endFrame": 1652
+    },
+    {
+      "word": "las",
+      "start": 55.08,
+      "end": 55.22,
+      "startFrame": 1652,
+      "endFrame": 1657
+    },
+    {
+      "word": "variables",
+      "start": 55.22,
+      "end": 55.52,
+      "startFrame": 1657,
+      "endFrame": 1666
+    },
+    {
+      "word": "de",
+      "start": 55.52,
+      "end": 55.96,
+      "startFrame": 1666,
+      "endFrame": 1679
+    },
+    {
+      "word": "entorno",
+      "start": 55.96,
+      "end": 56.42,
+      "startFrame": 1679,
+      "endFrame": 1693
+    },
+    {
+      "word": "y",
+      "start": 56.42,
+      "end": 56.8,
+      "startFrame": 1693,
+      "endFrame": 1704
+    },
+    {
+      "word": "protege",
+      "start": 56.8,
+      "end": 57.18,
+      "startFrame": 1704,
+      "endFrame": 1715
+    },
+    {
+      "word": "tu",
+      "start": 57.18,
+      "end": 57.34,
+      "startFrame": 1715,
+      "endFrame": 1720
+    },
+    {
+      "word": ".env",
+      "start": 57.34,
+      "end": 57.96,
+      "startFrame": 1720,
+      "endFrame": 1739
+    },
+    {
+      "word": "en",
+      "start": 57.96,
+      "end": 58.38,
+      "startFrame": 1739,
+      "endFrame": 1751
+    },
+    {
+      "word": "el",
+      "start": 58.38,
+      "end": 58.74,
+      "startFrame": 1751,
+      "endFrame": 1762
+    },
+    {
+      "word": ".gitignore.",
+      "start": 58.74,
+      "end": 59.74,
+      "startFrame": 1762,
+      "endFrame": 1792
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Si guardas contraseñas en tu código, tu aplicación ya nació rota.",
+      "start": 0.0,
+      "end": 5.0,
+      "startFrame": 0,
+      "endFrame": 150
+    },
+    {
+      "text": "En Cloud Native, el factor 3 es la configuración.",
+      "start": 5.92,
+      "end": 9.08,
+      "startFrame": 178,
+      "endFrame": 272
+    },
+    {
+      "text": "Todo lo que cambias según donde corra tu aplicación, como la base",
+      "start": 10.26,
+      "end": 14.52,
+      "startFrame": 308,
+      "endFrame": 436
+    },
+    {
+      "text": "de datos o las llaves de tu API.",
+      "start": 14.52,
+      "end": 16.72,
+      "startFrame": 436,
+      "endFrame": 502
+    },
+    {
+      "text": "El error clásico es escribir esos datos en el código.",
+      "start": 17.72,
+      "end": 20.98,
+      "startFrame": 532,
+      "endFrame": 629
+    },
+    {
+      "text": "Si lo haces, expone secretos en Git y debes recompilar cada vez",
+      "start": 21.74,
+      "end": 26.58,
+      "startFrame": 652,
+      "endFrame": 797
+    },
+    {
+      "text": "que algo cambia.",
+      "start": 26.58,
+      "end": 27.46,
+      "startFrame": 797,
+      "endFrame": 824
+    },
+    {
+      "text": "Pensá en un televisor, no abrís sus circuitos para cambiar el Wi-Fi.",
+      "start": 28.66,
+      "end": 32.52,
+      "startFrame": 860,
+      "endFrame": 976
+    },
+    {
+      "text": "Lo configurás desde afuera según la casa donde lo enchufes.",
+      "start": 33.66,
+      "end": 37.02,
+      "startFrame": 1010,
+      "endFrame": 1111
+    },
+    {
+      "text": "La solución son las variables de entorno.",
+      "start": 38.26,
+      "end": 40.04,
+      "startFrame": 1148,
+      "endFrame": 1201
+    },
+    {
+      "text": "Separás el código de las credenciales y la misma aplicación corre en",
+      "start": 41.04,
+      "end": 45.3,
+      "startFrame": 1231,
+      "endFrame": 1359
+    },
+    {
+      "text": "tu laptop o en producción.",
+      "start": 45.3,
+      "end": 46.92,
+      "startFrame": 1359,
+      "endFrame": 1408
+    },
+    {
+      "text": "Hacé esta prueba hoy.",
+      "start": 48.14,
+      "end": 49.2,
+      "startFrame": 1444,
+      "endFrame": 1476
+    },
+    {
+      "text": "Si hicieras público tu repositorio, ¿se filtraría alguna clave?",
+      "start": 49.98,
+      "end": 53.58,
+      "startFrame": 1499,
+      "endFrame": 1607
+    },
+    {
+      "text": "Saca las variables de entorno y protege tu .env en el",
+      "start": 54.36,
+      "end": 58.74,
+      "startFrame": 1631,
+      "endFrame": 1762
+    },
+    {
+      "text": ".gitignore.",
+      "start": 58.74,
+      "end": 59.74,
+      "startFrame": 1762,
+      "endFrame": 1792
+    }
+  ]
+}

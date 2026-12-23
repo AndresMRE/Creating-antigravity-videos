@@ -21,7 +21,7 @@ Este proyecto separa estrictamente:
 ---
 
 ## Fase 1 · Ideas (Opcional)
-- Propón 10 ideas de shorts técnicos (40–55s) sobre programación, arquitectura, bases de datos, cloud native o agentes de IA.
+- Propón 10 ideas de shorts técnicos (40–80s) sobre programación, arquitectura, bases de datos, cloud native o agentes de IA.
 - Para cada idea entrega: título, hook inicial (<12 palabras), concepto visual sugerido y cierre.
 
 ## Fase 2 · Guion para Locución (Estructuras Recomendadas)
@@ -41,6 +41,7 @@ Redacta un guion fluido pensado para leer en voz alta (95–130 palabras) eligie
 ## Fase 4 · Construcción Declarativa (`scene.json`)
 1. Si hace falta un personaje o plantilla nueva, créala desde `_plantilla.json` / `_plantilla.tsx`, regístrala, verifícala con `npm run ficha -- char:<nombre>` y actualiza `INDICE.md`.
 2. Lee `CHULETA.md` y crea `src/data/videos/<slug>/scene.json` con `"captionsSource": "./transcription.json"`, usando los SFX por categoría de `INDICE.md` y música base (`sfx/music/tech_pulse.wav` o `lofi_code.wav`). Si el video dura más de 60s, ejecuta `npm run musica -- <segundos>`.
+   - **Audio ya editado/filtrado por el usuario:** si el usuario indica que el audio ya tiene edición o filtros previos (o el archivo incluye `-editado` / `-filtrado`), pon `"skipFilters": true` dentro de `"audio"` en `scene.json` para no reaplicarle normalización/filtros. Si es audio crudo sin editar, déjalo omitido (`false`).
 3. Registra la escena en `src/data/videos/index.ts` y actualiza `VIDEO_ACTIVE_DEFAULT = "<slug>"`.
 4. Ejecuta `npm run compilar -- <slug>` (hidrata subtítulos, aplica música por defecto y filtra SFX a máx. 1 cada 1.5s) y `npm run comprobar`.
 
@@ -48,4 +49,4 @@ Redacta un guion fluido pensado para leer en voz alta (95–130 palabras) eligie
 1. Ejecuta `npm run revisar -- <slug>` (modo rápido 16 puntos; usa `--full` solo si el usuario pide matriz 6x6 completa).
 2. Lee **`salidas/<slug>/revision/informe.txt`**. Si dice `✅ Todo bien`, **no gastes tokens abriendo imágenes** y pasa directo al render.
 3. Si `informe.txt` reporta `⚠️`, o si el usuario ve el video y te pide corregir algo, abre `mosaico-4x4.png` (o `mosaico-6x6.png` con `--full`), corrige `scene.json` y repite.
-4. Ejecuta `npm run render -- <slug>` → `salidas/<slug>/<slug>.mp4` (`-16 LUFS`) y actualiza `INDICE.md`.
+4. Ejecuta `npm run render -- <slug>` (o `npm run render -- <slug> --sin-filtros` si el audio ya venía editado/filtrado y no pusiste `"skipFilters": true`) → `salidas/<slug>/<slug>.mp4` y actualiza `INDICE.md`.

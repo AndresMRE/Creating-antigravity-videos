@@ -1,0 +1,969 @@
+{
+  "slug": "video-3-factor2-cloudnative",
+  "durationSec": 61.27,
+  "durationInFrames": 1838,
+  "fps": 30,
+  "words": [
+    {
+      "word": "¿Te",
+      "start": 0.0,
+      "end": 0.8,
+      "startFrame": 0,
+      "endFrame": 24
+    },
+    {
+      "word": "suena",
+      "start": 0.8,
+      "end": 1.04,
+      "startFrame": 24,
+      "endFrame": 31
+    },
+    {
+      "word": "esta",
+      "start": 1.04,
+      "end": 1.2,
+      "startFrame": 31,
+      "endFrame": 36
+    },
+    {
+      "word": "frase?",
+      "start": 1.2,
+      "end": 1.5,
+      "startFrame": 36,
+      "endFrame": 45
+    },
+    {
+      "word": "¿En",
+      "start": 2.22,
+      "end": 2.46,
+      "startFrame": 67,
+      "endFrame": 74
+    },
+    {
+      "word": "mi",
+      "start": 2.46,
+      "end": 2.6,
+      "startFrame": 74,
+      "endFrame": 78
+    },
+    {
+      "word": "máquina",
+      "start": 2.6,
+      "end": 2.78,
+      "startFrame": 78,
+      "endFrame": 83
+    },
+    {
+      "word": "sí",
+      "start": 2.78,
+      "end": 3.08,
+      "startFrame": 83,
+      "endFrame": 92
+    },
+    {
+      "word": "funciona?",
+      "start": 3.08,
+      "end": 3.54,
+      "startFrame": 92,
+      "endFrame": 106
+    },
+    {
+      "word": "Estás",
+      "start": 4.62,
+      "end": 5.22,
+      "startFrame": 139,
+      "endFrame": 157
+    },
+    {
+      "word": "rompiendo",
+      "start": 5.22,
+      "end": 5.74,
+      "startFrame": 157,
+      "endFrame": 172
+    },
+    {
+      "word": "el",
+      "start": 5.74,
+      "end": 5.86,
+      "startFrame": 172,
+      "endFrame": 176
+    },
+    {
+      "word": "Factor",
+      "start": 5.86,
+      "end": 6.1,
+      "startFrame": 176,
+      "endFrame": 183
+    },
+    {
+      "word": "2",
+      "start": 6.1,
+      "end": 6.64,
+      "startFrame": 183,
+      "endFrame": 199
+    },
+    {
+      "word": "de",
+      "start": 6.64,
+      "end": 6.92,
+      "startFrame": 199,
+      "endFrame": 208
+    },
+    {
+      "word": "Cloud",
+      "start": 6.92,
+      "end": 7.1,
+      "startFrame": 208,
+      "endFrame": 213
+    },
+    {
+      "word": "Native.",
+      "start": 7.1,
+      "end": 7.44,
+      "startFrame": 213,
+      "endFrame": 223
+    },
+    {
+      "word": "La",
+      "start": 8.4,
+      "end": 8.7,
+      "startFrame": 252,
+      "endFrame": 261
+    },
+    {
+      "word": "regla",
+      "start": 8.7,
+      "end": 8.92,
+      "startFrame": 261,
+      "endFrame": 268
+    },
+    {
+      "word": "es",
+      "start": 8.92,
+      "end": 9.04,
+      "startFrame": 268,
+      "endFrame": 271
+    },
+    {
+      "word": "simple:",
+      "start": 9.04,
+      "end": 9.26,
+      "startFrame": 271,
+      "endFrame": 278
+    },
+    {
+      "word": "declara",
+      "start": 10.1,
+      "end": 10.7,
+      "startFrame": 303,
+      "endFrame": 321
+    },
+    {
+      "word": "y",
+      "start": 10.7,
+      "end": 10.9,
+      "startFrame": 321,
+      "endFrame": 327
+    },
+    {
+      "word": "aísla",
+      "start": 10.9,
+      "end": 11.12,
+      "startFrame": 327,
+      "endFrame": 334
+    },
+    {
+      "word": "tus",
+      "start": 11.12,
+      "end": 11.26,
+      "startFrame": 334,
+      "endFrame": 338
+    },
+    {
+      "word": "dependencias.",
+      "start": 11.26,
+      "end": 11.8,
+      "startFrame": 338,
+      "endFrame": 354
+    },
+    {
+      "word": "Nunca",
+      "start": 12.8,
+      "end": 13.36,
+      "startFrame": 384,
+      "endFrame": 401
+    },
+    {
+      "word": "asumas",
+      "start": 13.36,
+      "end": 13.8,
+      "startFrame": 401,
+      "endFrame": 414
+    },
+    {
+      "word": "que",
+      "start": 13.8,
+      "end": 13.92,
+      "startFrame": 414,
+      "endFrame": 418
+    },
+    {
+      "word": "el",
+      "start": 13.92,
+      "end": 14.02,
+      "startFrame": 418,
+      "endFrame": 421
+    },
+    {
+      "word": "servidor",
+      "start": 14.02,
+      "end": 14.38,
+      "startFrame": 421,
+      "endFrame": 431
+    },
+    {
+      "word": "ya",
+      "start": 14.38,
+      "end": 14.78,
+      "startFrame": 431,
+      "endFrame": 443
+    },
+    {
+      "word": "tiene",
+      "start": 14.78,
+      "end": 15.02,
+      "startFrame": 443,
+      "endFrame": 451
+    },
+    {
+      "word": "una",
+      "start": 15.02,
+      "end": 15.18,
+      "startFrame": 451,
+      "endFrame": 455
+    },
+    {
+      "word": "librería",
+      "start": 15.18,
+      "end": 15.52,
+      "startFrame": 455,
+      "endFrame": 466
+    },
+    {
+      "word": "instalada.",
+      "start": 15.52,
+      "end": 16.1,
+      "startFrame": 466,
+      "endFrame": 483
+    },
+    {
+      "word": "Tampoco",
+      "start": 16.88,
+      "end": 17.44,
+      "startFrame": 506,
+      "endFrame": 523
+    },
+    {
+      "word": "des por",
+      "start": 17.44,
+      "end": 17.76,
+      "startFrame": 523,
+      "endFrame": 533
+    },
+    {
+      "word": "hecha",
+      "start": 17.76,
+      "end": 17.92,
+      "startFrame": 533,
+      "endFrame": 538
+    },
+    {
+      "word": "la",
+      "start": 17.92,
+      "end": 18.04,
+      "startFrame": 538,
+      "endFrame": 541
+    },
+    {
+      "word": "versión",
+      "start": 18.04,
+      "end": 18.26,
+      "startFrame": 541,
+      "endFrame": 548
+    },
+    {
+      "word": "de",
+      "start": 18.26,
+      "end": 18.44,
+      "startFrame": 548,
+      "endFrame": 553
+    },
+    {
+      "word": "Node",
+      "start": 18.44,
+      "end": 18.78,
+      "startFrame": 553,
+      "endFrame": 563
+    },
+    {
+      "word": "o",
+      "start": 18.78,
+      "end": 19.18,
+      "startFrame": 563,
+      "endFrame": 575
+    },
+    {
+      "word": "Python.",
+      "start": 19.18,
+      "end": 19.48,
+      "startFrame": 575,
+      "endFrame": 584
+    },
+    {
+      "word": "Si",
+      "start": 20.28,
+      "end": 20.7,
+      "startFrame": 608,
+      "endFrame": 621
+    },
+    {
+      "word": "dependes",
+      "start": 20.7,
+      "end": 21.18,
+      "startFrame": 621,
+      "endFrame": 635
+    },
+    {
+      "word": "de",
+      "start": 21.18,
+      "end": 21.36,
+      "startFrame": 635,
+      "endFrame": 641
+    },
+    {
+      "word": "algo",
+      "start": 21.36,
+      "end": 21.58,
+      "startFrame": 641,
+      "endFrame": 647
+    },
+    {
+      "word": "global",
+      "start": 21.58,
+      "end": 21.86,
+      "startFrame": 647,
+      "endFrame": 656
+    },
+    {
+      "word": "del",
+      "start": 21.86,
+      "end": 22.06,
+      "startFrame": 656,
+      "endFrame": 662
+    },
+    {
+      "word": "sistema,",
+      "start": 22.06,
+      "end": 22.52,
+      "startFrame": 662,
+      "endFrame": 676
+    },
+    {
+      "word": "tu",
+      "start": 23.28,
+      "end": 23.56,
+      "startFrame": 698,
+      "endFrame": 707
+    },
+    {
+      "word": "aplicación",
+      "start": 23.56,
+      "end": 23.94,
+      "startFrame": 707,
+      "endFrame": 718
+    },
+    {
+      "word": "fallará",
+      "start": 23.94,
+      "end": 24.34,
+      "startFrame": 718,
+      "endFrame": 730
+    },
+    {
+      "word": "en",
+      "start": 24.34,
+      "end": 24.46,
+      "startFrame": 730,
+      "endFrame": 734
+    },
+    {
+      "word": "producción.",
+      "start": 24.46,
+      "end": 24.76,
+      "startFrame": 734,
+      "endFrame": 743
+    },
+    {
+      "word": "Es",
+      "start": 26.06,
+      "end": 26.54,
+      "startFrame": 782,
+      "endFrame": 796
+    },
+    {
+      "word": "como",
+      "start": 26.54,
+      "end": 26.86,
+      "startFrame": 796,
+      "endFrame": 806
+    },
+    {
+      "word": "un",
+      "start": 26.86,
+      "end": 27.14,
+      "startFrame": 806,
+      "endFrame": 814
+    },
+    {
+      "word": "mueble",
+      "start": 27.14,
+      "end": 27.36,
+      "startFrame": 814,
+      "endFrame": 821
+    },
+    {
+      "word": "sin",
+      "start": 27.36,
+      "end": 27.56,
+      "startFrame": 821,
+      "endFrame": 827
+    },
+    {
+      "word": "tornillos,",
+      "start": 27.56,
+      "end": 27.94,
+      "startFrame": 827,
+      "endFrame": 838
+    },
+    {
+      "word": "esperando",
+      "start": 27.94,
+      "end": 29.5,
+      "startFrame": 838,
+      "endFrame": 885
+    },
+    {
+      "word": "que",
+      "start": 29.5,
+      "end": 29.66,
+      "startFrame": 885,
+      "endFrame": 890
+    },
+    {
+      "word": "el",
+      "start": 29.66,
+      "end": 29.76,
+      "startFrame": 890,
+      "endFrame": 893
+    },
+    {
+      "word": "cliente",
+      "start": 29.76,
+      "end": 30.1,
+      "startFrame": 893,
+      "endFrame": 903
+    },
+    {
+      "word": "tenga",
+      "start": 30.1,
+      "end": 30.42,
+      "startFrame": 903,
+      "endFrame": 913
+    },
+    {
+      "word": "los",
+      "start": 30.42,
+      "end": 30.62,
+      "startFrame": 913,
+      "endFrame": 919
+    },
+    {
+      "word": "exactos",
+      "start": 30.62,
+      "end": 31.04,
+      "startFrame": 919,
+      "endFrame": 931
+    },
+    {
+      "word": "en",
+      "start": 31.04,
+      "end": 31.18,
+      "startFrame": 931,
+      "endFrame": 935
+    },
+    {
+      "word": "casa.",
+      "start": 31.18,
+      "end": 31.5,
+      "startFrame": 935,
+      "endFrame": 945
+    },
+    {
+      "word": "Para",
+      "start": 33.02,
+      "end": 33.28,
+      "startFrame": 991,
+      "endFrame": 998
+    },
+    {
+      "word": "evitarlo,",
+      "start": 33.28,
+      "end": 33.78,
+      "startFrame": 998,
+      "endFrame": 1013
+    },
+    {
+      "word": "aplica dos",
+      "start": 34.62,
+      "end": 35.06,
+      "startFrame": 1039,
+      "endFrame": 1052
+    },
+    {
+      "word": "pasos.",
+      "start": 35.06,
+      "end": 35.5,
+      "startFrame": 1052,
+      "endFrame": 1065
+    },
+    {
+      "word": "Primero,",
+      "start": 36.58,
+      "end": 37.2,
+      "startFrame": 1097,
+      "endFrame": 1116
+    },
+    {
+      "word": "declara",
+      "start": 37.78,
+      "end": 38.54,
+      "startFrame": 1133,
+      "endFrame": 1156
+    },
+    {
+      "word": "cada",
+      "start": 38.54,
+      "end": 38.94,
+      "startFrame": 1156,
+      "endFrame": 1168
+    },
+    {
+      "word": "librería",
+      "start": 38.94,
+      "end": 39.6,
+      "startFrame": 1168,
+      "endFrame": 1188
+    },
+    {
+      "word": "y",
+      "start": 39.6,
+      "end": 40.02,
+      "startFrame": 1188,
+      "endFrame": 1201
+    },
+    {
+      "word": "su",
+      "start": 40.02,
+      "end": 40.22,
+      "startFrame": 1201,
+      "endFrame": 1207
+    },
+    {
+      "word": "versión",
+      "start": 40.22,
+      "end": 40.42,
+      "startFrame": 1207,
+      "endFrame": 1213
+    },
+    {
+      "word": "exacta",
+      "start": 40.42,
+      "end": 41.12,
+      "startFrame": 1213,
+      "endFrame": 1234
+    },
+    {
+      "word": "en",
+      "start": 41.12,
+      "end": 41.32,
+      "startFrame": 1234,
+      "endFrame": 1240
+    },
+    {
+      "word": "tu",
+      "start": 41.32,
+      "end": 41.4,
+      "startFrame": 1240,
+      "endFrame": 1242
+    },
+    {
+      "word": "package",
+      "start": 41.4,
+      "end": 41.74,
+      "startFrame": 1242,
+      "endFrame": 1252
+    },
+    {
+      "word": ".json",
+      "start": 41.74,
+      "end": 42.84,
+      "startFrame": 1252,
+      "endFrame": 1285
+    },
+    {
+      "word": "o",
+      "start": 42.84,
+      "end": 43.48,
+      "startFrame": 1285,
+      "endFrame": 1304
+    },
+    {
+      "word": "requirements",
+      "start": 43.48,
+      "end": 44.0,
+      "startFrame": 1304,
+      "endFrame": 1320
+    },
+    {
+      "word": ".txt.",
+      "start": 44.0,
+      "end": 44.86,
+      "startFrame": 1320,
+      "endFrame": 1346
+    },
+    {
+      "word": "Segundo,",
+      "start": 45.72,
+      "end": 46.6,
+      "startFrame": 1372,
+      "endFrame": 1398
+    },
+    {
+      "word": "aísla",
+      "start": 47.36,
+      "end": 47.82,
+      "startFrame": 1421,
+      "endFrame": 1435
+    },
+    {
+      "word": "el",
+      "start": 47.82,
+      "end": 47.96,
+      "startFrame": 1435,
+      "endFrame": 1439
+    },
+    {
+      "word": "entorno",
+      "start": 47.96,
+      "end": 48.26,
+      "startFrame": 1439,
+      "endFrame": 1448
+    },
+    {
+      "word": "con",
+      "start": 48.26,
+      "end": 48.56,
+      "startFrame": 1448,
+      "endFrame": 1457
+    },
+    {
+      "word": "Docker",
+      "start": 48.56,
+      "end": 48.9,
+      "startFrame": 1457,
+      "endFrame": 1467
+    },
+    {
+      "word": "para",
+      "start": 48.9,
+      "end": 49.68,
+      "startFrame": 1467,
+      "endFrame": 1490
+    },
+    {
+      "word": "que",
+      "start": 49.68,
+      "end": 49.82,
+      "startFrame": 1490,
+      "endFrame": 1495
+    },
+    {
+      "word": "nada",
+      "start": 49.82,
+      "end": 50.08,
+      "startFrame": 1495,
+      "endFrame": 1502
+    },
+    {
+      "word": "externo",
+      "start": 50.08,
+      "end": 50.68,
+      "startFrame": 1502,
+      "endFrame": 1520
+    },
+    {
+      "word": "interfiera.",
+      "start": 50.68,
+      "end": 51.28,
+      "startFrame": 1520,
+      "endFrame": 1538
+    },
+    {
+      "word": "Revisa",
+      "start": 52.32,
+      "end": 53.0,
+      "startFrame": 1570,
+      "endFrame": 1590
+    },
+    {
+      "word": "tu",
+      "start": 53.0,
+      "end": 53.12,
+      "startFrame": 1590,
+      "endFrame": 1594
+    },
+    {
+      "word": "proyecto",
+      "start": 53.12,
+      "end": 53.34,
+      "startFrame": 1594,
+      "endFrame": 1600
+    },
+    {
+      "word": "hoy,",
+      "start": 53.34,
+      "end": 53.68,
+      "startFrame": 1600,
+      "endFrame": 1610
+    },
+    {
+      "word": "genera",
+      "start": 54.16,
+      "end": 54.48,
+      "startFrame": 1625,
+      "endFrame": 1634
+    },
+    {
+      "word": "tu",
+      "start": 54.48,
+      "end": 54.6,
+      "startFrame": 1634,
+      "endFrame": 1638
+    },
+    {
+      "word": "lock",
+      "start": 54.6,
+      "end": 54.84,
+      "startFrame": 1638,
+      "endFrame": 1645
+    },
+    {
+      "word": "file",
+      "start": 54.84,
+      "end": 55.18,
+      "startFrame": 1645,
+      "endFrame": 1655
+    },
+    {
+      "word": "y",
+      "start": 55.18,
+      "end": 56.0,
+      "startFrame": 1655,
+      "endFrame": 1680
+    },
+    {
+      "word": "prueba",
+      "start": 56.0,
+      "end": 56.62,
+      "startFrame": 1680,
+      "endFrame": 1699
+    },
+    {
+      "word": "levantarlo",
+      "start": 56.62,
+      "end": 57.22,
+      "startFrame": 1699,
+      "endFrame": 1717
+    },
+    {
+      "word": "desde",
+      "start": 57.22,
+      "end": 57.4,
+      "startFrame": 1717,
+      "endFrame": 1722
+    },
+    {
+      "word": "cero,",
+      "start": 57.4,
+      "end": 58.22,
+      "startFrame": 1722,
+      "endFrame": 1747
+    },
+    {
+      "word": "con",
+      "start": 58.4,
+      "end": 58.76,
+      "startFrame": 1752,
+      "endFrame": 1763
+    },
+    {
+      "word": "un",
+      "start": 58.76,
+      "end": 58.92,
+      "startFrame": 1763,
+      "endFrame": 1768
+    },
+    {
+      "word": "solo",
+      "start": 58.92,
+      "end": 59.12,
+      "startFrame": 1768,
+      "endFrame": 1774
+    },
+    {
+      "word": "comando.",
+      "start": 59.12,
+      "end": 59.52,
+      "startFrame": 1774,
+      "endFrame": 1786
+    }
+  ],
+  "phrases": [
+    {
+      "text": "¿Te suena esta frase?",
+      "start": 0.0,
+      "end": 1.5,
+      "startFrame": 0,
+      "endFrame": 45
+    },
+    {
+      "text": "¿En mi máquina sí funciona?",
+      "start": 2.22,
+      "end": 3.54,
+      "startFrame": 67,
+      "endFrame": 106
+    },
+    {
+      "text": "Estás rompiendo el Factor 2 de Cloud Native.",
+      "start": 4.62,
+      "end": 7.44,
+      "startFrame": 139,
+      "endFrame": 223
+    },
+    {
+      "text": "La regla es simple:",
+      "start": 8.4,
+      "end": 9.26,
+      "startFrame": 252,
+      "endFrame": 278
+    },
+    {
+      "text": "declara y aísla tus dependencias.",
+      "start": 10.1,
+      "end": 11.8,
+      "startFrame": 303,
+      "endFrame": 354
+    },
+    {
+      "text": "Nunca asumas que el servidor ya tiene una librería instalada.",
+      "start": 12.8,
+      "end": 16.1,
+      "startFrame": 384,
+      "endFrame": 483
+    },
+    {
+      "text": "Tampoco des por hecha la versión de Node o Python.",
+      "start": 16.88,
+      "end": 19.48,
+      "startFrame": 506,
+      "endFrame": 584
+    },
+    {
+      "text": "Si dependes de algo global del sistema,",
+      "start": 20.28,
+      "end": 22.52,
+      "startFrame": 608,
+      "endFrame": 676
+    },
+    {
+      "text": "tu aplicación fallará en producción.",
+      "start": 23.28,
+      "end": 24.76,
+      "startFrame": 698,
+      "endFrame": 743
+    },
+    {
+      "text": "Es como un mueble sin tornillos,",
+      "start": 26.06,
+      "end": 27.94,
+      "startFrame": 782,
+      "endFrame": 838
+    },
+    {
+      "text": "esperando que el cliente tenga los exactos en casa.",
+      "start": 27.94,
+      "end": 31.5,
+      "startFrame": 838,
+      "endFrame": 945
+    },
+    {
+      "text": "Para evitarlo,",
+      "start": 33.02,
+      "end": 33.78,
+      "startFrame": 991,
+      "endFrame": 1013
+    },
+    {
+      "text": "aplica dos pasos.",
+      "start": 34.62,
+      "end": 35.5,
+      "startFrame": 1039,
+      "endFrame": 1065
+    },
+    {
+      "text": "Primero, declara cada librería y su versión exacta en tu package.json",
+      "start": 36.58,
+      "end": 42.84,
+      "startFrame": 1097,
+      "endFrame": 1285
+    },
+    {
+      "text": "o requirements.txt.",
+      "start": 42.84,
+      "end": 44.86,
+      "startFrame": 1285,
+      "endFrame": 1346
+    },
+    {
+      "text": "Segundo, aísla el entorno con Docker para que nada externo interfiera.",
+      "start": 45.72,
+      "end": 51.28,
+      "startFrame": 1372,
+      "endFrame": 1538
+    },
+    {
+      "text": "Revisa tu proyecto hoy, genera tu lockfile y prueba levantarlo desde",
+      "start": 52.32,
+      "end": 57.4,
+      "startFrame": 1570,
+      "endFrame": 1722
+    },
+    {
+      "text": "cero, con un solo comando.",
+      "start": 57.4,
+      "end": 59.52,
+      "startFrame": 1722,
+      "endFrame": 1786
+    }
+  ]
+}

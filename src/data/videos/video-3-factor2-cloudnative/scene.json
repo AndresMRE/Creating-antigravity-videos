@@ -1,0 +1,808 @@
+{
+  "id": "video-3-factor2-cloudnative",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1838,
+  "audio": {
+    "voiceSrc": "videos/video-3-factor2-cloudnative/input/factor2-cloudnative.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.12,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.25
+      },
+      {
+        "frame": 138,
+        "sound": "bleep",
+        "volume": 0.24
+      },
+      {
+        "frame": 250,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 384,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 506,
+        "sound": "tick",
+        "volume": 0.22
+      },
+      {
+        "frame": 698,
+        "sound": "golpe",
+        "volume": 0.24
+      },
+      {
+        "frame": 775,
+        "sound": "whoosh2",
+        "volume": 0.22
+      },
+      {
+        "frame": 838,
+        "sound": "pop2",
+        "volume": 0.22
+      },
+      {
+        "frame": 985,
+        "sound": "whoosh3",
+        "volume": 0.22
+      },
+      {
+        "frame": 1200,
+        "sound": "cristal",
+        "volume": 0.22
+      },
+      {
+        "frame": 1370,
+        "sound": "enchufe",
+        "volume": 0.22
+      },
+      {
+        "frame": 1470,
+        "sound": "ok",
+        "volume": 0.24
+      },
+      {
+        "frame": 1570,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 1720,
+        "sound": "tech_chime",
+        "volume": 0.25
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "Factor 2",
+    "Cloud Native",
+    "dependencias",
+    "Node",
+    "Python",
+    "producción",
+    "package.json",
+    "requirements.txt",
+    "Docker",
+    "lockfile"
+  ],
+  "captions": [
+    {
+      "text": "¿Te suena esta frase?",
+      "startFrame": 0,
+      "endFrame": 66,
+      "variant": "hero",
+      "accent": "cyan"
+    },
+    {
+      "text": "¿En mi máquina sí",
+      "startFrame": 67,
+      "endFrame": 91,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "funciona?",
+      "startFrame": 92,
+      "endFrame": 138,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Estás rompiendo el Factor",
+      "startFrame": 139,
+      "endFrame": 182,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "2 de Cloud Native",
+      "startFrame": 183,
+      "endFrame": 251,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "La regla es simple",
+      "startFrame": 252,
+      "endFrame": 302,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "declara y aísla tus",
+      "startFrame": 303,
+      "endFrame": 337,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "dependencias",
+      "startFrame": 338,
+      "endFrame": 383,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Nunca asumas que el",
+      "startFrame": 384,
+      "endFrame": 420,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "servidor ya tiene una",
+      "startFrame": 421,
+      "endFrame": 454,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "librería instalada",
+      "startFrame": 455,
+      "endFrame": 505,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Tampoco des por hecha la",
+      "startFrame": 506,
+      "endFrame": 540,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "versión de Node o",
+      "startFrame": 541,
+      "endFrame": 574,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Python",
+      "startFrame": 575,
+      "endFrame": 607,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si dependes de algo",
+      "startFrame": 608,
+      "endFrame": 646,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "global del sistema",
+      "startFrame": 647,
+      "endFrame": 697,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu aplicación fallará en",
+      "startFrame": 698,
+      "endFrame": 733,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "producción",
+      "startFrame": 734,
+      "endFrame": 781,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Es como un mueble",
+      "startFrame": 782,
+      "endFrame": 820,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "sin tornillos",
+      "startFrame": 821,
+      "endFrame": 837,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "esperando que el cliente",
+      "startFrame": 838,
+      "endFrame": 902,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tenga los exactos en",
+      "startFrame": 903,
+      "endFrame": 934,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "casa",
+      "startFrame": 935,
+      "endFrame": 990,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Para evitarlo",
+      "startFrame": 991,
+      "endFrame": 1038,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "aplica dos pasos",
+      "startFrame": 1039,
+      "endFrame": 1096,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Primero",
+      "startFrame": 1097,
+      "endFrame": 1132,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "declara cada librería y",
+      "startFrame": 1133,
+      "endFrame": 1200,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "su versión exacta en",
+      "startFrame": 1201,
+      "endFrame": 1239,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu package .json o",
+      "startFrame": 1240,
+      "endFrame": 1303,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "requirements .txt",
+      "startFrame": 1304,
+      "endFrame": 1371,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Segundo",
+      "startFrame": 1372,
+      "endFrame": 1420,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "aísla el entorno con",
+      "startFrame": 1421,
+      "endFrame": 1456,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Docker para que nada",
+      "startFrame": 1457,
+      "endFrame": 1501,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "externo interfiera",
+      "startFrame": 1502,
+      "endFrame": 1569,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Revisa tu proyecto hoy",
+      "startFrame": 1570,
+      "endFrame": 1624,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "genera tu lock file",
+      "startFrame": 1625,
+      "endFrame": 1654,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y prueba levantarlo desde",
+      "startFrame": 1655,
+      "endFrame": 1721,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cero",
+      "startFrame": 1722,
+      "endFrame": 1751,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "con un solo comando",
+      "startFrame": 1752,
+      "endFrame": 1798,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "svc-dev",
+      "type": "service",
+      "x": 280,
+      "y": 460,
+      "width": 400,
+      "enterAtFrame": 0,
+      "exitAtFrame": 245,
+      "data": {
+        "label": "Laptop Dev",
+        "subtitle": "Node 20 · Lib v1.4",
+        "icon": "client",
+        "badge": "FUNCIONA ✅",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-prod-hook",
+      "type": "service",
+      "x": 800,
+      "y": 460,
+      "width": 400,
+      "enterAtFrame": 20,
+      "exitAtFrame": 245,
+      "data": {
+        "label": "Servidor Prod",
+        "subtitle": "Entorno distinto",
+        "icon": "cloud",
+        "badge": "CRASH ❌",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-hook",
+      "type": "callout",
+      "x": 540,
+      "y": 860,
+      "width": 840,
+      "enterAtFrame": 135,
+      "exitAtFrame": 245,
+      "data": {
+        "badge": "FACTOR 2 · ROTO",
+        "title": "\"En mi máquina sí funciona\"",
+        "body": "Depender del entorno local rompe producción.",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-rule",
+      "type": "callout",
+      "x": 540,
+      "y": 380,
+      "width": 860,
+      "enterAtFrame": 250,
+      "exitAtFrame": 375,
+      "data": {
+        "badge": "12-FACTOR APP · FACTOR 2",
+        "title": "Dependencies",
+        "body": "Declara y aísla tus dependencias explícitamente.",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-declare",
+      "type": "service",
+      "x": 280,
+      "y": 780,
+      "width": 400,
+      "enterAtFrame": 295,
+      "exitAtFrame": 375,
+      "data": {
+        "label": "1. Declarar",
+        "subtitle": "Manifiesto exacto",
+        "icon": "brand:json",
+        "useBrandColor": true,
+        "badge": "EXPLÍCITO",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-isolate",
+      "type": "service",
+      "x": 800,
+      "y": 780,
+      "width": 400,
+      "enterAtFrame": 315,
+      "exitAtFrame": 375,
+      "data": {
+        "label": "2. Aislar",
+        "subtitle": "Contenedor limpio",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "AISLADO",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-server-prob",
+      "type": "service",
+      "x": 540,
+      "y": 340,
+      "width": 480,
+      "enterAtFrame": 380,
+      "exitAtFrame": 765,
+      "data": {
+        "label": "Servidor Producción",
+        "subtitle": "Sin garantías previas",
+        "icon": "cloud",
+        "badge": "GLOBAL OS",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-node",
+      "type": "service",
+      "x": 280,
+      "y": 720,
+      "width": 400,
+      "enterAtFrame": 500,
+      "exitAtFrame": 765,
+      "data": {
+        "label": "Node.js",
+        "subtitle": "¿v16, v18 o v20?",
+        "icon": "brand:nodedotjs",
+        "useBrandColor": true,
+        "badge": "SIN FIJAR",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-python",
+      "type": "service",
+      "x": 800,
+      "y": 720,
+      "width": 400,
+      "enterAtFrame": 540,
+      "exitAtFrame": 765,
+      "data": {
+        "label": "Python",
+        "subtitle": "¿Falta librería?",
+        "icon": "brand:python",
+        "useBrandColor": true,
+        "badge": "GLOBAL",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-prob",
+      "type": "callout",
+      "x": 540,
+      "y": 1080,
+      "width": 840,
+      "enterAtFrame": 610,
+      "exitAtFrame": 765,
+      "data": {
+        "badge": "ERROR EN PRODUCCIÓN",
+        "title": "ModuleNotFoundError / Version Mismatch",
+        "body": "Si dependes del sistema global, tu app fallará.",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "cat-host-analogy",
+      "type": "cat-actor",
+      "x": 330,
+      "y": 700,
+      "enterAtFrame": 775,
+      "exitAtFrame": 975,
+      "data": {
+        "character": "host",
+        "pose": "thinking",
+        "expression": "surprised",
+        "facing": "right",
+        "scale": 1.12,
+        "triggers": [
+          820,
+          890
+        ]
+      }
+    },
+    {
+      "id": "prop-box",
+      "type": "prop-2d",
+      "x": 740,
+      "y": 660,
+      "width": 390,
+      "enterAtFrame": 775,
+      "exitAtFrame": 975,
+      "data": {
+        "prop": "parcel-box",
+        "label": "Mueble para armar",
+        "counterLabel": "Tornillos",
+        "stateText": "0 INCLUIDOS ❌",
+        "accent": "amber",
+        "triggers": [
+          820,
+          890
+        ]
+      }
+    },
+    {
+      "id": "callout-analogy",
+      "type": "callout",
+      "x": 540,
+      "y": 1100,
+      "width": 840,
+      "enterAtFrame": 838,
+      "exitAtFrame": 975,
+      "data": {
+        "badge": "ANALOGÍA",
+        "title": "¿Tornillos? No incluidos",
+        "body": "No esperes que el cliente tenga las piezas exactas.",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "callout-step1",
+      "type": "callout",
+      "x": 540,
+      "y": 300,
+      "width": 860,
+      "enterAtFrame": 975,
+      "exitAtFrame": 1365,
+      "data": {
+        "badge": "PASO 1",
+        "title": "Declara cada librería y versión exacta",
+        "body": "Sin rangos ambiguos ni instalaciones manuales.",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "code-pkg",
+      "type": "code-block",
+      "x": 540,
+      "y": 760,
+      "width": 860,
+      "enterAtFrame": 1095,
+      "exitAtFrame": 1280,
+      "data": {
+        "filename": "package.json",
+        "language": "json",
+        "code": "{\n  \"dependencies\": {\n    \"express\": \"4.19.2\",\n    \"zod\": \"3.23.8\"\n  }\n}",
+        "typing": {
+          "startFrame": 1100,
+          "endFrame": 1200
+        }
+      }
+    },
+    {
+      "id": "code-req",
+      "type": "code-block",
+      "x": 540,
+      "y": 760,
+      "width": 860,
+      "enterAtFrame": 1280,
+      "exitAtFrame": 1365,
+      "data": {
+        "filename": "requirements.txt",
+        "language": "bash",
+        "code": "fastapi==0.111.0\npydantic==2.7.1\nuvicorn==0.30.1"
+      }
+    },
+    {
+      "id": "callout-step2",
+      "type": "callout",
+      "x": 540,
+      "y": 300,
+      "width": 860,
+      "enterAtFrame": 1370,
+      "exitAtFrame": 1560,
+      "data": {
+        "badge": "PASO 2",
+        "title": "Aísla el entorno con Docker",
+        "body": "Empaqueta runtime + librerías para que nada interfiera.",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-docker",
+      "type": "service",
+      "x": 300,
+      "y": 740,
+      "width": 410,
+      "enterAtFrame": 1410,
+      "exitAtFrame": 1560,
+      "data": {
+        "label": "Contenedor Docker",
+        "subtitle": "App + Runtime + Deps",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "AISLADO",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-prod-ok",
+      "type": "service",
+      "x": 790,
+      "y": 740,
+      "width": 380,
+      "enterAtFrame": 1450,
+      "exitAtFrame": 1560,
+      "data": {
+        "label": "Producción",
+        "subtitle": "Cero sorpresas",
+        "icon": "cloud",
+        "badge": "ESTABLE ✅",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "code-cmd",
+      "type": "code-block",
+      "x": 540,
+      "y": 460,
+      "width": 860,
+      "enterAtFrame": 1565,
+      "exitAtFrame": 1838,
+      "data": {
+        "filename": "terminal",
+        "language": "bash",
+        "code": "# 1. Genera tu lockfile\nnpm install --package-lock-only\n\n# 2. Levanta desde cero\ndocker compose up --build",
+        "typing": {
+          "startFrame": 1575,
+          "endFrame": 1730
+        }
+      }
+    },
+    {
+      "id": "callout-cta",
+      "type": "callout",
+      "x": 340,
+      "y": 1000,
+      "width": 520,
+      "enterAtFrame": 1625,
+      "exitAtFrame": 1838,
+      "data": {
+        "badge": "TU CHECKLIST HOY",
+        "title": "1 comando desde cero",
+        "body": "✅ Lockfile fijado · ✅ Contenedor aislado",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "cat-host-outro",
+      "type": "cat-actor",
+      "x": 780,
+      "y": 1020,
+      "enterAtFrame": 1660,
+      "exitAtFrame": 1838,
+      "data": {
+        "character": "host",
+        "pose": "celebrating",
+        "expression": "happy",
+        "facing": "left",
+        "scale": 0.95,
+        "triggers": [
+          1720,
+          1775
+        ]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "c-hook",
+      "from": "svc-dev",
+      "fromAnchor": "right",
+      "to": "svc-prod-hook",
+      "toAnchor": "left",
+      "label": "Deploy",
+      "startFrame": 60,
+      "endFrame": 245,
+      "color": "rose",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-prob-node",
+      "from": "svc-server-prob",
+      "fromAnchor": "bottom",
+      "to": "svc-node",
+      "toAnchor": "top",
+      "label": "¿versión?",
+      "startFrame": 506,
+      "endFrame": 765,
+      "color": "rose"
+    },
+    {
+      "id": "c-prob-py",
+      "from": "svc-server-prob",
+      "fromAnchor": "bottom",
+      "to": "svc-python",
+      "toAnchor": "top",
+      "label": "¿pip global?",
+      "startFrame": 546,
+      "endFrame": 765,
+      "color": "rose"
+    },
+    {
+      "id": "c-docker-prod",
+      "from": "svc-docker",
+      "fromAnchor": "right",
+      "to": "svc-prod-ok",
+      "toAnchor": "left",
+      "label": "Idéntico",
+      "startFrame": 1470,
+      "endFrame": 1560,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 3
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "callout-prob",
+      "startFrame": 698,
+      "endFrame": 755,
+      "color": "rose"
+    },
+    {
+      "targetId": "code-pkg",
+      "subTarget": "3-4",
+      "startFrame": 1200,
+      "endFrame": 1275,
+      "color": "cyan"
+    }
+  ],
+  "camera": []
+}
