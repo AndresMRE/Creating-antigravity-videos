@@ -1,0 +1,1945 @@
+{
+  "id": "video-9-que-es-un-servidor",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 4055,
+  "audio": {
+    "voiceSrc": "videos/video-9-que-es-un-servidor/input/que-es-un-servidor-mejorada-v2.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.11,
+    "skipFilters": false,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.25
+      },
+      {
+        "frame": 94,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 215,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 378,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 500,
+        "sound": "bleep",
+        "volume": 0.22
+      },
+      {
+        "frame": 558,
+        "sound": "whoosh2",
+        "volume": 0.22
+      },
+      {
+        "frame": 864,
+        "sound": "data_pulse",
+        "volume": 0.21
+      },
+      {
+        "frame": 1056,
+        "sound": "cristal",
+        "volume": 0.26
+      },
+      {
+        "frame": 1136,
+        "sound": "pop2",
+        "volume": 0.23
+      },
+      {
+        "frame": 1187,
+        "sound": "whoosh3",
+        "volume": 0.22
+      },
+      {
+        "frame": 1333,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 1516,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 1580,
+        "sound": "click",
+        "volume": 0.2
+      },
+      {
+        "frame": 1645,
+        "sound": "pop2",
+        "volume": 0.2
+      },
+      {
+        "frame": 1695,
+        "sound": "tick",
+        "volume": 0.2
+      },
+      {
+        "frame": 1898,
+        "sound": "cristal",
+        "volume": 0.26
+      },
+      {
+        "frame": 1972,
+        "sound": "bleep",
+        "volume": 0.21
+      },
+      {
+        "frame": 2154,
+        "sound": "whoosh2",
+        "volume": 0.22
+      },
+      {
+        "frame": 2220,
+        "sound": "pagina",
+        "volume": 0.21
+      },
+      {
+        "frame": 2378,
+        "sound": "cristal",
+        "volume": 0.26
+      },
+      {
+        "frame": 2424,
+        "sound": "campana",
+        "volume": 0.24
+      },
+      {
+        "frame": 2471,
+        "sound": "whoosh3",
+        "volume": 0.22
+      },
+      {
+        "frame": 2592,
+        "sound": "pop",
+        "volume": 0.21
+      },
+      {
+        "frame": 2658,
+        "sound": "entra",
+        "volume": 0.22
+      },
+      {
+        "frame": 2735,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 2918,
+        "sound": "logro",
+        "volume": 0.25
+      },
+      {
+        "frame": 2969,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 3090,
+        "sound": "golpe",
+        "volume": 0.25
+      },
+      {
+        "frame": 3151,
+        "sound": "whoosh4",
+        "volume": 0.22
+      },
+      {
+        "frame": 3292,
+        "sound": "pop",
+        "volume": 0.21
+      },
+      {
+        "frame": 3342,
+        "sound": "pop2",
+        "volume": 0.21
+      },
+      {
+        "frame": 3400,
+        "sound": "ok",
+        "volume": 0.24
+      },
+      {
+        "frame": 3559,
+        "sound": "whoosh2",
+        "volume": 0.22
+      },
+      {
+        "frame": 3690,
+        "sound": "entra",
+        "volume": 0.22
+      },
+      {
+        "frame": 3834,
+        "sound": "cristal",
+        "volume": 0.24
+      },
+      {
+        "frame": 3914,
+        "sound": "ok",
+        "volume": 0.24
+      },
+      {
+        "frame": 4000,
+        "sound": "tech_chime",
+        "volume": 0.26
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "TikTok",
+    "24/7",
+    "Servidor",
+    "servidor",
+    "servidores",
+    "Cliente",
+    "Frontend",
+    "A.P.I.",
+    "API",
+    "panas",
+    "Backend",
+    "milisegundos"
+  ],
+  "captions": [
+    {
+      "text": "Deslizas el dedo en",
+      "startFrame": 0,
+      "endFrame": 43,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "TikTok y",
+      "startFrame": 44,
+      "endFrame": 87,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en medio segundo",
+      "startFrame": 88,
+      "endFrame": 127,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "carga un video nuevo",
+      "startFrame": 128,
+      "endFrame": 161,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "elegido para ti",
+      "startFrame": 162,
+      "endFrame": 214,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si esos millones de",
+      "startFrame": 215,
+      "endFrame": 243,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "videos no caben en",
+      "startFrame": 244,
+      "endFrame": 273,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu celular",
+      "startFrame": 274,
+      "endFrame": 308,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "¿de dónde salen tan",
+      "startFrame": 309,
+      "endFrame": 334,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "rápido?",
+      "startFrame": 335,
+      "endFrame": 377,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Decimos que viven en",
+      "startFrame": 378,
+      "endFrame": 430,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "la nube",
+      "startFrame": 431,
+      "endFrame": 465,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "pero la nube no",
+      "startFrame": 466,
+      "endFrame": 508,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "flota en el cielo",
+      "startFrame": 509,
+      "endFrame": 557,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Al otro lado de",
+      "startFrame": 558,
+      "endFrame": 581,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "internet hay una computadora",
+      "startFrame": 582,
+      "endFrame": 627,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "física",
+      "startFrame": 628,
+      "endFrame": 662,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "sin pantalla ni teclado",
+      "startFrame": 663,
+      "endFrame": 733,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Encendida 24/7 en un",
+      "startFrame": 734,
+      "endFrame": 793,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "centro de datos",
+      "startFrame": 794,
+      "endFrame": 811,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Su único trabajo es",
+      "startFrame": 812,
+      "endFrame": 863,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "escuchar pedidos y responder",
+      "startFrame": 864,
+      "endFrame": 915,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "al instante",
+      "startFrame": 916,
+      "endFrame": 966,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Como vive sirviendo otros",
+      "startFrame": 967,
+      "endFrame": 1010,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "dispositivos",
+      "startFrame": 1011,
+      "endFrame": 1039,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "se llama Servidor",
+      "startFrame": 1040,
+      "endFrame": 1104,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Y tu celular es",
+      "startFrame": 1105,
+      "endFrame": 1135,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el Cliente",
+      "startFrame": 1136,
+      "endFrame": 1186,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Para entender cómo funciona",
+      "startFrame": 1187,
+      "endFrame": 1223,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en TikTok",
+      "startFrame": 1224,
+      "endFrame": 1263,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "imagina un restaurante gigante",
+      "startFrame": 1264,
+      "endFrame": 1332,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Tú no entras a",
+      "startFrame": 1333,
+      "endFrame": 1363,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "los fogones",
+      "startFrame": 1364,
+      "endFrame": 1408,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "te sientas en el",
+      "startFrame": 1409,
+      "endFrame": 1434,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "comedor y eliges del",
+      "startFrame": 1435,
+      "endFrame": 1476,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "menú",
+      "startFrame": 1477,
+      "endFrame": 1515,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En la app pasa",
+      "startFrame": 1516,
+      "endFrame": 1545,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "igual",
+      "startFrame": 1546,
+      "endFrame": 1576,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "El reproductor donde deslizas",
+      "startFrame": 1577,
+      "endFrame": 1640,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el corazón del like",
+      "startFrame": 1641,
+      "endFrame": 1674,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y la caja de",
+      "startFrame": 1675,
+      "endFrame": 1702,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "comentarios son ese comedor",
+      "startFrame": 1703,
+      "endFrame": 1752,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "visual que tocas en",
+      "startFrame": 1753,
+      "endFrame": 1786,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu pantalla",
+      "startFrame": 1787,
+      "endFrame": 1842,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Esa cara interactiva es",
+      "startFrame": 1843,
+      "endFrame": 1897,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el Frontend",
+      "startFrame": 1898,
+      "endFrame": 1942,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Pero cuando das like",
+      "startFrame": 1943,
+      "endFrame": 1982,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "o deslizas hacia arriba",
+      "startFrame": 1983,
+      "endFrame": 2043,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu pantalla por sí",
+      "startFrame": 2044,
+      "endFrame": 2064,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "sola no sabe qué",
+      "startFrame": 2065,
+      "endFrame": 2100,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "video sigue",
+      "startFrame": 2101,
+      "endFrame": 2153,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Envía el pedido con",
+      "startFrame": 2154,
+      "endFrame": 2200,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "un mesero estricto que",
+      "startFrame": 2201,
+      "endFrame": 2238,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "lleva tu orden y",
+      "startFrame": 2239,
+      "endFrame": 2275,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "regresa con el plato",
+      "startFrame": 2276,
+      "endFrame": 2304,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "listo",
+      "startFrame": 2305,
+      "endFrame": 2318,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Ese mesero es la",
+      "startFrame": 2319,
+      "endFrame": 2379,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "A.P.I.",
+      "startFrame": 2380,
+      "endFrame": 2394,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "o API para los",
+      "startFrame": 2395,
+      "endFrame": 2439,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "panas",
+      "startFrame": 2440,
+      "endFrame": 2470,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Detrás de la puerta",
+      "startFrame": 2471,
+      "endFrame": 2511,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "trabaja la cocina pesada",
+      "startFrame": 2512,
+      "endFrame": 2591,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Servidores validando quién eres",
+      "startFrame": 2592,
+      "endFrame": 2657,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "guardando tu like en",
+      "startFrame": 2658,
+      "endFrame": 2686,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "bases de datos y",
+      "startFrame": 2687,
+      "endFrame": 2734,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "eligiendo en milisegundos tu",
+      "startFrame": 2735,
+      "endFrame": 2797,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "próximo video",
+      "startFrame": 2798,
+      "endFrame": 2850,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Todo ese cerebro invisible",
+      "startFrame": 2851,
+      "endFrame": 2893,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "es el Backend",
+      "startFrame": 2894,
+      "endFrame": 2968,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "¿Y un solo servidor",
+      "startFrame": 2969,
+      "endFrame": 3000,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "aguanta millones de personas",
+      "startFrame": 3001,
+      "endFrame": 3033,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en TikTok a la",
+      "startFrame": 3034,
+      "endFrame": 3054,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "vez?",
+      "startFrame": 3055,
+      "endFrame": 3091,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Colapsaría en segundos",
+      "startFrame": 3092,
+      "endFrame": 3150,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Por eso reparten la",
+      "startFrame": 3151,
+      "endFrame": 3193,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cocina en miles de",
+      "startFrame": 3194,
+      "endFrame": 3229,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "servidores especializados",
+      "startFrame": 3230,
+      "endFrame": 3289,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Unos guardan usuarios",
+      "startFrame": 3290,
+      "endFrame": 3338,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "otros calculan tu algoritmo",
+      "startFrame": 3339,
+      "endFrame": 3378,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y otros copian los",
+      "startFrame": 3379,
+      "endFrame": 3425,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "videos cerca de tu",
+      "startFrame": 3426,
+      "endFrame": 3459,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "ciudad para que reproduzcan",
+      "startFrame": 3460,
+      "endFrame": 3507,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "al instante",
+      "startFrame": 3508,
+      "endFrame": 3558,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Un servidor no es",
+      "startFrame": 3559,
+      "endFrame": 3582,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "magia",
+      "startFrame": 3583,
+      "endFrame": 3610,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "es otra computadora respondiendo",
+      "startFrame": 3611,
+      "endFrame": 3657,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "a pedidos",
+      "startFrame": 3658,
+      "endFrame": 3689,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Cuando diseñes tu próxima",
+      "startFrame": 3690,
+      "endFrame": 3723,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "aplicación",
+      "startFrame": 3724,
+      "endFrame": 3755,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "separa siempre el comedor",
+      "startFrame": 3756,
+      "endFrame": 3790,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de la cocina",
+      "startFrame": 3791,
+      "endFrame": 3810,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Tu Frontend muestra y",
+      "startFrame": 3811,
+      "endFrame": 3867,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "escucha",
+      "startFrame": 3868,
+      "endFrame": 3901,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Tus servidores Backend protegen",
+      "startFrame": 3902,
+      "endFrame": 3943,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "los datos y hacen",
+      "startFrame": 3944,
+      "endFrame": 3987,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el trabajo pesado",
+      "startFrame": 3988,
+      "endFrame": 4028,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "stage-hook-phone",
+      "type": "stage-2d",
+      "x": 325,
+      "y": 500,
+      "width": 390,
+      "enterAtFrame": 0,
+      "exitAtFrame": 372,
+      "data": {
+        "variant": "phone-tiktok",
+        "label": "TikTok en tu Mano",
+        "badge": "0.5 SEG",
+        "footer": "Deslizas y carga al instante",
+        "accent": "cyan",
+        "height": 320
+      }
+    },
+    {
+      "id": "cat-hook-host",
+      "type": "cat-actor",
+      "x": 815,
+      "y": 510,
+      "enterAtFrame": 8,
+      "exitAtFrame": 372,
+      "data": {
+        "character": "host",
+        "pose": "pressing",
+        "expression": "happy",
+        "facing": "left",
+        "scale": 0.78,
+        "triggers": [
+          35,
+          95,
+          145
+        ]
+      }
+    },
+    {
+      "id": "callout-hook-storage",
+      "type": "callout",
+      "x": 540,
+      "y": 1020,
+      "width": 760,
+      "enterAtFrame": 215,
+      "exitAtFrame": 372,
+      "data": {
+        "badge": "NO CABEN AQUÍ",
+        "title": "Tu celular: 128 GB  vs  TikTok: +1.000M videos",
+        "body": "¿De dónde salen todos esos videos tan rápido?",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-cloud-myth",
+      "type": "service",
+      "x": 540,
+      "y": 470,
+      "width": 580,
+      "enterAtFrame": 378,
+      "exitAtFrame": 552,
+      "data": {
+        "label": "\"Viven en la Nube\"",
+        "subtitle": "Lo que solemos imaginar",
+        "icon": "cloud",
+        "badge": "MITO",
+        "accent": "violet"
+      }
+    },
+    {
+      "id": "callout-no-sky",
+      "type": "callout",
+      "x": 540,
+      "y": 890,
+      "width": 720,
+      "enterAtFrame": 466,
+      "exitAtFrame": 552,
+      "data": {
+        "badge": "REALIDAD FÍSICA",
+        "title": "La nube NO flota en el cielo",
+        "body": "Detrás de internet hay máquinas físicas reales",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "stage-datacenter-rack",
+      "type": "stage-2d",
+      "x": 540,
+      "y": 480,
+      "width": 580,
+      "enterAtFrame": 558,
+      "exitAtFrame": 1180,
+      "data": {
+        "variant": "server-rack",
+        "label": "Computadora Física · Data Center",
+        "badge": "24/7 ACTIVA",
+        "footer": "Escucha pedidos y responde al instante",
+        "accent": "emerald",
+        "height": 320
+      }
+    },
+    {
+      "id": "svc-mobile-client",
+      "type": "service",
+      "x": 340,
+      "y": 1035,
+      "width": 450,
+      "enterAtFrame": 844,
+      "exitAtFrame": 1180,
+      "data": {
+        "label": "Tu Celular",
+        "subtitle": "Hace el pedido por internet",
+        "icon": "brand:tiktok",
+        "badge": "MÓVIL",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "cat-client-host",
+      "type": "cat-actor",
+      "x": 820,
+      "y": 1035,
+      "enterAtFrame": 850,
+      "exitAtFrame": 1180,
+      "data": {
+        "character": "host",
+        "pose": "pointing",
+        "expression": "focused",
+        "facing": "left",
+        "scale": 0.72
+      }
+    },
+    {
+      "id": "cat-dining-host",
+      "type": "cat-actor",
+      "x": 250,
+      "y": 440,
+      "enterAtFrame": 1187,
+      "exitAtFrame": 1510,
+      "data": {
+        "character": "host",
+        "pose": "explaining",
+        "expression": "happy",
+        "facing": "right",
+        "scale": 0.74
+      }
+    },
+    {
+      "id": "stage-dining-room",
+      "type": "stage-2d",
+      "x": 705,
+      "y": 440,
+      "width": 490,
+      "enterAtFrame": 1195,
+      "exitAtFrame": 1510,
+      "data": {
+        "variant": "dining-table",
+        "label": "El Comedor",
+        "badge": "TU MESA",
+        "footer": "Te sientas y eliges del menú",
+        "accent": "cyan",
+        "height": 300
+      }
+    },
+    {
+      "id": "stage-kitchen-closed",
+      "type": "stage-2d",
+      "x": 375,
+      "y": 1010,
+      "width": 490,
+      "enterAtFrame": 1333,
+      "exitAtFrame": 1510,
+      "data": {
+        "variant": "kitchen-stove",
+        "label": "Los Fogones (Cocina)",
+        "badge": "SOLO STAFF",
+        "footer": "Tú nunca entras a cocinar",
+        "accent": "rose",
+        "height": 300
+      }
+    },
+    {
+      "id": "cat-kitchen-chef1",
+      "type": "cat-actor",
+      "x": 830,
+      "y": 1010,
+      "enterAtFrame": 1345,
+      "exitAtFrame": 1510,
+      "data": {
+        "character": "chef",
+        "pose": "pressing",
+        "expression": "focused",
+        "facing": "left",
+        "scale": 0.74,
+        "triggers": [
+          1370,
+          1415,
+          1460
+        ]
+      }
+    },
+    {
+      "id": "stage-fe-phone",
+      "type": "stage-2d",
+      "x": 285,
+      "y": 555,
+      "width": 370,
+      "enterAtFrame": 1516,
+      "exitAtFrame": 2148,
+      "data": {
+        "variant": "phone-tiktok",
+        "label": "Comedor Visual",
+        "badge": "EN PANTALLA",
+        "footer": "Todo lo que ves y tocas",
+        "accent": "cyan",
+        "height": 330
+      }
+    },
+    {
+      "id": "svc-ui-player",
+      "type": "service",
+      "x": 765,
+      "y": 360,
+      "width": 430,
+      "enterAtFrame": 1577,
+      "exitAtFrame": 2148,
+      "data": {
+        "label": "Reproductor Video",
+        "subtitle": "Donde deslizas el dedo",
+        "icon": "brand:tiktok",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-ui-like",
+      "type": "service",
+      "x": 765,
+      "y": 555,
+      "width": 430,
+      "enterAtFrame": 1641,
+      "exitAtFrame": 2148,
+      "data": {
+        "label": "Corazón del Like",
+        "subtitle": "Botón interactivo",
+        "icon": "client",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-ui-comments",
+      "type": "service",
+      "x": 765,
+      "y": 750,
+      "width": 430,
+      "enterAtFrame": 1691,
+      "exitAtFrame": 2148,
+      "data": {
+        "label": "Caja de Comentarios",
+        "subtitle": "Panel de conversación",
+        "icon": "client",
+        "accent": "violet"
+      }
+    },
+    {
+      "id": "callout-fe-empty",
+      "type": "callout",
+      "x": 540,
+      "y": 1085,
+      "width": 820,
+      "enterAtFrame": 1943,
+      "exitAtFrame": 2148,
+      "data": {
+        "badge": "PANTALLA SIN DATOS",
+        "title": "Por sí sola NO sabe qué video sigue",
+        "body": "Al dar like o deslizar, necesita mandar una orden atrás",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "stage-api-dining",
+      "type": "stage-2d",
+      "x": 250,
+      "y": 420,
+      "width": 320,
+      "enterAtFrame": 2154,
+      "exitAtFrame": 2465,
+      "data": {
+        "variant": "dining-table",
+        "label": "Comedor",
+        "badge": "FRONTEND",
+        "accent": "cyan",
+        "height": 265
+      }
+    },
+    {
+      "id": "stage-api-kitchen",
+      "type": "stage-2d",
+      "x": 830,
+      "y": 420,
+      "width": 320,
+      "enterAtFrame": 2154,
+      "exitAtFrame": 2465,
+      "data": {
+        "variant": "kitchen-stove",
+        "label": "Cocina",
+        "badge": "BACKEND",
+        "accent": "emerald",
+        "height": 265
+      }
+    },
+    {
+      "id": "cat-waiter-hero",
+      "type": "cat-actor",
+      "x": 275,
+      "y": 900,
+      "enterAtFrame": 2158,
+      "exitAtFrame": 2423,
+      "data": {
+        "character": "mesero",
+        "pose": "explaining",
+        "expression": "focused",
+        "facing": "right",
+        "scale": 0.8
+      }
+    },
+    {
+      "id": "cat-waiter-wink",
+      "type": "cat-actor",
+      "x": 275,
+      "y": 900,
+      "enterAtFrame": 2424,
+      "exitAtFrame": 2465,
+      "data": {
+        "character": "mesero",
+        "pose": "celebrating",
+        "expression": "wink",
+        "facing": "right",
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "code-api-order",
+      "type": "code-block",
+      "x": 740,
+      "y": 790,
+      "width": 500,
+      "enterAtFrame": 2162,
+      "exitAtFrame": 2465,
+      "data": {
+        "filename": "orden-mesero.http",
+        "language": "bash",
+        "code": "POST /api/v1/like\nGET  /api/v1/feed\n# 200 OK -> Plato listo",
+        "typing": {
+          "startFrame": 2175,
+          "endFrame": 2305
+        }
+      }
+    },
+    {
+      "id": "callout-api-panas",
+      "type": "callout",
+      "x": 740,
+      "y": 1120,
+      "width": 500,
+      "enterAtFrame": 2420,
+      "exitAtFrame": 2465,
+      "data": {
+        "badge": "EN CONFIANZA",
+        "title": "\"API\" para los panas",
+        "body": "El mesero oficial con reglas estrictas",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "cat-backend-chef1",
+      "type": "cat-actor",
+      "x": 200,
+      "y": 405,
+      "enterAtFrame": 2471,
+      "exitAtFrame": 2962,
+      "data": {
+        "character": "chef",
+        "pose": "pressing",
+        "expression": "focused",
+        "facing": "right",
+        "scale": 0.7,
+        "triggers": [
+          2600,
+          2670,
+          2750
+        ]
+      }
+    },
+    {
+      "id": "stage-backend-kitchen",
+      "type": "stage-2d",
+      "x": 540,
+      "y": 405,
+      "width": 360,
+      "enterAtFrame": 2471,
+      "exitAtFrame": 2962,
+      "data": {
+        "variant": "kitchen-stove",
+        "label": "La Cocina Pesada",
+        "badge": "BACKEND",
+        "footer": "Cerebro invisible detrás",
+        "accent": "emerald",
+        "height": 280
+      }
+    },
+    {
+      "id": "cat-backend-chef2",
+      "type": "cat-actor",
+      "x": 880,
+      "y": 405,
+      "enterAtFrame": 2480,
+      "exitAtFrame": 2962,
+      "data": {
+        "character": "chef-2",
+        "pose": "explaining",
+        "expression": "happy",
+        "facing": "left",
+        "scale": 0.7
+      }
+    },
+    {
+      "id": "svc-be-auth",
+      "type": "service",
+      "x": 305,
+      "y": 735,
+      "width": 420,
+      "enterAtFrame": 2592,
+      "exitAtFrame": 2962,
+      "data": {
+        "label": "1. Valida quién eres",
+        "subtitle": "Verifica tu cuenta y sesión",
+        "icon": "api-gateway",
+        "badge": "AUTH",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-be-algo",
+      "type": "service",
+      "x": 775,
+      "y": 735,
+      "width": 420,
+      "enterAtFrame": 2735,
+      "exitAtFrame": 2962,
+      "data": {
+        "label": "3. Próximo Video",
+        "subtitle": "Elegido en milisegundos",
+        "icon": "llm-agent",
+        "badge": "12 ms",
+        "accent": "violet"
+      }
+    },
+    {
+      "id": "tbl-be-likes",
+      "type": "db-table",
+      "x": 540,
+      "y": 1085,
+      "width": 780,
+      "enterAtFrame": 2658,
+      "exitAtFrame": 2962,
+      "data": {
+        "tableName": "video_likes",
+        "engine": "PostgreSQL",
+        "columns": [
+          {
+            "name": "id",
+            "type": "UUID",
+            "isPk": true
+          },
+          {
+            "name": "user_id",
+            "type": "UUID",
+            "isFk": true
+          },
+          {
+            "name": "video_id",
+            "type": "UUID",
+            "isFk": true
+          },
+          {
+            "name": "created_at",
+            "type": "TIMESTAMP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stage-single-overload",
+      "type": "stage-2d",
+      "x": 380,
+      "y": 580,
+      "width": 520,
+      "enterAtFrame": 2969,
+      "exitAtFrame": 3145,
+      "data": {
+        "variant": "kitchen-overload",
+        "label": "1 Solo Servidor / Cocina",
+        "badge": "MILLONES/SEG",
+        "footer": "Demasiadas órdenes al mismo tiempo",
+        "accent": "rose",
+        "height": 320
+      }
+    },
+    {
+      "id": "cat-chef-panic",
+      "type": "cat-actor",
+      "x": 830,
+      "y": 585,
+      "enterAtFrame": 2975,
+      "exitAtFrame": 3145,
+      "data": {
+        "character": "chef",
+        "pose": "celebrating",
+        "expression": "surprised",
+        "facing": "left",
+        "scale": 0.78
+      }
+    },
+    {
+      "id": "callout-crash",
+      "type": "callout",
+      "x": 540,
+      "y": 1040,
+      "width": 760,
+      "enterAtFrame": 3088,
+      "exitAtFrame": 3145,
+      "data": {
+        "badge": "SOBRECARGA 503",
+        "title": "¡Colapsaría en segundos!",
+        "body": "Una sola máquina no aguanta a millones en TikTok",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-scale-router",
+      "type": "service",
+      "x": 540,
+      "y": 360,
+      "width": 660,
+      "enterAtFrame": 3151,
+      "exitAtFrame": 3552,
+      "data": {
+        "label": "Cocina Repartida en Miles",
+        "subtitle": "Servidores especializados trabajando juntos",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "badge": "ESCALA",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-spec-users",
+      "type": "service",
+      "x": 305,
+      "y": 670,
+      "width": 420,
+      "enterAtFrame": 3288,
+      "exitAtFrame": 3552,
+      "data": {
+        "label": "Guardan Usuarios",
+        "subtitle": "Perfiles, sesiones y likes",
+        "icon": "brand:postgresql",
+        "useBrandColor": true,
+        "badge": "DATOS",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-spec-algo",
+      "type": "service",
+      "x": 775,
+      "y": 670,
+      "width": 420,
+      "enterAtFrame": 3338,
+      "exitAtFrame": 3552,
+      "data": {
+        "label": "Tu Algoritmo",
+        "subtitle": "Calcula recomendaciones",
+        "icon": "llm-agent",
+        "badge": "IA FEED",
+        "accent": "violet"
+      }
+    },
+    {
+      "id": "svc-spec-cdn",
+      "type": "service",
+      "x": 365,
+      "y": 1030,
+      "width": 530,
+      "enterAtFrame": 3396,
+      "exitAtFrame": 3552,
+      "data": {
+        "label": "Copias en tu Ciudad",
+        "subtitle": "Videos cerca para cargar al instante",
+        "icon": "brand:cloudflare",
+        "useBrandColor": true,
+        "badge": "CDN LOCAL",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "cat-scale-chef",
+      "type": "cat-actor",
+      "x": 840,
+      "y": 1030,
+      "enterAtFrame": 3180,
+      "exitAtFrame": 3552,
+      "data": {
+        "character": "chef-2",
+        "pose": "explaining",
+        "expression": "happy",
+        "facing": "left",
+        "scale": 0.74
+      }
+    },
+    {
+      "id": "stage-final-rack",
+      "type": "stage-2d",
+      "x": 540,
+      "y": 540,
+      "width": 580,
+      "enterAtFrame": 3559,
+      "exitAtFrame": 3685,
+      "data": {
+        "variant": "server-rack",
+        "label": "Servidor = Otra Computadora",
+        "badge": "CERO MAGIA",
+        "footer": "Respondiendo pedidos 24/7 por red",
+        "accent": "emerald",
+        "height": 315
+      }
+    },
+    {
+      "id": "callout-final-rule",
+      "type": "callout",
+      "x": 540,
+      "y": 980,
+      "width": 740,
+      "enterAtFrame": 3595,
+      "exitAtFrame": 3685,
+      "data": {
+        "badge": "IDEA CLAVE",
+        "title": "No es magia: es otra computadora",
+        "body": "Siempre lista para escuchar y servir pedidos",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "cat-end-host",
+      "type": "cat-actor",
+      "x": 225,
+      "y": 360,
+      "enterAtFrame": 3690,
+      "exitAtFrame": 4055,
+      "data": {
+        "character": "host",
+        "pose": "pointing",
+        "expression": "happy",
+        "facing": "right",
+        "scale": 0.62
+      }
+    },
+    {
+      "id": "stage-end-fe",
+      "type": "stage-2d",
+      "x": 680,
+      "y": 360,
+      "width": 560,
+      "enterAtFrame": 3690,
+      "exitAtFrame": 4055,
+      "data": {
+        "variant": "dining-table",
+        "label": "FRONTEND · El Comedor",
+        "badge": "MUESTRA",
+        "footer": "Muestra la interfaz y escucha al usuario",
+        "accent": "cyan",
+        "height": 260
+      }
+    },
+    {
+      "id": "svc-end-api",
+      "type": "service",
+      "x": 390,
+      "y": 745,
+      "width": 540,
+      "enterAtFrame": 3730,
+      "exitAtFrame": 4055,
+      "data": {
+        "label": "API · El Mesero",
+        "subtitle": "Comunica comedor y cocina",
+        "icon": "api-gateway",
+        "badge": "PUENTE",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "cat-end-waiter",
+      "type": "cat-actor",
+      "x": 855,
+      "y": 745,
+      "enterAtFrame": 3740,
+      "exitAtFrame": 4055,
+      "data": {
+        "character": "mesero",
+        "pose": "explaining",
+        "expression": "wink",
+        "facing": "left",
+        "scale": 0.62
+      }
+    },
+    {
+      "id": "cat-end-chef",
+      "type": "cat-actor",
+      "x": 225,
+      "y": 1130,
+      "enterAtFrame": 3760,
+      "exitAtFrame": 4055,
+      "data": {
+        "character": "chef",
+        "pose": "celebrating",
+        "expression": "happy",
+        "facing": "right",
+        "scale": 0.62
+      }
+    },
+    {
+      "id": "stage-end-be",
+      "type": "stage-2d",
+      "x": 680,
+      "y": 1130,
+      "width": 560,
+      "enterAtFrame": 3755,
+      "exitAtFrame": 4055,
+      "data": {
+        "variant": "kitchen-stove",
+        "label": "BACKEND · La Cocina",
+        "badge": "SERVIDORES",
+        "footer": "Protegen datos y hacen el trabajo pesado",
+        "accent": "emerald",
+        "height": 260
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-req-res",
+      "from": "svc-mobile-client",
+      "fromAnchor": "top",
+      "to": "stage-datacenter-rack",
+      "toAnchor": "bottom",
+      "label": "Pedido ⇄ Respuesta",
+      "startFrame": 864,
+      "endFrame": 1180,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.6,
+        "count": 3
+      }
+    },
+    {
+      "id": "conn-fe-1",
+      "from": "stage-fe-phone",
+      "fromAnchor": "right",
+      "to": "svc-ui-player",
+      "toAnchor": "left",
+      "startFrame": 1585,
+      "endFrame": 2148,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 1
+      }
+    },
+    {
+      "id": "conn-fe-2",
+      "from": "stage-fe-phone",
+      "fromAnchor": "right",
+      "to": "svc-ui-like",
+      "toAnchor": "left",
+      "startFrame": 1650,
+      "endFrame": 2148,
+      "color": "rose",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 1
+      }
+    },
+    {
+      "id": "conn-fe-3",
+      "from": "stage-fe-phone",
+      "fromAnchor": "right",
+      "to": "svc-ui-comments",
+      "toAnchor": "left",
+      "startFrame": 1700,
+      "endFrame": 2148,
+      "color": "violet",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 1
+      }
+    },
+    {
+      "id": "conn-waiter-bridge",
+      "from": "stage-api-dining",
+      "fromAnchor": "right",
+      "to": "stage-api-kitchen",
+      "toAnchor": "left",
+      "label": "Orden ⇄ Plato",
+      "startFrame": 2170,
+      "endFrame": 2465,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.7,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-be-1",
+      "from": "stage-backend-kitchen",
+      "fromAnchor": "bottom",
+      "to": "svc-be-auth",
+      "toAnchor": "top",
+      "startFrame": 2600,
+      "endFrame": 2962,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-be-2",
+      "from": "stage-backend-kitchen",
+      "fromAnchor": "bottom",
+      "to": "svc-be-algo",
+      "toAnchor": "top",
+      "startFrame": 2740,
+      "endFrame": 2962,
+      "color": "violet",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-be-db",
+      "from": "svc-be-auth",
+      "fromAnchor": "bottom",
+      "to": "tbl-be-likes",
+      "toAnchor": "top",
+      "label": "INSERT like",
+      "startFrame": 2668,
+      "endFrame": 2962,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-scale-1",
+      "from": "svc-scale-router",
+      "fromAnchor": "bottom",
+      "to": "svc-spec-users",
+      "toAnchor": "top",
+      "startFrame": 3292,
+      "endFrame": 3552,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-scale-2",
+      "from": "svc-scale-router",
+      "fromAnchor": "bottom",
+      "to": "svc-spec-algo",
+      "toAnchor": "top",
+      "startFrame": 3342,
+      "endFrame": 3552,
+      "color": "violet",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-scale-3",
+      "from": "svc-spec-users",
+      "fromAnchor": "bottom",
+      "to": "svc-spec-cdn",
+      "toAnchor": "top",
+      "startFrame": 3400,
+      "endFrame": 3552,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.6,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-end-1",
+      "from": "stage-end-fe",
+      "fromAnchor": "bottom",
+      "to": "svc-end-api",
+      "toAnchor": "top",
+      "startFrame": 3760,
+      "endFrame": 4055,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-end-2",
+      "from": "svc-end-api",
+      "fromAnchor": "bottom",
+      "to": "stage-end-be",
+      "toAnchor": "top",
+      "startFrame": 3775,
+      "endFrame": 4055,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "svc-cloud-myth",
+      "startFrame": 500,
+      "endFrame": 550,
+      "color": "rose",
+      "dimOthers": false,
+      "badgeText": "NO FLOTA"
+    },
+    {
+      "targetId": "stage-datacenter-rack",
+      "startFrame": 1055,
+      "endFrame": 1180,
+      "color": "emerald",
+      "dimOthers": false,
+      "badgeText": "SERVIDOR"
+    },
+    {
+      "targetId": "svc-mobile-client",
+      "startFrame": 1135,
+      "endFrame": 1180,
+      "color": "cyan",
+      "dimOthers": false,
+      "badgeText": "CLIENTE"
+    },
+    {
+      "targetId": "stage-fe-phone",
+      "startFrame": 1898,
+      "endFrame": 2145,
+      "color": "cyan",
+      "dimOthers": false,
+      "badgeText": "FRONTEND"
+    },
+    {
+      "targetId": "code-api-order",
+      "startFrame": 2378,
+      "endFrame": 2465,
+      "color": "amber",
+      "dimOthers": false,
+      "badgeText": "A.P.I."
+    },
+    {
+      "targetId": "tbl-be-likes",
+      "subTarget": "video_id",
+      "startFrame": 2670,
+      "endFrame": 2734,
+      "color": "emerald",
+      "dimOthers": false,
+      "badgeText": "LIKE GUARDADO"
+    },
+    {
+      "targetId": "stage-backend-kitchen",
+      "startFrame": 2918,
+      "endFrame": 2962,
+      "color": "emerald",
+      "dimOthers": false,
+      "badgeText": "BACKEND"
+    },
+    {
+      "targetId": "stage-single-overload",
+      "startFrame": 3088,
+      "endFrame": 3145,
+      "color": "rose",
+      "dimOthers": false,
+      "badgeText": "COLAPSO"
+    },
+    {
+      "targetId": "svc-spec-users",
+      "startFrame": 3292,
+      "endFrame": 3337,
+      "color": "cyan",
+      "dimOthers": false,
+      "badgeText": "USUARIOS"
+    },
+    {
+      "targetId": "svc-spec-algo",
+      "startFrame": 3340,
+      "endFrame": 3395,
+      "color": "violet",
+      "dimOthers": false,
+      "badgeText": "ALGORITMO"
+    },
+    {
+      "targetId": "svc-spec-cdn",
+      "startFrame": 3398,
+      "endFrame": 3548,
+      "color": "emerald",
+      "dimOthers": false,
+      "badgeText": "CERCA DE TU CIUDAD"
+    },
+    {
+      "targetId": "stage-end-fe",
+      "startFrame": 3834,
+      "endFrame": 3900,
+      "color": "cyan",
+      "dimOthers": false,
+      "badgeText": "MUESTRA Y ESCUCHA"
+    },
+    {
+      "targetId": "stage-end-be",
+      "startFrame": 3914,
+      "endFrame": 4055,
+      "color": "emerald",
+      "dimOthers": false,
+      "badgeText": "PROTEGE DATOS"
+    }
+  ],
+  "camera": []
+}

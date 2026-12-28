@@ -1,0 +1,1044 @@
+{
+  "id": "video-8-factor7-cloudnative",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2181,
+  "audio": {
+    "voiceSrc": "videos/video-8-factor7-cloudnative/input/que-es-kubernetes.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.11,
+    "skipFilters": true,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.25
+      },
+      {
+        "frame": 161,
+        "sound": "bleep",
+        "volume": 0.24
+      },
+      {
+        "frame": 322,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 442,
+        "sound": "golpe",
+        "volume": 0.24
+      },
+      {
+        "frame": 615,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 723,
+        "sound": "cristal",
+        "volume": 0.26
+      },
+      {
+        "frame": 793,
+        "sound": "orquesta_16bit",
+        "volume": 0.18
+      },
+      {
+        "frame": 966,
+        "sound": "click",
+        "volume": 0.2
+      },
+      {
+        "frame": 1053,
+        "sound": "bleep",
+        "volume": 0.22
+      },
+      {
+        "frame": 1100,
+        "sound": "ok",
+        "volume": 0.24
+      },
+      {
+        "frame": 1167,
+        "sound": "whoosh2",
+        "volume": 0.22
+      },
+      {
+        "frame": 1414,
+        "sound": "cristal",
+        "volume": 0.26
+      },
+      {
+        "frame": 1463,
+        "sound": "pagina",
+        "volume": 0.22
+      },
+      {
+        "frame": 1630,
+        "sound": "bleep",
+        "volume": 0.24
+      },
+      {
+        "frame": 1751,
+        "sound": "whoosh3",
+        "volume": 0.22
+      },
+      {
+        "frame": 1804,
+        "sound": "ok",
+        "volume": 0.24
+      },
+      {
+        "frame": 2090,
+        "sound": "tech_chime",
+        "volume": 0.26
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "Kubernetes",
+    "Pod",
+    "Pods",
+    "YAML",
+    "Docker",
+    "10.000",
+    "orquestador"
+  ],
+  "captions": [
+    {
+      "text": "Tenés tu aplicación en",
+      "startFrame": 0,
+      "endFrame": 54,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "un contenedor y todo",
+      "startFrame": 55,
+      "endFrame": 96,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "funciona perfecto",
+      "startFrame": 97,
+      "endFrame": 139,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "hasta que entran 10.000",
+      "startFrame": 140,
+      "endFrame": 179,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "usuarios de golpe",
+      "startFrame": 180,
+      "endFrame": 225,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Un solo servidor se",
+      "startFrame": 226,
+      "endFrame": 267,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "queda corto",
+      "startFrame": 268,
+      "endFrame": 304,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Necesitas levantar 10 copias",
+      "startFrame": 305,
+      "endFrame": 365,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "repartir el tráfico y",
+      "startFrame": 366,
+      "endFrame": 418,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "si se cae de",
+      "startFrame": 419,
+      "endFrame": 441,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "madrugada",
+      "startFrame": 442,
+      "endFrame": 473,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "reemplazarla al instante",
+      "startFrame": 474,
+      "endFrame": 544,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Hacer eso a mano es",
+      "startFrame": 545,
+      "endFrame": 566,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "imposible",
+      "startFrame": 567,
+      "endFrame": 614,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Para automatizar ese caos",
+      "startFrame": 615,
+      "endFrame": 664,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "existe un orquestador",
+      "startFrame": 665,
+      "endFrame": 722,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Kubernetes",
+      "startFrame": 723,
+      "endFrame": 792,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Pensalo como el director",
+      "startFrame": 793,
+      "endFrame": 843,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de una orquesta",
+      "startFrame": 844,
+      "endFrame": 885,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Él no toca ningún",
+      "startFrame": 886,
+      "endFrame": 912,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "instrumento",
+      "startFrame": 913,
+      "endFrame": 945,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "pero decide cuántos músicos",
+      "startFrame": 946,
+      "endFrame": 994,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "entran y si alguno",
+      "startFrame": 995,
+      "endFrame": 1052,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "falla lo sustituye sin",
+      "startFrame": 1053,
+      "endFrame": 1109,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "parar la canción",
+      "startFrame": 1110,
+      "endFrame": 1166,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Para lograrlo envuelve tu",
+      "startFrame": 1167,
+      "endFrame": 1222,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "contenedor en una cápsula",
+      "startFrame": 1223,
+      "endFrame": 1257,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "desechable que puede crear",
+      "startFrame": 1258,
+      "endFrame": 1306,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "o borrar en segundos",
+      "startFrame": 1307,
+      "endFrame": 1375,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "A esa unidad se",
+      "startFrame": 1376,
+      "endFrame": 1404,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "le llama Pod",
+      "startFrame": 1405,
+      "endFrame": 1450,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En código solo escribes",
+      "startFrame": 1451,
+      "endFrame": 1495,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "un archivo YAML pidiendo",
+      "startFrame": 1496,
+      "endFrame": 1555,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tres Pods activos",
+      "startFrame": 1556,
+      "endFrame": 1618,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si uno falla o",
+      "startFrame": 1619,
+      "endFrame": 1650,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "se cuelga",
+      "startFrame": 1651,
+      "endFrame": 1681,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Kubernetes lo detecta",
+      "startFrame": 1682,
+      "endFrame": 1748,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "lo elimina y levanta",
+      "startFrame": 1749,
+      "endFrame": 1800,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "uno nuevo automáticamente para",
+      "startFrame": 1801,
+      "endFrame": 1890,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "que siempre queden tres",
+      "startFrame": 1891,
+      "endFrame": 2058,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si ya usas tu",
+      "startFrame": 2059,
+      "endFrame": 2089,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el salto Kubernetes",
+      "startFrame": 2090,
+      "endFrame": 2125,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "svc-app",
+      "type": "service",
+      "x": 540,
+      "y": 680,
+      "width": 520,
+      "enterAtFrame": 0,
+      "exitAtFrame": 225,
+      "data": {
+        "label": "Mi App (Docker)",
+        "subtitle": "1 Contenedor · Estable",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "PROD",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-users",
+      "type": "service",
+      "x": 540,
+      "y": 310,
+      "width": 480,
+      "enterAtFrame": 145,
+      "exitAtFrame": 225,
+      "data": {
+        "label": "10.000 Usuarios",
+        "subtitle": "Tráfico de golpe",
+        "icon": "client",
+        "badge": "PICO",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-overload",
+      "type": "callout",
+      "x": 540,
+      "y": 1030,
+      "width": 560,
+      "enterAtFrame": 165,
+      "exitAtFrame": 225,
+      "data": {
+        "badge": "ALERTA",
+        "title": "CPU 100% · Sobrecarga",
+        "body": "Un solo contenedor no aguanta",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-lb",
+      "type": "service",
+      "x": 540,
+      "y": 310,
+      "width": 500,
+      "enterAtFrame": 226,
+      "exitAtFrame": 614,
+      "data": {
+        "label": "Load Balancer",
+        "subtitle": "Repartir el tráfico",
+        "icon": "api-gateway",
+        "badge": "TRÁFICO",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-copy-1",
+      "type": "service",
+      "x": 240,
+      "y": 700,
+      "width": 290,
+      "enterAtFrame": 305,
+      "exitAtFrame": 614,
+      "data": {
+        "label": "Copia 1",
+        "subtitle": "Activa",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-copy-2",
+      "type": "service",
+      "x": 540,
+      "y": 700,
+      "width": 290,
+      "enterAtFrame": 320,
+      "exitAtFrame": 614,
+      "data": {
+        "label": "Copia 2",
+        "subtitle": "Activa",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-copy-3",
+      "type": "service",
+      "x": 840,
+      "y": 700,
+      "width": 290,
+      "enterAtFrame": 335,
+      "exitAtFrame": 614,
+      "data": {
+        "label": "Copia 3",
+        "subtitle": "03:00 AM · Caída",
+        "icon": "brand:docker",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "callout-manual",
+      "type": "callout",
+      "x": 540,
+      "y": 1050,
+      "width": 640,
+      "enterAtFrame": 525,
+      "exitAtFrame": 614,
+      "data": {
+        "badge": "MANUAL",
+        "title": "Hacer eso a mano es imposible",
+        "body": "10 copias + caídas de madrugada",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-k8s-main",
+      "type": "service",
+      "x": 540,
+      "y": 420,
+      "width": 560,
+      "enterAtFrame": 615,
+      "exitAtFrame": 792,
+      "data": {
+        "label": "Kubernetes",
+        "subtitle": "Orquestador automático",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "badge": "CONTROL PLANE",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-k8s-n1",
+      "type": "service",
+      "x": 310,
+      "y": 860,
+      "width": 340,
+      "enterAtFrame": 660,
+      "exitAtFrame": 792,
+      "data": {
+        "label": "Contenedor 1",
+        "subtitle": "Saludable",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-k8s-n2",
+      "type": "service",
+      "x": 770,
+      "y": 860,
+      "width": 340,
+      "enterAtFrame": 675,
+      "exitAtFrame": 792,
+      "data": {
+        "label": "Contenedor 2",
+        "subtitle": "Saludable",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-director",
+      "type": "callout",
+      "x": 540,
+      "y": 260,
+      "width": 660,
+      "enterAtFrame": 793,
+      "exitAtFrame": 1166,
+      "data": {
+        "badge": "ORQUESTA 16-BIT",
+        "title": "Director de Orquesta",
+        "body": "No toca instrumentos · Coordina y sustituye sin parar",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "cat-director",
+      "type": "cat-actor",
+      "x": 270,
+      "y": 690,
+      "enterAtFrame": 793,
+      "exitAtFrame": 1166,
+      "data": {
+        "character": "host-director",
+        "pose": "conducting",
+        "expression": "focused",
+        "facing": "right",
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "cat-musico-1",
+      "type": "cat-actor",
+      "x": 680,
+      "y": 560,
+      "enterAtFrame": 850,
+      "exitAtFrame": 1166,
+      "data": {
+        "character": "musico-1",
+        "pose": "celebrating",
+        "expression": "happy",
+        "facing": "left",
+        "scale": 0.72
+      }
+    },
+    {
+      "id": "cat-musico-2",
+      "type": "cat-actor",
+      "x": 880,
+      "y": 740,
+      "enterAtFrame": 870,
+      "exitAtFrame": 1086,
+      "data": {
+        "character": "musico-2",
+        "pose": "celebrating",
+        "expression": "happy",
+        "facing": "left",
+        "scale": 0.72
+      }
+    },
+    {
+      "id": "cat-musico-2-reemplazo",
+      "type": "cat-actor",
+      "x": 880,
+      "y": 740,
+      "enterAtFrame": 1087,
+      "exitAtFrame": 1166,
+      "data": {
+        "character": "musico-2",
+        "pose": "celebrating",
+        "expression": "wink",
+        "facing": "left",
+        "scale": 0.74
+      }
+    },
+    {
+      "id": "cat-musico-3",
+      "type": "cat-actor",
+      "x": 680,
+      "y": 940,
+      "enterAtFrame": 890,
+      "exitAtFrame": 1166,
+      "data": {
+        "character": "musico-3",
+        "pose": "celebrating",
+        "expression": "happy",
+        "facing": "left",
+        "scale": 0.72
+      }
+    },
+    {
+      "id": "callout-sub",
+      "type": "callout",
+      "x": 760,
+      "y": 1190,
+      "width": 500,
+      "enterAtFrame": 1043,
+      "exitAtFrame": 1166,
+      "data": {
+        "badge": "SIN PARAR",
+        "title": "Músico falla ➔ Sustitución",
+        "body": "La canción sigue intacta",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-pod-wrapper",
+      "type": "service",
+      "x": 540,
+      "y": 500,
+      "width": 640,
+      "enterAtFrame": 1167,
+      "exitAtFrame": 1450,
+      "data": {
+        "label": "POD (Cápsula desechable)",
+        "subtitle": "Crear o borrar en segundos",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "badge": "UNIDAD K8S",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-pod-inner",
+      "type": "service",
+      "x": 540,
+      "y": 860,
+      "width": 460,
+      "enterAtFrame": 1200,
+      "exitAtFrame": 1450,
+      "data": {
+        "label": "Tu Contenedor",
+        "subtitle": "Envuelto dentro del Pod",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "DOCKER",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "code-yaml",
+      "type": "code-block",
+      "x": 540,
+      "y": 470,
+      "width": 860,
+      "enterAtFrame": 1451,
+      "exitAtFrame": 1949,
+      "data": {
+        "filename": "deployment.yaml",
+        "language": "yaml",
+        "code": "apiVersion: apps/v1\nkind: Deployment\nspec:\n  replicas: 3\n  template:\n    spec:\n      containers:\n        - name: mi-app",
+        "typing": {
+          "startFrame": 1455,
+          "endFrame": 1550
+        }
+      }
+    },
+    {
+      "id": "svc-pod-1",
+      "type": "service",
+      "x": 240,
+      "y": 980,
+      "width": 280,
+      "enterAtFrame": 1550,
+      "exitAtFrame": 1949,
+      "data": {
+        "label": "Pod 1",
+        "subtitle": "Activo",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-pod-2",
+      "type": "service",
+      "x": 540,
+      "y": 980,
+      "width": 280,
+      "enterAtFrame": 1560,
+      "exitAtFrame": 1768,
+      "data": {
+        "label": "Pod 2",
+        "subtitle": "Activo",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-pod-3",
+      "type": "service",
+      "x": 840,
+      "y": 980,
+      "width": 280,
+      "enterAtFrame": 1570,
+      "exitAtFrame": 1949,
+      "data": {
+        "label": "Pod 3",
+        "subtitle": "Activo",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-pod-4",
+      "type": "service",
+      "x": 540,
+      "y": 980,
+      "width": 280,
+      "enterAtFrame": 1790,
+      "exitAtFrame": 1949,
+      "data": {
+        "label": "Pod 4 (Nuevo)",
+        "subtitle": "Auto-creado",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-3of3",
+      "type": "callout",
+      "x": 540,
+      "y": 1240,
+      "width": 580,
+      "enterAtFrame": 1844,
+      "exitAtFrame": 1949,
+      "data": {
+        "badge": "SELF-HEALING",
+        "title": "Siempre 3 / 3 Pods Activos",
+        "body": "Kubernetes detecta, elimina y reemplaza",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-end-docker",
+      "type": "service",
+      "x": 290,
+      "y": 440,
+      "width": 360,
+      "enterAtFrame": 1950,
+      "exitAtFrame": 2181,
+      "data": {
+        "label": "Docker",
+        "subtitle": "Contenedores",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-end-k8s",
+      "type": "service",
+      "x": 790,
+      "y": 440,
+      "width": 360,
+      "enterAtFrame": 1965,
+      "exitAtFrame": 2181,
+      "data": {
+        "label": "Kubernetes",
+        "subtitle": "Escala sin trasnochar",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "cat-end",
+      "type": "cat-actor",
+      "x": 540,
+      "y": 950,
+      "enterAtFrame": 1980,
+      "exitAtFrame": 2181,
+      "data": {
+        "character": "host",
+        "pose": "celebrating",
+        "expression": "wink",
+        "scale": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-traffic",
+      "from": "svc-users",
+      "fromAnchor": "bottom",
+      "to": "svc-app",
+      "toAnchor": "top",
+      "label": "10k req/s",
+      "startFrame": 155,
+      "endFrame": 225,
+      "color": "rose",
+      "packets": {
+        "enabled": true,
+        "speed": 2.2,
+        "count": 4
+      }
+    },
+    {
+      "id": "conn-lb-1",
+      "from": "svc-lb",
+      "fromAnchor": "bottom",
+      "to": "svc-copy-1",
+      "toAnchor": "top",
+      "startFrame": 340,
+      "endFrame": 614,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-lb-2",
+      "from": "svc-lb",
+      "fromAnchor": "bottom",
+      "to": "svc-copy-2",
+      "toAnchor": "top",
+      "startFrame": 340,
+      "endFrame": 614,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-lb-3",
+      "from": "svc-lb",
+      "fromAnchor": "bottom",
+      "to": "svc-copy-3",
+      "toAnchor": "top",
+      "startFrame": 340,
+      "endFrame": 442,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-k8s-1",
+      "from": "svc-k8s-main",
+      "fromAnchor": "bottom",
+      "to": "svc-k8s-n1",
+      "toAnchor": "top",
+      "label": "orquesta",
+      "startFrame": 680,
+      "endFrame": 792,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-k8s-2",
+      "from": "svc-k8s-main",
+      "fromAnchor": "bottom",
+      "to": "svc-k8s-n2",
+      "toAnchor": "top",
+      "label": "orquesta",
+      "startFrame": 680,
+      "endFrame": 792,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-pod",
+      "from": "svc-pod-wrapper",
+      "fromAnchor": "bottom",
+      "to": "svc-pod-inner",
+      "toAnchor": "top",
+      "label": "envuelve",
+      "startFrame": 1210,
+      "endFrame": 1450,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-end",
+      "from": "svc-end-docker",
+      "fromAnchor": "right",
+      "to": "svc-end-k8s",
+      "toAnchor": "left",
+      "label": "salto",
+      "startFrame": 1980,
+      "endFrame": 2181,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.5,
+        "count": 2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "svc-copy-3",
+      "startFrame": 442,
+      "endFrame": 545,
+      "color": "rose",
+      "dimOthers": false,
+      "badgeText": "CAÍDA 03:00 AM"
+    },
+    {
+      "targetId": "svc-k8s-main",
+      "startFrame": 723,
+      "endFrame": 790,
+      "color": "cyan",
+      "dimOthers": false,
+      "badgeText": "ORQUESTADOR"
+    },
+    {
+      "targetId": "cat-musico-2",
+      "startFrame": 1043,
+      "endFrame": 1086,
+      "color": "rose",
+      "dimOthers": false,
+      "badgeText": "FALLA"
+    },
+    {
+      "targetId": "svc-pod-wrapper",
+      "startFrame": 1376,
+      "endFrame": 1450,
+      "color": "cyan",
+      "dimOthers": false,
+      "badgeText": "POD"
+    },
+    {
+      "targetId": "code-yaml",
+      "subTarget": "4",
+      "startFrame": 1550,
+      "endFrame": 1618,
+      "color": "amber",
+      "dimOthers": false,
+      "badgeText": "REPLICAS: 3"
+    },
+    {
+      "targetId": "svc-pod-2",
+      "startFrame": 1627,
+      "endFrame": 1768,
+      "color": "rose",
+      "dimOthers": false,
+      "badgeText": "SE CUELGA"
+    }
+  ],
+  "camera": []
+}

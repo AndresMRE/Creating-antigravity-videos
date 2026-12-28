@@ -92,9 +92,28 @@ const TemplatePreview: React.FC<TemplatePreviewProps> = ({ type = "db-table" }) 
                   },
                 },
               ]
-            : [
-                {
-                  id: "preview-db",
+            : type === "stage-2d"
+              ? [
+                  {
+                    id: "preview-stage",
+                    type: "stage-2d",
+                    x: 540,
+                    y: 900,
+                    width: 460,
+                    enterAtFrame: 0,
+                    data: {
+                      variant: "kitchen-stove",
+                      label: "Cocina Principal",
+                      badge: "BACKEND",
+                      footer: "Solo cocineros autorizados",
+                      accent: "emerald",
+                      height: 310,
+                    },
+                  },
+                ]
+              : [
+                  {
+                    id: "preview-db",
                   type: "db-table",
                   x: 540,
                   y: 900,

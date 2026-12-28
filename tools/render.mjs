@@ -34,11 +34,21 @@ const tmpMp4 = path.join(outDir, "_sin_volumen.mp4");
 const finalMp4 = path.join(outDir, `${slug}.mp4`);
 const renderTarget = skipFilters ? finalMp4 : tmpMp4;
 
+const renderFlags = [
+  "--gl=angle",
+  "--codec=h264",
+  "--image-format=png",
+  "--pixel-format=yuv420p",
+  "--color-space=bt709",
+  "--crf=16",
+  "--x264-preset=slow",
+].join(" ");
+
 console.log(
-  `🎬 Renderizando «${slug}» → ${finalMp4}${skipFilters ? " (sin filtros de audio)" : " (con normalización -16 LUFS)"}`,
+  `🎬 Renderizando «${slug}» → ${finalMp4}${skipFilters ? " (sin filtros de audio)" : " (con normalización -16 LUFS)"} [TikTok HD: PNG + BT.709 + yuv420p + CRF 16]`,
 );
 const r1 = spawnSync(
-  `npx remotion render src/index.ts "${slug}" "${renderTarget}" --gl=angle`,
+  `npx remotion render src/index.ts "${slug}" "${renderTarget}" ${renderFlags}`,
   { shell: true, stdio: "inherit" },
 );
 if (r1.status !== 0) process.exit(r1.status ?? 1);

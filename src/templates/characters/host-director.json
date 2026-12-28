@@ -1,0 +1,21 @@
+{
+  "id": "host-director",
+  "name": "Gato Director de Orquesta",
+  "furPattern": "tuxedo",
+  "furPrimary": "#1E2430",
+  "furSecondary": "#F8FAFC",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#F472B6",
+  "eyeColor": "#38BDF8",
+  "hat": "top-hat",
+  "hatColor": "#141821",
+  "hatBandColor": "#334155",
+  "glasses": "round",
+  "glassesColor": "#94A3B8",
+  "neck": "bowtie",
+  "neckColor": "#2563EB",
+  "outfit": "conductor",
+  "outfitColor": "#0F172A",
+  "shoes": "dress-shoes",
+  "shoesColor": "#0F172A"
+}

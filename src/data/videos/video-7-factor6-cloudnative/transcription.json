@@ -1,0 +1,1088 @@
+{
+  "slug": "video-7-factor6-cloudnative",
+  "durationSec": 60.19,
+  "durationInFrames": 1806,
+  "fps": 30,
+  "words": [
+    {
+      "word": "¿Alguna",
+      "start": 0.0,
+      "end": 0.82,
+      "startFrame": 0,
+      "endFrame": 25
+    },
+    {
+      "word": "vez",
+      "start": 0.82,
+      "end": 1.02,
+      "startFrame": 25,
+      "endFrame": 31
+    },
+    {
+      "word": "llenaste",
+      "start": 1.02,
+      "end": 1.38,
+      "startFrame": 31,
+      "endFrame": 41
+    },
+    {
+      "word": "un",
+      "start": 1.38,
+      "end": 1.48,
+      "startFrame": 41,
+      "endFrame": 44
+    },
+    {
+      "word": "carrito",
+      "start": 1.48,
+      "end": 1.76,
+      "startFrame": 44,
+      "endFrame": 53
+    },
+    {
+      "word": "de",
+      "start": 1.76,
+      "end": 1.9,
+      "startFrame": 53,
+      "endFrame": 57
+    },
+    {
+      "word": "compras,",
+      "start": 1.9,
+      "end": 2.28,
+      "startFrame": 57,
+      "endFrame": 68
+    },
+    {
+      "word": "recargaste",
+      "start": 2.76,
+      "end": 3.18,
+      "startFrame": 83,
+      "endFrame": 95
+    },
+    {
+      "word": "la",
+      "start": 3.18,
+      "end": 3.34,
+      "startFrame": 95,
+      "endFrame": 100
+    },
+    {
+      "word": "página",
+      "start": 3.34,
+      "end": 3.58,
+      "startFrame": 100,
+      "endFrame": 107
+    },
+    {
+      "word": "y",
+      "start": 3.58,
+      "end": 4.04,
+      "startFrame": 107,
+      "endFrame": 121
+    },
+    {
+      "word": "desapareció",
+      "start": 4.04,
+      "end": 4.48,
+      "startFrame": 121,
+      "endFrame": 134
+    },
+    {
+      "word": "todo?",
+      "start": 4.48,
+      "end": 4.68,
+      "startFrame": 134,
+      "endFrame": 140
+    },
+    {
+      "word": "Eso",
+      "start": 5.96,
+      "end": 6.36,
+      "startFrame": 179,
+      "endFrame": 191
+    },
+    {
+      "word": "pasa",
+      "start": 6.36,
+      "end": 6.68,
+      "startFrame": 191,
+      "endFrame": 200
+    },
+    {
+      "word": "cuando",
+      "start": 6.68,
+      "end": 6.9,
+      "startFrame": 200,
+      "endFrame": 207
+    },
+    {
+      "word": "una",
+      "start": 6.9,
+      "end": 7.08,
+      "startFrame": 207,
+      "endFrame": 212
+    },
+    {
+      "word": "aplicación",
+      "start": 7.08,
+      "end": 7.52,
+      "startFrame": 212,
+      "endFrame": 226
+    },
+    {
+      "word": "guarda",
+      "start": 7.52,
+      "end": 7.98,
+      "startFrame": 226,
+      "endFrame": 239
+    },
+    {
+      "word": "datos",
+      "start": 7.98,
+      "end": 8.2,
+      "startFrame": 239,
+      "endFrame": 246
+    },
+    {
+      "word": "en",
+      "start": 8.2,
+      "end": 8.36,
+      "startFrame": 246,
+      "endFrame": 251
+    },
+    {
+      "word": "su",
+      "start": 8.36,
+      "end": 8.44,
+      "startFrame": 251,
+      "endFrame": 253
+    },
+    {
+      "word": "memoria",
+      "start": 8.44,
+      "end": 8.78,
+      "startFrame": 253,
+      "endFrame": 263
+    },
+    {
+      "word": "temporal.",
+      "start": 8.78,
+      "end": 9.2,
+      "startFrame": 263,
+      "endFrame": 276
+    },
+    {
+      "word": "Si",
+      "start": 9.86,
+      "end": 10.4,
+      "startFrame": 296,
+      "endFrame": 312
+    },
+    {
+      "word": "ese",
+      "start": 10.4,
+      "end": 10.58,
+      "startFrame": 312,
+      "endFrame": 317
+    },
+    {
+      "word": "servidor",
+      "start": 10.58,
+      "end": 10.96,
+      "startFrame": 317,
+      "endFrame": 329
+    },
+    {
+      "word": "se",
+      "start": 10.96,
+      "end": 11.12,
+      "startFrame": 329,
+      "endFrame": 334
+    },
+    {
+      "word": "reinicia",
+      "start": 11.12,
+      "end": 11.62,
+      "startFrame": 334,
+      "endFrame": 349
+    },
+    {
+      "word": "o",
+      "start": 11.62,
+      "end": 12.14,
+      "startFrame": 349,
+      "endFrame": 364
+    },
+    {
+      "word": "te",
+      "start": 12.14,
+      "end": 12.24,
+      "startFrame": 364,
+      "endFrame": 367
+    },
+    {
+      "word": "atiende",
+      "start": 12.24,
+      "end": 12.42,
+      "startFrame": 367,
+      "endFrame": 373
+    },
+    {
+      "word": "otro",
+      "start": 12.42,
+      "end": 12.62,
+      "startFrame": 373,
+      "endFrame": 379
+    },
+    {
+      "word": "distinto,",
+      "start": 12.62,
+      "end": 13.08,
+      "startFrame": 379,
+      "endFrame": 392
+    },
+    {
+      "word": "se",
+      "start": 13.72,
+      "end": 13.82,
+      "startFrame": 412,
+      "endFrame": 415
+    },
+    {
+      "word": "borra",
+      "start": 13.82,
+      "end": 14.12,
+      "startFrame": 415,
+      "endFrame": 424
+    },
+    {
+      "word": "todo.",
+      "start": 14.12,
+      "end": 14.34,
+      "startFrame": 424,
+      "endFrame": 430
+    },
+    {
+      "word": "Para",
+      "start": 15.62,
+      "end": 15.92,
+      "startFrame": 469,
+      "endFrame": 478
+    },
+    {
+      "word": "evitarlo,",
+      "start": 15.92,
+      "end": 16.46,
+      "startFrame": 478,
+      "endFrame": 494
+    },
+    {
+      "word": "el",
+      "start": 17.04,
+      "end": 17.12,
+      "startFrame": 511,
+      "endFrame": 514
+    },
+    {
+      "word": "factor",
+      "start": 17.12,
+      "end": 17.36,
+      "startFrame": 514,
+      "endFrame": 521
+    },
+    {
+      "word": "6",
+      "start": 17.36,
+      "end": 17.7,
+      "startFrame": 521,
+      "endFrame": 531
+    },
+    {
+      "word": "de",
+      "start": 17.7,
+      "end": 18.0,
+      "startFrame": 531,
+      "endFrame": 540
+    },
+    {
+      "word": "Cloud",
+      "start": 18.0,
+      "end": 18.22,
+      "startFrame": 540,
+      "endFrame": 547
+    },
+    {
+      "word": "Native",
+      "start": 18.22,
+      "end": 18.58,
+      "startFrame": 547,
+      "endFrame": 557
+    },
+    {
+      "word": "pide",
+      "start": 18.58,
+      "end": 19.5,
+      "startFrame": 557,
+      "endFrame": 585
+    },
+    {
+      "word": "que",
+      "start": 19.5,
+      "end": 19.58,
+      "startFrame": 585,
+      "endFrame": 587
+    },
+    {
+      "word": "tu",
+      "start": 19.58,
+      "end": 19.68,
+      "startFrame": 587,
+      "endFrame": 590
+    },
+    {
+      "word": "aplicación",
+      "start": 19.68,
+      "end": 20.14,
+      "startFrame": 590,
+      "endFrame": 604
+    },
+    {
+      "word": "no",
+      "start": 20.14,
+      "end": 20.48,
+      "startFrame": 604,
+      "endFrame": 614
+    },
+    {
+      "word": "guarde",
+      "start": 20.48,
+      "end": 20.88,
+      "startFrame": 614,
+      "endFrame": 626
+    },
+    {
+      "word": "nada",
+      "start": 20.88,
+      "end": 21.06,
+      "startFrame": 626,
+      "endFrame": 632
+    },
+    {
+      "word": "en",
+      "start": 21.06,
+      "end": 21.2,
+      "startFrame": 632,
+      "endFrame": 636
+    },
+    {
+      "word": "su",
+      "start": 21.2,
+      "end": 21.28,
+      "startFrame": 636,
+      "endFrame": 638
+    },
+    {
+      "word": "cabeza.",
+      "start": 21.28,
+      "end": 21.68,
+      "startFrame": 638,
+      "endFrame": 650
+    },
+    {
+      "word": "A",
+      "start": 22.6,
+      "end": 23.18,
+      "startFrame": 678,
+      "endFrame": 695
+    },
+    {
+      "word": "eso",
+      "start": 23.18,
+      "end": 23.36,
+      "startFrame": 695,
+      "endFrame": 701
+    },
+    {
+      "word": "se",
+      "start": 23.36,
+      "end": 23.52,
+      "startFrame": 701,
+      "endFrame": 706
+    },
+    {
+      "word": "le",
+      "start": 23.52,
+      "end": 23.56,
+      "startFrame": 706,
+      "endFrame": 707
+    },
+    {
+      "word": "llama",
+      "start": 23.56,
+      "end": 23.78,
+      "startFrame": 707,
+      "endFrame": 713
+    },
+    {
+      "word": "ser",
+      "start": 23.78,
+      "end": 24.08,
+      "startFrame": 713,
+      "endFrame": 722
+    },
+    {
+      "word": "stateless.",
+      "start": 24.08,
+      "end": 24.92,
+      "startFrame": 722,
+      "endFrame": 748
+    },
+    {
+      "word": "Pensalo",
+      "start": 26.34,
+      "end": 26.94,
+      "startFrame": 790,
+      "endFrame": 808
+    },
+    {
+      "word": "como",
+      "start": 26.94,
+      "end": 27.26,
+      "startFrame": 808,
+      "endFrame": 818
+    },
+    {
+      "word": "un",
+      "start": 27.26,
+      "end": 27.46,
+      "startFrame": 818,
+      "endFrame": 824
+    },
+    {
+      "word": "cajero",
+      "start": 27.46,
+      "end": 27.74,
+      "startFrame": 824,
+      "endFrame": 832
+    },
+    {
+      "word": "de",
+      "start": 27.74,
+      "end": 27.9,
+      "startFrame": 832,
+      "endFrame": 837
+    },
+    {
+      "word": "banco",
+      "start": 27.9,
+      "end": 28.12,
+      "startFrame": 837,
+      "endFrame": 844
+    },
+    {
+      "word": "en",
+      "start": 28.12,
+      "end": 28.24,
+      "startFrame": 844,
+      "endFrame": 847
+    },
+    {
+      "word": "ventanilla.",
+      "start": 28.24,
+      "end": 28.68,
+      "startFrame": 847,
+      "endFrame": 860
+    },
+    {
+      "word": "Él",
+      "start": 28.68,
+      "end": 29.84,
+      "startFrame": 860,
+      "endFrame": 895
+    },
+    {
+      "word": "no",
+      "start": 29.84,
+      "end": 29.96,
+      "startFrame": 895,
+      "endFrame": 899
+    },
+    {
+      "word": "memoriza",
+      "start": 29.96,
+      "end": 30.3,
+      "startFrame": 899,
+      "endFrame": 909
+    },
+    {
+      "word": "tu",
+      "start": 30.3,
+      "end": 30.46,
+      "startFrame": 909,
+      "endFrame": 914
+    },
+    {
+      "word": "saldo.",
+      "start": 30.46,
+      "end": 30.82,
+      "startFrame": 914,
+      "endFrame": 925
+    },
+    {
+      "word": "Cada",
+      "start": 31.64,
+      "end": 32.02,
+      "startFrame": 949,
+      "endFrame": 961
+    },
+    {
+      "word": "vez",
+      "start": 32.02,
+      "end": 32.22,
+      "startFrame": 961,
+      "endFrame": 967
+    },
+    {
+      "word": "que",
+      "start": 32.22,
+      "end": 32.34,
+      "startFrame": 967,
+      "endFrame": 970
+    },
+    {
+      "word": "llegas,",
+      "start": 32.34,
+      "end": 32.72,
+      "startFrame": 970,
+      "endFrame": 982
+    },
+    {
+      "word": "consulta",
+      "start": 33.02,
+      "end": 33.84,
+      "startFrame": 991,
+      "endFrame": 1015
+    },
+    {
+      "word": "la",
+      "start": 33.84,
+      "end": 33.92,
+      "startFrame": 1015,
+      "endFrame": 1018
+    },
+    {
+      "word": "bóveda",
+      "start": 33.92,
+      "end": 34.22,
+      "startFrame": 1018,
+      "endFrame": 1027
+    },
+    {
+      "word": "central",
+      "start": 34.22,
+      "end": 34.58,
+      "startFrame": 1027,
+      "endFrame": 1037
+    },
+    {
+      "word": "y",
+      "start": 34.58,
+      "end": 34.84,
+      "startFrame": 1037,
+      "endFrame": 1045
+    },
+    {
+      "word": "te",
+      "start": 34.84,
+      "end": 34.96,
+      "startFrame": 1045,
+      "endFrame": 1049
+    },
+    {
+      "word": "atiende",
+      "start": 34.96,
+      "end": 35.18,
+      "startFrame": 1049,
+      "endFrame": 1055
+    },
+    {
+      "word": "igual.",
+      "start": 35.18,
+      "end": 35.42,
+      "startFrame": 1055,
+      "endFrame": 1063
+    },
+    {
+      "word": "Sin",
+      "start": 36.48,
+      "end": 36.98,
+      "startFrame": 1094,
+      "endFrame": 1109
+    },
+    {
+      "word": "importar",
+      "start": 36.98,
+      "end": 37.5,
+      "startFrame": 1109,
+      "endFrame": 1125
+    },
+    {
+      "word": "qué",
+      "start": 37.5,
+      "end": 38.0,
+      "startFrame": 1125,
+      "endFrame": 1140
+    },
+    {
+      "word": "ventanilla",
+      "start": 38.0,
+      "end": 38.44,
+      "startFrame": 1140,
+      "endFrame": 1153
+    },
+    {
+      "word": "te",
+      "start": 38.44,
+      "end": 38.6,
+      "startFrame": 1153,
+      "endFrame": 1158
+    },
+    {
+      "word": "toque.",
+      "start": 38.6,
+      "end": 38.84,
+      "startFrame": 1158,
+      "endFrame": 1165
+    },
+    {
+      "word": "En",
+      "start": 40.02,
+      "end": 40.3,
+      "startFrame": 1201,
+      "endFrame": 1209
+    },
+    {
+      "word": "código",
+      "start": 40.3,
+      "end": 40.5,
+      "startFrame": 1209,
+      "endFrame": 1215
+    },
+    {
+      "word": "es",
+      "start": 40.5,
+      "end": 40.72,
+      "startFrame": 1215,
+      "endFrame": 1222
+    },
+    {
+      "word": "igual.",
+      "start": 40.72,
+      "end": 40.84,
+      "startFrame": 1222,
+      "endFrame": 1225
+    },
+    {
+      "word": "Si",
+      "start": 41.78,
+      "end": 42.0,
+      "startFrame": 1253,
+      "endFrame": 1260
+    },
+    {
+      "word": "tu",
+      "start": 42.0,
+      "end": 42.08,
+      "startFrame": 1260,
+      "endFrame": 1262
+    },
+    {
+      "word": "aplicación",
+      "start": 42.08,
+      "end": 42.42,
+      "startFrame": 1262,
+      "endFrame": 1273
+    },
+    {
+      "word": "necesita",
+      "start": 42.42,
+      "end": 42.64,
+      "startFrame": 1273,
+      "endFrame": 1279
+    },
+    {
+      "word": "recordar",
+      "start": 42.64,
+      "end": 43.2,
+      "startFrame": 1279,
+      "endFrame": 1296
+    },
+    {
+      "word": "algo,",
+      "start": 43.2,
+      "end": 43.42,
+      "startFrame": 1296,
+      "endFrame": 1303
+    },
+    {
+      "word": "como",
+      "start": 44.24,
+      "end": 44.58,
+      "startFrame": 1327,
+      "endFrame": 1337
+    },
+    {
+      "word": "una",
+      "start": 44.58,
+      "end": 44.8,
+      "startFrame": 1337,
+      "endFrame": 1344
+    },
+    {
+      "word": "sesión",
+      "start": 44.8,
+      "end": 45.24,
+      "startFrame": 1344,
+      "endFrame": 1357
+    },
+    {
+      "word": "o",
+      "start": 45.24,
+      "end": 45.44,
+      "startFrame": 1357,
+      "endFrame": 1363
+    },
+    {
+      "word": "archivo,",
+      "start": 45.44,
+      "end": 45.98,
+      "startFrame": 1363,
+      "endFrame": 1379
+    },
+    {
+      "word": "lo",
+      "start": 46.8,
+      "end": 47.06,
+      "startFrame": 1404,
+      "endFrame": 1412
+    },
+    {
+      "word": "manda",
+      "start": 47.06,
+      "end": 47.28,
+      "startFrame": 1412,
+      "endFrame": 1418
+    },
+    {
+      "word": "afuera.",
+      "start": 47.28,
+      "end": 47.54,
+      "startFrame": 1418,
+      "endFrame": 1426
+    },
+    {
+      "word": "A",
+      "start": 48.3,
+      "end": 48.44,
+      "startFrame": 1449,
+      "endFrame": 1453
+    },
+    {
+      "word": "PostgreSQL",
+      "start": 48.44,
+      "end": 49.2,
+      "startFrame": 1453,
+      "endFrame": 1476
+    },
+    {
+      "word": "o",
+      "start": 49.2,
+      "end": 50.22,
+      "startFrame": 1476,
+      "endFrame": 1507
+    },
+    {
+      "word": "Redis.",
+      "start": 50.22,
+      "end": 50.8,
+      "startFrame": 1507,
+      "endFrame": 1524
+    },
+    {
+      "word": "Revisa",
+      "start": 52.58,
+      "end": 53.18,
+      "startFrame": 1577,
+      "endFrame": 1595
+    },
+    {
+      "word": "hoy",
+      "start": 53.18,
+      "end": 53.34,
+      "startFrame": 1595,
+      "endFrame": 1600
+    },
+    {
+      "word": "tu",
+      "start": 53.34,
+      "end": 53.44,
+      "startFrame": 1600,
+      "endFrame": 1603
+    },
+    {
+      "word": "proyecto.",
+      "start": 53.44,
+      "end": 53.78,
+      "startFrame": 1603,
+      "endFrame": 1613
+    },
+    {
+      "word": "Si",
+      "start": 53.78,
+      "end": 54.5,
+      "startFrame": 1613,
+      "endFrame": 1635
+    },
+    {
+      "word": "guardas",
+      "start": 54.5,
+      "end": 54.76,
+      "startFrame": 1635,
+      "endFrame": 1643
+    },
+    {
+      "word": "sesiones",
+      "start": 54.76,
+      "end": 55.24,
+      "startFrame": 1643,
+      "endFrame": 1657
+    },
+    {
+      "word": "o",
+      "start": 55.24,
+      "end": 55.66,
+      "startFrame": 1657,
+      "endFrame": 1670
+    },
+    {
+      "word": "fotos",
+      "start": 55.66,
+      "end": 55.92,
+      "startFrame": 1670,
+      "endFrame": 1678
+    },
+    {
+      "word": "en",
+      "start": 55.92,
+      "end": 56.08,
+      "startFrame": 1678,
+      "endFrame": 1682
+    },
+    {
+      "word": "la",
+      "start": 56.08,
+      "end": 56.14,
+      "startFrame": 1682,
+      "endFrame": 1684
+    },
+    {
+      "word": "carpeta",
+      "start": 56.14,
+      "end": 56.52,
+      "startFrame": 1684,
+      "endFrame": 1696
+    },
+    {
+      "word": "del",
+      "start": 56.52,
+      "end": 56.6,
+      "startFrame": 1696,
+      "endFrame": 1698
+    },
+    {
+      "word": "servidor,",
+      "start": 56.6,
+      "end": 57.0,
+      "startFrame": 1698,
+      "endFrame": 1710
+    },
+    {
+      "word": "ya",
+      "start": 57.66,
+      "end": 57.7,
+      "startFrame": 1730,
+      "endFrame": 1731
+    },
+    {
+      "word": "sabes",
+      "start": 57.7,
+      "end": 58.02,
+      "startFrame": 1731,
+      "endFrame": 1741
+    },
+    {
+      "word": "qué",
+      "start": 58.02,
+      "end": 58.18,
+      "startFrame": 1741,
+      "endFrame": 1745
+    },
+    {
+      "word": "sacar",
+      "start": 58.18,
+      "end": 58.38,
+      "startFrame": 1745,
+      "endFrame": 1751
+    },
+    {
+      "word": "de",
+      "start": 58.38,
+      "end": 58.58,
+      "startFrame": 1751,
+      "endFrame": 1757
+    },
+    {
+      "word": "ahí.",
+      "start": 58.58,
+      "end": 58.72,
+      "startFrame": 1757,
+      "endFrame": 1762
+    }
+  ],
+  "phrases": [
+    {
+      "text": "¿Alguna vez llenaste un carrito de compras, recargaste la página y desapareció",
+      "start": 0.0,
+      "end": 4.48,
+      "startFrame": 0,
+      "endFrame": 134
+    },
+    {
+      "text": "todo?",
+      "start": 4.48,
+      "end": 4.68,
+      "startFrame": 134,
+      "endFrame": 140
+    },
+    {
+      "text": "Eso pasa cuando una aplicación guarda datos en su memoria temporal.",
+      "start": 5.96,
+      "end": 9.2,
+      "startFrame": 179,
+      "endFrame": 276
+    },
+    {
+      "text": "Si ese servidor se reinicia o te atiende otro distinto, se borra",
+      "start": 9.86,
+      "end": 14.12,
+      "startFrame": 296,
+      "endFrame": 424
+    },
+    {
+      "text": "todo.",
+      "start": 14.12,
+      "end": 14.34,
+      "startFrame": 424,
+      "endFrame": 430
+    },
+    {
+      "text": "Para evitarlo, el factor 6 de Cloud Native pide que tu aplicación",
+      "start": 15.62,
+      "end": 20.14,
+      "startFrame": 469,
+      "endFrame": 604
+    },
+    {
+      "text": "no guarde nada en su cabeza.",
+      "start": 20.14,
+      "end": 21.68,
+      "startFrame": 604,
+      "endFrame": 650
+    },
+    {
+      "text": "A eso se le llama ser stateless.",
+      "start": 22.6,
+      "end": 24.92,
+      "startFrame": 678,
+      "endFrame": 748
+    },
+    {
+      "text": "Pensalo como un cajero de banco en ventanilla.",
+      "start": 26.34,
+      "end": 28.68,
+      "startFrame": 790,
+      "endFrame": 860
+    },
+    {
+      "text": "Él no memoriza tu saldo.",
+      "start": 28.68,
+      "end": 30.82,
+      "startFrame": 860,
+      "endFrame": 925
+    },
+    {
+      "text": "Cada vez que llegas, consulta la bóveda central y te atiende igual.",
+      "start": 31.64,
+      "end": 35.42,
+      "startFrame": 949,
+      "endFrame": 1063
+    },
+    {
+      "text": "Sin importar qué ventanilla te toque.",
+      "start": 36.48,
+      "end": 38.84,
+      "startFrame": 1094,
+      "endFrame": 1165
+    },
+    {
+      "text": "En código es igual.",
+      "start": 40.02,
+      "end": 40.84,
+      "startFrame": 1201,
+      "endFrame": 1225
+    },
+    {
+      "text": "Si tu aplicación necesita recordar algo, como una sesión o archivo, lo",
+      "start": 41.78,
+      "end": 47.06,
+      "startFrame": 1253,
+      "endFrame": 1412
+    },
+    {
+      "text": "manda afuera.",
+      "start": 47.06,
+      "end": 47.54,
+      "startFrame": 1412,
+      "endFrame": 1426
+    },
+    {
+      "text": "A PostgreSQL o Redis.",
+      "start": 48.3,
+      "end": 50.8,
+      "startFrame": 1449,
+      "endFrame": 1524
+    },
+    {
+      "text": "Revisa hoy tu proyecto.",
+      "start": 52.58,
+      "end": 53.78,
+      "startFrame": 1577,
+      "endFrame": 1613
+    },
+    {
+      "text": "Si guardas sesiones o fotos en la carpeta del servidor, ya sabes",
+      "start": 53.78,
+      "end": 58.02,
+      "startFrame": 1613,
+      "endFrame": 1741
+    },
+    {
+      "text": "qué sacar de ahí.",
+      "start": 58.02,
+      "end": 58.72,
+      "startFrame": 1741,
+      "endFrame": 1762
+    }
+  ]
+}

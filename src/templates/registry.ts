@@ -3,6 +3,7 @@ import type {
   CalloutSceneNode,
   CatActorSceneNode,
   CodeBlockSceneNode,
+  CustomTemplateNode,
   DbTableSceneNode,
   Prop2DSceneNode,
   SceneNode,
@@ -15,6 +16,7 @@ import { CodeBlockOverlay } from "./CodeBlockOverlay";
 import { CalloutBadge } from "./CalloutBadge";
 import { CatActorNode } from "./characters/CatActorNode";
 import { InteractiveProp } from "./props/InteractiveProp";
+import { Stage2DNode } from "./Stage2DNode";
 
 export const renderTemplateNode = (
   node: SceneNode,
@@ -55,6 +57,12 @@ export const renderTemplateNode = (
       return React.createElement(InteractiveProp, {
         key: node.id,
         node: node as Prop2DSceneNode,
+        highlight,
+      });
+    case "stage-2d":
+      return React.createElement(Stage2DNode, {
+        key: node.id,
+        node: node as CustomTemplateNode,
         highlight,
       });
     default:

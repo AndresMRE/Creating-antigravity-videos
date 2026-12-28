@@ -1,0 +1,21 @@
+{
+  "id": "mesero",
+  "name": "Gato Mesero Estricto (API)",
+  "furPattern": "bicolor",
+  "furPrimary": "#D97706",
+  "furSecondary": "#FEF3C7",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#FB7185",
+  "eyeColor": "#F59E0B",
+  "hat": "none",
+  "hatColor": "#1E293B",
+  "hatBandColor": "#F59E0B",
+  "glasses": "none",
+  "glassesColor": "#E2E8F0",
+  "neck": "bowtie",
+  "neckColor": "#EF4444",
+  "outfit": "waiter",
+  "outfitColor": "#1E293B",
+  "shoes": "dress-shoes",
+  "shoesColor": "#0F172A"
+}

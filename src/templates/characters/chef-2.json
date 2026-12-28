@@ -1,0 +1,21 @@
+{
+  "id": "chef-2",
+  "name": "Gato Sous-Chef (Cluster Backend)",
+  "furPattern": "tabby",
+  "furPrimary": "#EA580C",
+  "furSecondary": "#FFEDD5",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#FB7185",
+  "eyeColor": "#8B5CF6",
+  "hat": "chef-hat",
+  "hatColor": "#F8FAFC",
+  "hatBandColor": "#DDD6FE",
+  "glasses": "square",
+  "glassesColor": "#CBD5E1",
+  "neck": "bowtie",
+  "neckColor": "#8B5CF6",
+  "outfit": "chef",
+  "outfitColor": "#F8FAFC",
+  "shoes": "boots",
+  "shoesColor": "#1E293B"
+}

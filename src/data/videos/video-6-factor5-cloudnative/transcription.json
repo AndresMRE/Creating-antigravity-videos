@@ -1,0 +1,1004 @@
+{
+  "slug": "video-6-factor5-cloudnative",
+  "durationSec": 62.98,
+  "durationInFrames": 1889,
+  "fps": 30,
+  "words": [
+    {
+      "word": "¿Por",
+      "start": 0.0,
+      "end": 1.08,
+      "startFrame": 0,
+      "endFrame": 32
+    },
+    {
+      "word": "qué",
+      "start": 1.08,
+      "end": 1.34,
+      "startFrame": 32,
+      "endFrame": 40
+    },
+    {
+      "word": "un",
+      "start": 1.34,
+      "end": 1.66,
+      "startFrame": 40,
+      "endFrame": 50
+    },
+    {
+      "word": "producto",
+      "start": 1.66,
+      "end": 1.92,
+      "startFrame": 50,
+      "endFrame": 58
+    },
+    {
+      "word": "de",
+      "start": 1.92,
+      "end": 2.24,
+      "startFrame": 58,
+      "endFrame": 67
+    },
+    {
+      "word": "fábrica",
+      "start": 2.24,
+      "end": 2.62,
+      "startFrame": 67,
+      "endFrame": 79
+    },
+    {
+      "word": "trae",
+      "start": 2.62,
+      "end": 3.1,
+      "startFrame": 79,
+      "endFrame": 93
+    },
+    {
+      "word": "sello",
+      "start": 3.1,
+      "end": 3.36,
+      "startFrame": 93,
+      "endFrame": 101
+    },
+    {
+      "word": "de",
+      "start": 3.36,
+      "end": 3.48,
+      "startFrame": 101,
+      "endFrame": 104
+    },
+    {
+      "word": "seguridad",
+      "start": 3.48,
+      "end": 3.8,
+      "startFrame": 104,
+      "endFrame": 114
+    },
+    {
+      "word": "y",
+      "start": 3.8,
+      "end": 3.96,
+      "startFrame": 114,
+      "endFrame": 119
+    },
+    {
+      "word": "número",
+      "start": 3.96,
+      "end": 4.16,
+      "startFrame": 119,
+      "endFrame": 125
+    },
+    {
+      "word": "de",
+      "start": 4.16,
+      "end": 4.34,
+      "startFrame": 125,
+      "endFrame": 130
+    },
+    {
+      "word": "lote?",
+      "start": 4.34,
+      "end": 4.6,
+      "startFrame": 130,
+      "endFrame": 138
+    },
+    {
+      "word": "Así",
+      "start": 5.46,
+      "end": 5.92,
+      "startFrame": 164,
+      "endFrame": 178
+    },
+    {
+      "word": "deberían",
+      "start": 5.92,
+      "end": 6.36,
+      "startFrame": 178,
+      "endFrame": 191
+    },
+    {
+      "word": "funcionar",
+      "start": 6.36,
+      "end": 6.76,
+      "startFrame": 191,
+      "endFrame": 203
+    },
+    {
+      "word": "tus",
+      "start": 6.76,
+      "end": 6.9,
+      "startFrame": 203,
+      "endFrame": 207
+    },
+    {
+      "word": "aplicaciones.",
+      "start": 6.9,
+      "end": 7.52,
+      "startFrame": 207,
+      "endFrame": 226
+    },
+    {
+      "word": "Para",
+      "start": 8.22,
+      "end": 8.74,
+      "startFrame": 247,
+      "endFrame": 262
+    },
+    {
+      "word": "lograrlo,",
+      "start": 8.74,
+      "end": 9.24,
+      "startFrame": 262,
+      "endFrame": 277
+    },
+    {
+      "word": "el",
+      "start": 9.74,
+      "end": 9.78,
+      "startFrame": 292,
+      "endFrame": 293
+    },
+    {
+      "word": "factor",
+      "start": 9.78,
+      "end": 9.98,
+      "startFrame": 293,
+      "endFrame": 299
+    },
+    {
+      "word": "5",
+      "start": 9.98,
+      "end": 10.34,
+      "startFrame": 299,
+      "endFrame": 310
+    },
+    {
+      "word": "de",
+      "start": 10.34,
+      "end": 10.52,
+      "startFrame": 310,
+      "endFrame": 316
+    },
+    {
+      "word": "cloud",
+      "start": 10.52,
+      "end": 10.66,
+      "startFrame": 316,
+      "endFrame": 320
+    },
+    {
+      "word": "native",
+      "start": 10.66,
+      "end": 11.02,
+      "startFrame": 320,
+      "endFrame": 331
+    },
+    {
+      "word": "divide",
+      "start": 11.02,
+      "end": 11.72,
+      "startFrame": 331,
+      "endFrame": 352
+    },
+    {
+      "word": "cada",
+      "start": 11.72,
+      "end": 11.96,
+      "startFrame": 352,
+      "endFrame": 359
+    },
+    {
+      "word": "actualización",
+      "start": 11.96,
+      "end": 12.6,
+      "startFrame": 359,
+      "endFrame": 378
+    },
+    {
+      "word": "en",
+      "start": 12.6,
+      "end": 12.94,
+      "startFrame": 378,
+      "endFrame": 388
+    },
+    {
+      "word": "tres",
+      "start": 12.94,
+      "end": 13.16,
+      "startFrame": 388,
+      "endFrame": 395
+    },
+    {
+      "word": "pasos.",
+      "start": 13.16,
+      "end": 13.68,
+      "startFrame": 395,
+      "endFrame": 410
+    },
+    {
+      "word": "Build,",
+      "start": 14.58,
+      "end": 15.3,
+      "startFrame": 437,
+      "endFrame": 459
+    },
+    {
+      "word": "Release",
+      "start": 15.32,
+      "end": 15.58,
+      "startFrame": 460,
+      "endFrame": 467
+    },
+    {
+      "word": "y",
+      "start": 15.58,
+      "end": 16.28,
+      "startFrame": 467,
+      "endFrame": 488
+    },
+    {
+      "word": "Run.",
+      "start": 16.28,
+      "end": 16.48,
+      "startFrame": 488,
+      "endFrame": 494
+    },
+    {
+      "word": "Primero,",
+      "start": 17.26,
+      "end": 17.82,
+      "startFrame": 518,
+      "endFrame": 535
+    },
+    {
+      "word": "Build",
+      "start": 18.7,
+      "end": 19.32,
+      "startFrame": 561,
+      "endFrame": 580
+    },
+    {
+      "word": "convierte",
+      "start": 19.32,
+      "end": 19.78,
+      "startFrame": 580,
+      "endFrame": 593
+    },
+    {
+      "word": "tu",
+      "start": 19.78,
+      "end": 20.04,
+      "startFrame": 593,
+      "endFrame": 601
+    },
+    {
+      "word": "código",
+      "start": 20.04,
+      "end": 20.34,
+      "startFrame": 601,
+      "endFrame": 610
+    },
+    {
+      "word": "en",
+      "start": 20.34,
+      "end": 20.7,
+      "startFrame": 610,
+      "endFrame": 621
+    },
+    {
+      "word": "un",
+      "start": 20.7,
+      "end": 20.82,
+      "startFrame": 621,
+      "endFrame": 625
+    },
+    {
+      "word": "paquete",
+      "start": 20.82,
+      "end": 21.04,
+      "startFrame": 625,
+      "endFrame": 631
+    },
+    {
+      "word": "listo.",
+      "start": 21.04,
+      "end": 21.66,
+      "startFrame": 631,
+      "endFrame": 650
+    },
+    {
+      "word": "como",
+      "start": 22.0,
+      "end": 22.2,
+      "startFrame": 660,
+      "endFrame": 666
+    },
+    {
+      "word": "fabricar",
+      "start": 22.2,
+      "end": 22.56,
+      "startFrame": 666,
+      "endFrame": 677
+    },
+    {
+      "word": "el",
+      "start": 22.56,
+      "end": 22.68,
+      "startFrame": 677,
+      "endFrame": 680
+    },
+    {
+      "word": "producto.",
+      "start": 22.68,
+      "end": 22.88,
+      "startFrame": 680,
+      "endFrame": 686
+    },
+    {
+      "word": "Segundo,",
+      "start": 24.2,
+      "end": 24.92,
+      "startFrame": 726,
+      "endFrame": 748
+    },
+    {
+      "word": "Release",
+      "start": 25.66,
+      "end": 26.12,
+      "startFrame": 770,
+      "endFrame": 784
+    },
+    {
+      "word": "le",
+      "start": 26.12,
+      "end": 27.12,
+      "startFrame": 784,
+      "endFrame": 814
+    },
+    {
+      "word": "pegas",
+      "start": 27.12,
+      "end": 27.6,
+      "startFrame": 814,
+      "endFrame": 828
+    },
+    {
+      "word": "la",
+      "start": 27.6,
+      "end": 27.72,
+      "startFrame": 828,
+      "endFrame": 832
+    },
+    {
+      "word": "configuración",
+      "start": 27.72,
+      "end": 28.3,
+      "startFrame": 832,
+      "endFrame": 849
+    },
+    {
+      "word": "exacta.",
+      "start": 28.3,
+      "end": 28.96,
+      "startFrame": 849,
+      "endFrame": 869
+    },
+    {
+      "word": "Como",
+      "start": 29.68,
+      "end": 30.3,
+      "startFrame": 890,
+      "endFrame": 909
+    },
+    {
+      "word": "contraseñas",
+      "start": 30.3,
+      "end": 30.92,
+      "startFrame": 909,
+      "endFrame": 928
+    },
+    {
+      "word": "o",
+      "start": 30.92,
+      "end": 31.86,
+      "startFrame": 928,
+      "endFrame": 956
+    },
+    {
+      "word": "servidores.",
+      "start": 31.86,
+      "end": 32.28,
+      "startFrame": 956,
+      "endFrame": 968
+    },
+    {
+      "word": "Y",
+      "start": 33.3,
+      "end": 33.92,
+      "startFrame": 999,
+      "endFrame": 1018
+    },
+    {
+      "word": "sellas",
+      "start": 33.92,
+      "end": 34.14,
+      "startFrame": 1018,
+      "endFrame": 1024
+    },
+    {
+      "word": "la",
+      "start": 34.14,
+      "end": 34.28,
+      "startFrame": 1024,
+      "endFrame": 1028
+    },
+    {
+      "word": "caja",
+      "start": 34.28,
+      "end": 34.5,
+      "startFrame": 1028,
+      "endFrame": 1035
+    },
+    {
+      "word": "con",
+      "start": 34.5,
+      "end": 34.7,
+      "startFrame": 1035,
+      "endFrame": 1041
+    },
+    {
+      "word": "una",
+      "start": 34.7,
+      "end": 34.88,
+      "startFrame": 1041,
+      "endFrame": 1046
+    },
+    {
+      "word": "etiqueta",
+      "start": 34.88,
+      "end": 35.22,
+      "startFrame": 1046,
+      "endFrame": 1057
+    },
+    {
+      "word": "única.",
+      "start": 35.22,
+      "end": 35.52,
+      "startFrame": 1057,
+      "endFrame": 1066
+    },
+    {
+      "word": "Tercero,",
+      "start": 37.12,
+      "end": 37.74,
+      "startFrame": 1114,
+      "endFrame": 1132
+    },
+    {
+      "word": "Run.",
+      "start": 38.42,
+      "end": 38.86,
+      "startFrame": 1153,
+      "endFrame": 1166
+    },
+    {
+      "word": "Recién",
+      "start": 39.66,
+      "end": 40.28,
+      "startFrame": 1190,
+      "endFrame": 1208
+    },
+    {
+      "word": "ahí",
+      "start": 40.28,
+      "end": 40.7,
+      "startFrame": 1208,
+      "endFrame": 1221
+    },
+    {
+      "word": "lo",
+      "start": 40.7,
+      "end": 40.96,
+      "startFrame": 1221,
+      "endFrame": 1229
+    },
+    {
+      "word": "enciendes",
+      "start": 40.96,
+      "end": 41.32,
+      "startFrame": 1229,
+      "endFrame": 1240
+    },
+    {
+      "word": "para",
+      "start": 41.32,
+      "end": 41.78,
+      "startFrame": 1240,
+      "endFrame": 1253
+    },
+    {
+      "word": "que",
+      "start": 41.78,
+      "end": 41.92,
+      "startFrame": 1253,
+      "endFrame": 1258
+    },
+    {
+      "word": "la",
+      "start": 41.92,
+      "end": 42.02,
+      "startFrame": 1258,
+      "endFrame": 1261
+    },
+    {
+      "word": "gente",
+      "start": 42.02,
+      "end": 42.16,
+      "startFrame": 1261,
+      "endFrame": 1265
+    },
+    {
+      "word": "lo",
+      "start": 42.16,
+      "end": 42.36,
+      "startFrame": 1265,
+      "endFrame": 1271
+    },
+    {
+      "word": "use.",
+      "start": 42.36,
+      "end": 42.56,
+      "startFrame": 1271,
+      "endFrame": 1277
+    },
+    {
+      "word": "Si",
+      "start": 43.8,
+      "end": 44.1,
+      "startFrame": 1314,
+      "endFrame": 1323
+    },
+    {
+      "word": "algo",
+      "start": 44.1,
+      "end": 44.32,
+      "startFrame": 1323,
+      "endFrame": 1330
+    },
+    {
+      "word": "falla,",
+      "start": 44.32,
+      "end": 44.74,
+      "startFrame": 1330,
+      "endFrame": 1342
+    },
+    {
+      "word": "nunca",
+      "start": 45.42,
+      "end": 45.76,
+      "startFrame": 1363,
+      "endFrame": 1373
+    },
+    {
+      "word": "edites",
+      "start": 45.76,
+      "end": 46.08,
+      "startFrame": 1373,
+      "endFrame": 1382
+    },
+    {
+      "word": "la",
+      "start": 46.08,
+      "end": 46.24,
+      "startFrame": 1382,
+      "endFrame": 1387
+    },
+    {
+      "word": "caja",
+      "start": 46.24,
+      "end": 46.4,
+      "startFrame": 1387,
+      "endFrame": 1392
+    },
+    {
+      "word": "en",
+      "start": 46.4,
+      "end": 46.52,
+      "startFrame": 1392,
+      "endFrame": 1396
+    },
+    {
+      "word": "vivo.",
+      "start": 46.52,
+      "end": 46.68,
+      "startFrame": 1396,
+      "endFrame": 1400
+    },
+    {
+      "word": "Vuelves",
+      "start": 47.68,
+      "end": 48.14,
+      "startFrame": 1430,
+      "endFrame": 1444
+    },
+    {
+      "word": "a",
+      "start": 48.14,
+      "end": 48.26,
+      "startFrame": 1444,
+      "endFrame": 1448
+    },
+    {
+      "word": "la",
+      "start": 48.26,
+      "end": 48.34,
+      "startFrame": 1448,
+      "endFrame": 1450
+    },
+    {
+      "word": "versión",
+      "start": 48.34,
+      "end": 48.56,
+      "startFrame": 1450,
+      "endFrame": 1457
+    },
+    {
+      "word": "anterior",
+      "start": 48.56,
+      "end": 48.92,
+      "startFrame": 1457,
+      "endFrame": 1468
+    },
+    {
+      "word": "en",
+      "start": 48.92,
+      "end": 49.12,
+      "startFrame": 1468,
+      "endFrame": 1474
+    },
+    {
+      "word": "segundos,",
+      "start": 49.12,
+      "end": 49.42,
+      "startFrame": 1474,
+      "endFrame": 1483
+    },
+    {
+      "word": "Corriges",
+      "start": 50.52,
+      "end": 51.14,
+      "startFrame": 1516,
+      "endFrame": 1534
+    },
+    {
+      "word": "y",
+      "start": 51.14,
+      "end": 51.24,
+      "startFrame": 1534,
+      "endFrame": 1537
+    },
+    {
+      "word": "creas",
+      "start": 51.24,
+      "end": 51.5,
+      "startFrame": 1537,
+      "endFrame": 1545
+    },
+    {
+      "word": "una",
+      "start": 51.5,
+      "end": 51.66,
+      "startFrame": 1545,
+      "endFrame": 1550
+    },
+    {
+      "word": "caja",
+      "start": 51.66,
+      "end": 51.9,
+      "startFrame": 1550,
+      "endFrame": 1557
+    },
+    {
+      "word": "nueva.",
+      "start": 51.9,
+      "end": 52.18,
+      "startFrame": 1557,
+      "endFrame": 1565
+    },
+    {
+      "word": "Revisa",
+      "start": 53.96,
+      "end": 54.58,
+      "startFrame": 1619,
+      "endFrame": 1637
+    },
+    {
+      "word": "hoy",
+      "start": 54.58,
+      "end": 54.8,
+      "startFrame": 1637,
+      "endFrame": 1644
+    },
+    {
+      "word": "cómo",
+      "start": 54.8,
+      "end": 55.06,
+      "startFrame": 1644,
+      "endFrame": 1652
+    },
+    {
+      "word": "subes",
+      "start": 55.06,
+      "end": 55.4,
+      "startFrame": 1652,
+      "endFrame": 1662
+    },
+    {
+      "word": "tus",
+      "start": 55.4,
+      "end": 55.52,
+      "startFrame": 1662,
+      "endFrame": 1666
+    },
+    {
+      "word": "cambios.",
+      "start": 55.52,
+      "end": 55.92,
+      "startFrame": 1666,
+      "endFrame": 1678
+    },
+    {
+      "word": "Si",
+      "start": 55.92,
+      "end": 56.96,
+      "startFrame": 1678,
+      "endFrame": 1709
+    },
+    {
+      "word": "editas",
+      "start": 56.96,
+      "end": 57.22,
+      "startFrame": 1709,
+      "endFrame": 1717
+    },
+    {
+      "word": "archivos",
+      "start": 57.22,
+      "end": 57.56,
+      "startFrame": 1717,
+      "endFrame": 1727
+    },
+    {
+      "word": "directos",
+      "start": 57.56,
+      "end": 57.92,
+      "startFrame": 1727,
+      "endFrame": 1738
+    },
+    {
+      "word": "en",
+      "start": 57.92,
+      "end": 58.04,
+      "startFrame": 1738,
+      "endFrame": 1741
+    },
+    {
+      "word": "el",
+      "start": 58.04,
+      "end": 58.14,
+      "startFrame": 1741,
+      "endFrame": 1744
+    },
+    {
+      "word": "servidor,",
+      "start": 58.14,
+      "end": 58.52,
+      "startFrame": 1744,
+      "endFrame": 1756
+    },
+    {
+      "word": "todavía",
+      "start": 59.3,
+      "end": 59.66,
+      "startFrame": 1779,
+      "endFrame": 1790
+    },
+    {
+      "word": "estás",
+      "start": 59.66,
+      "end": 59.88,
+      "startFrame": 1790,
+      "endFrame": 1796
+    },
+    {
+      "word": "metiendo",
+      "start": 59.88,
+      "end": 60.18,
+      "startFrame": 1796,
+      "endFrame": 1805
+    },
+    {
+      "word": "mano",
+      "start": 60.18,
+      "end": 60.48,
+      "startFrame": 1805,
+      "endFrame": 1814
+    },
+    {
+      "word": "en",
+      "start": 60.48,
+      "end": 60.64,
+      "startFrame": 1814,
+      "endFrame": 1819
+    },
+    {
+      "word": "cajas",
+      "start": 60.64,
+      "end": 60.88,
+      "startFrame": 1819,
+      "endFrame": 1826
+    },
+    {
+      "word": "abiertas.",
+      "start": 60.88,
+      "end": 61.44,
+      "startFrame": 1826,
+      "endFrame": 1843
+    }
+  ],
+  "phrases": [
+    {
+      "text": "¿Por qué un producto de fábrica trae sello de seguridad y número",
+      "start": 0.0,
+      "end": 4.16,
+      "startFrame": 0,
+      "endFrame": 125
+    },
+    {
+      "text": "de lote?",
+      "start": 4.16,
+      "end": 4.6,
+      "startFrame": 125,
+      "endFrame": 138
+    },
+    {
+      "text": "Así deberían funcionar tus aplicaciones.",
+      "start": 5.46,
+      "end": 7.52,
+      "startFrame": 164,
+      "endFrame": 226
+    },
+    {
+      "text": "Para lograrlo, el factor 5 de cloud native divide cada actualización en",
+      "start": 8.22,
+      "end": 12.94,
+      "startFrame": 247,
+      "endFrame": 388
+    },
+    {
+      "text": "tres pasos.",
+      "start": 12.94,
+      "end": 13.68,
+      "startFrame": 388,
+      "endFrame": 410
+    },
+    {
+      "text": "Build, Release y Run.",
+      "start": 14.58,
+      "end": 16.48,
+      "startFrame": 437,
+      "endFrame": 494
+    },
+    {
+      "text": "Primero, Build convierte tu código en un paquete listo.",
+      "start": 17.26,
+      "end": 21.66,
+      "startFrame": 518,
+      "endFrame": 650
+    },
+    {
+      "text": "como fabricar el producto.",
+      "start": 22.0,
+      "end": 22.88,
+      "startFrame": 660,
+      "endFrame": 686
+    },
+    {
+      "text": "Segundo, Release le pegas la configuración exacta.",
+      "start": 24.2,
+      "end": 28.96,
+      "startFrame": 726,
+      "endFrame": 869
+    },
+    {
+      "text": "Como contraseñas o servidores.",
+      "start": 29.68,
+      "end": 32.28,
+      "startFrame": 890,
+      "endFrame": 968
+    },
+    {
+      "text": "Y sellas la caja con una etiqueta única.",
+      "start": 33.3,
+      "end": 35.52,
+      "startFrame": 999,
+      "endFrame": 1066
+    },
+    {
+      "text": "Tercero, Run.",
+      "start": 37.12,
+      "end": 38.86,
+      "startFrame": 1114,
+      "endFrame": 1166
+    },
+    {
+      "text": "Recién ahí lo enciendes para que la gente lo use.",
+      "start": 39.66,
+      "end": 42.56,
+      "startFrame": 1190,
+      "endFrame": 1277
+    },
+    {
+      "text": "Si algo falla, nunca edites la caja en vivo.",
+      "start": 43.8,
+      "end": 46.68,
+      "startFrame": 1314,
+      "endFrame": 1400
+    },
+    {
+      "text": "Vuelves a la versión anterior en segundos,",
+      "start": 47.68,
+      "end": 49.42,
+      "startFrame": 1430,
+      "endFrame": 1483
+    },
+    {
+      "text": "Corriges y creas una caja nueva.",
+      "start": 50.52,
+      "end": 52.18,
+      "startFrame": 1516,
+      "endFrame": 1565
+    },
+    {
+      "text": "Revisa hoy cómo subes tus cambios.",
+      "start": 53.96,
+      "end": 55.92,
+      "startFrame": 1619,
+      "endFrame": 1678
+    },
+    {
+      "text": "Si editas archivos directos en el servidor, todavía estás metiendo mano en",
+      "start": 55.92,
+      "end": 60.64,
+      "startFrame": 1678,
+      "endFrame": 1819
+    },
+    {
+      "text": "cajas abiertas.",
+      "start": 60.64,
+      "end": 61.44,
+      "startFrame": 1819,
+      "endFrame": 1843
+    }
+  ]
+}

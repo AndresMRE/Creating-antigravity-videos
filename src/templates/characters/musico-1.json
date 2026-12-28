@@ -1,0 +1,21 @@
+{
+  "id": "musico-1",
+  "name": "Gato Músico 1 (Cyan)",
+  "furPattern": "tabby",
+  "furPrimary": "#EA580C",
+  "furSecondary": "#FED7AA",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#FB7185",
+  "eyeColor": "#10B981",
+  "hat": "none",
+  "hatColor": "#06B6D4",
+  "hatBandColor": "#0E7490",
+  "glasses": "none",
+  "glassesColor": "#E2E8F0",
+  "neck": "bowtie",
+  "neckColor": "#06B6D4",
+  "outfit": "vest",
+  "outfitColor": "#1E293B",
+  "shoes": "none",
+  "shoesColor": "#0F172A"
+}

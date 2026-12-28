@@ -4,3 +4,5 @@ out/
 .remotion/
 *.log
 .DS_Store
+public/videos/**/*.wav
+!public/videos/video-0-healthcheck/input/healtcheck-que-es-laidempotencia.wav

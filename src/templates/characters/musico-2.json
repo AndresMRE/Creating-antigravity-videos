@@ -1,0 +1,21 @@
+{
+  "id": "musico-2",
+  "name": "Gato Músico 2 (Violeta)",
+  "furPattern": "bicolor",
+  "furPrimary": "#475569",
+  "furSecondary": "#F8FAFC",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#F472B6",
+  "eyeColor": "#A855F7",
+  "hat": "beanie",
+  "hatColor": "#7C3AED",
+  "hatBandColor": "#5B21B6",
+  "glasses": "none",
+  "glassesColor": "#E2E8F0",
+  "neck": "bowtie",
+  "neckColor": "#A855F7",
+  "outfit": "vest",
+  "outfitColor": "#1E293B",
+  "shoes": "none",
+  "shoesColor": "#0F172A"
+}

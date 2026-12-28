@@ -1,0 +1,21 @@
+{
+  "id": "chef",
+  "name": "Gato Chef Principal (Backend)",
+  "furPattern": "bicolor",
+  "furPrimary": "#475569",
+  "furSecondary": "#F8FAFC",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#F472B6",
+  "eyeColor": "#10B981",
+  "hat": "chef-hat",
+  "hatColor": "#F8FAFC",
+  "hatBandColor": "#E2E8F0",
+  "glasses": "none",
+  "glassesColor": "#94A3B8",
+  "neck": "bowtie",
+  "neckColor": "#10B981",
+  "outfit": "chef",
+  "outfitColor": "#F8FAFC",
+  "shoes": "boots",
+  "shoesColor": "#1E293B"
+}

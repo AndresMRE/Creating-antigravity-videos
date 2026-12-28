@@ -118,12 +118,27 @@ export const InteractiveProp: React.FC<InteractivePropProps> = ({ node, highligh
             <circle cx="90" cy="90" r="12" fill={triggerCount % 3 === 0 ? "#10B981" : "#334155"} />
           </svg>
         ) : (
-          <svg width="200" height="110" viewBox="0 0 200 110">
-            <rect x="40" y="18" width="120" height="74" rx="14" fill="#0D1322" stroke={palette.border} strokeWidth="2.5" />
-            <text x="100" y="62" textAnchor="middle" fill={palette.text} fontFamily={FONT_MONO} fontWeight="700" fontSize="20">
-              {node.data.stateText ?? node.data.prop}
-            </text>
-          </svg>
+          <div
+            data-qa-text={`${node.id}:state`}
+            style={{
+              minWidth: 140,
+              maxWidth: "100%",
+              padding: "18px 24px",
+              borderRadius: 14,
+              backgroundColor: "#0D1322",
+              border: `2.5px solid ${palette.border}`,
+              color: palette.text,
+              fontFamily: FONT_MONO,
+              fontWeight: 700,
+              fontSize: 20,
+              textAlign: "center",
+              lineHeight: 1.2,
+              boxSizing: "border-box",
+              transform: pulse > 0.05 ? `scale(${1 + pulse * 0.04})` : undefined,
+            }}
+          >
+            {node.data.stateText ?? node.data.prop}
+          </div>
         )}
       </div>
     </div>

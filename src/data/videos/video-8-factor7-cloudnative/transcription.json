@@ -1,0 +1,1116 @@
+{
+  "slug": "video-8-factor7-cloudnative",
+  "durationSec": 72.69,
+  "durationInFrames": 2181,
+  "fps": 30,
+  "words": [
+    {
+      "word": "Tenés",
+      "start": 0.0,
+      "end": 0.92,
+      "startFrame": 0,
+      "endFrame": 28
+    },
+    {
+      "word": "tu",
+      "start": 0.92,
+      "end": 1.04,
+      "startFrame": 28,
+      "endFrame": 31
+    },
+    {
+      "word": "aplicación",
+      "start": 1.04,
+      "end": 1.58,
+      "startFrame": 31,
+      "endFrame": 47
+    },
+    {
+      "word": "en",
+      "start": 1.58,
+      "end": 1.84,
+      "startFrame": 47,
+      "endFrame": 55
+    },
+    {
+      "word": "un",
+      "start": 1.84,
+      "end": 1.98,
+      "startFrame": 55,
+      "endFrame": 59
+    },
+    {
+      "word": "contenedor",
+      "start": 1.98,
+      "end": 2.58,
+      "startFrame": 59,
+      "endFrame": 77
+    },
+    {
+      "word": "y",
+      "start": 2.58,
+      "end": 2.98,
+      "startFrame": 77,
+      "endFrame": 89
+    },
+    {
+      "word": "todo",
+      "start": 2.98,
+      "end": 3.22,
+      "startFrame": 89,
+      "endFrame": 97
+    },
+    {
+      "word": "funciona",
+      "start": 3.22,
+      "end": 3.58,
+      "startFrame": 97,
+      "endFrame": 107
+    },
+    {
+      "word": "perfecto,",
+      "start": 3.58,
+      "end": 4.58,
+      "startFrame": 107,
+      "endFrame": 137
+    },
+    {
+      "word": "hasta",
+      "start": 4.68,
+      "end": 5.18,
+      "startFrame": 140,
+      "endFrame": 155
+    },
+    {
+      "word": "que",
+      "start": 5.18,
+      "end": 5.38,
+      "startFrame": 155,
+      "endFrame": 161
+    },
+    {
+      "word": "entran",
+      "start": 5.38,
+      "end": 5.72,
+      "startFrame": 161,
+      "endFrame": 172
+    },
+    {
+      "word": "10.000",
+      "start": 5.72,
+      "end": 6.0,
+      "startFrame": 172,
+      "endFrame": 180
+    },
+    {
+      "word": "usuarios",
+      "start": 6.0,
+      "end": 6.36,
+      "startFrame": 180,
+      "endFrame": 191
+    },
+    {
+      "word": "de",
+      "start": 6.36,
+      "end": 6.48,
+      "startFrame": 191,
+      "endFrame": 194
+    },
+    {
+      "word": "golpe.",
+      "start": 6.48,
+      "end": 6.76,
+      "startFrame": 194,
+      "endFrame": 203
+    },
+    {
+      "word": "Un",
+      "start": 7.52,
+      "end": 8.24,
+      "startFrame": 226,
+      "endFrame": 247
+    },
+    {
+      "word": "solo",
+      "start": 8.24,
+      "end": 8.42,
+      "startFrame": 247,
+      "endFrame": 253
+    },
+    {
+      "word": "servidor",
+      "start": 8.42,
+      "end": 8.78,
+      "startFrame": 253,
+      "endFrame": 263
+    },
+    {
+      "word": "se",
+      "start": 8.78,
+      "end": 8.94,
+      "startFrame": 263,
+      "endFrame": 268
+    },
+    {
+      "word": "queda",
+      "start": 8.94,
+      "end": 9.1,
+      "startFrame": 268,
+      "endFrame": 273
+    },
+    {
+      "word": "corto.",
+      "start": 9.1,
+      "end": 9.94,
+      "startFrame": 273,
+      "endFrame": 298
+    },
+    {
+      "word": "Necesitas",
+      "start": 10.18,
+      "end": 10.74,
+      "startFrame": 305,
+      "endFrame": 322
+    },
+    {
+      "word": "levantar",
+      "start": 10.74,
+      "end": 11.08,
+      "startFrame": 322,
+      "endFrame": 332
+    },
+    {
+      "word": "10",
+      "start": 11.08,
+      "end": 11.2,
+      "startFrame": 332,
+      "endFrame": 336
+    },
+    {
+      "word": "copias,",
+      "start": 11.2,
+      "end": 11.74,
+      "startFrame": 336,
+      "endFrame": 352
+    },
+    {
+      "word": "repartir",
+      "start": 12.2,
+      "end": 12.6,
+      "startFrame": 366,
+      "endFrame": 378
+    },
+    {
+      "word": "el",
+      "start": 12.6,
+      "end": 12.76,
+      "startFrame": 378,
+      "endFrame": 383
+    },
+    {
+      "word": "tráfico",
+      "start": 12.76,
+      "end": 13.4,
+      "startFrame": 383,
+      "endFrame": 402
+    },
+    {
+      "word": "y",
+      "start": 13.4,
+      "end": 13.98,
+      "startFrame": 402,
+      "endFrame": 419
+    },
+    {
+      "word": "si",
+      "start": 13.98,
+      "end": 14.2,
+      "startFrame": 419,
+      "endFrame": 426
+    },
+    {
+      "word": "se",
+      "start": 14.2,
+      "end": 14.36,
+      "startFrame": 426,
+      "endFrame": 431
+    },
+    {
+      "word": "cae",
+      "start": 14.36,
+      "end": 14.62,
+      "startFrame": 431,
+      "endFrame": 439
+    },
+    {
+      "word": "de",
+      "start": 14.62,
+      "end": 14.72,
+      "startFrame": 439,
+      "endFrame": 442
+    },
+    {
+      "word": "madrugada,",
+      "start": 14.72,
+      "end": 15.2,
+      "startFrame": 442,
+      "endFrame": 456
+    },
+    {
+      "word": "reemplazarla",
+      "start": 15.8,
+      "end": 16.56,
+      "startFrame": 474,
+      "endFrame": 497
+    },
+    {
+      "word": "al",
+      "start": 16.56,
+      "end": 16.66,
+      "startFrame": 497,
+      "endFrame": 500
+    },
+    {
+      "word": "instante.",
+      "start": 16.66,
+      "end": 17.18,
+      "startFrame": 500,
+      "endFrame": 515
+    },
+    {
+      "word": "Hacer",
+      "start": 18.18,
+      "end": 18.44,
+      "startFrame": 545,
+      "endFrame": 553
+    },
+    {
+      "word": "eso",
+      "start": 18.44,
+      "end": 18.6,
+      "startFrame": 553,
+      "endFrame": 558
+    },
+    {
+      "word": "a mano",
+      "start": 18.6,
+      "end": 18.76,
+      "startFrame": 558,
+      "endFrame": 563
+    },
+    {
+      "word": "es",
+      "start": 18.76,
+      "end": 18.9,
+      "startFrame": 563,
+      "endFrame": 567
+    },
+    {
+      "word": "imposible.",
+      "start": 18.9,
+      "end": 19.54,
+      "startFrame": 567,
+      "endFrame": 586
+    },
+    {
+      "word": "Para",
+      "start": 20.5,
+      "end": 20.88,
+      "startFrame": 615,
+      "endFrame": 626
+    },
+    {
+      "word": "automatizar",
+      "start": 20.88,
+      "end": 21.42,
+      "startFrame": 626,
+      "endFrame": 643
+    },
+    {
+      "word": "ese",
+      "start": 21.42,
+      "end": 21.76,
+      "startFrame": 643,
+      "endFrame": 653
+    },
+    {
+      "word": "caos",
+      "start": 21.76,
+      "end": 22.18,
+      "startFrame": 653,
+      "endFrame": 665
+    },
+    {
+      "word": "existe",
+      "start": 22.18,
+      "end": 22.58,
+      "startFrame": 665,
+      "endFrame": 677
+    },
+    {
+      "word": "un",
+      "start": 22.58,
+      "end": 22.82,
+      "startFrame": 677,
+      "endFrame": 685
+    },
+    {
+      "word": "orquestador,",
+      "start": 22.82,
+      "end": 23.32,
+      "startFrame": 685,
+      "endFrame": 700
+    },
+    {
+      "word": "Kubernetes.",
+      "start": 24.1,
+      "end": 24.86,
+      "startFrame": 723,
+      "endFrame": 746
+    },
+    {
+      "word": "Pensalo",
+      "start": 26.42,
+      "end": 27.14,
+      "startFrame": 793,
+      "endFrame": 814
+    },
+    {
+      "word": "como",
+      "start": 27.14,
+      "end": 27.8,
+      "startFrame": 814,
+      "endFrame": 834
+    },
+    {
+      "word": "el",
+      "start": 27.8,
+      "end": 27.88,
+      "startFrame": 834,
+      "endFrame": 836
+    },
+    {
+      "word": "director",
+      "start": 27.88,
+      "end": 28.12,
+      "startFrame": 836,
+      "endFrame": 844
+    },
+    {
+      "word": "de",
+      "start": 28.12,
+      "end": 28.48,
+      "startFrame": 844,
+      "endFrame": 854
+    },
+    {
+      "word": "una",
+      "start": 28.48,
+      "end": 28.6,
+      "startFrame": 854,
+      "endFrame": 858
+    },
+    {
+      "word": "orquesta.",
+      "start": 28.6,
+      "end": 28.8,
+      "startFrame": 858,
+      "endFrame": 864
+    },
+    {
+      "word": "Él",
+      "start": 29.52,
+      "end": 29.78,
+      "startFrame": 886,
+      "endFrame": 893
+    },
+    {
+      "word": "no",
+      "start": 29.78,
+      "end": 29.96,
+      "startFrame": 893,
+      "endFrame": 899
+    },
+    {
+      "word": "toca",
+      "start": 29.96,
+      "end": 30.18,
+      "startFrame": 899,
+      "endFrame": 905
+    },
+    {
+      "word": "ningún",
+      "start": 30.18,
+      "end": 30.42,
+      "startFrame": 905,
+      "endFrame": 913
+    },
+    {
+      "word": "instrumento,",
+      "start": 30.42,
+      "end": 31.06,
+      "startFrame": 913,
+      "endFrame": 932
+    },
+    {
+      "word": "pero",
+      "start": 31.54,
+      "end": 31.86,
+      "startFrame": 946,
+      "endFrame": 956
+    },
+    {
+      "word": "decide",
+      "start": 31.86,
+      "end": 32.2,
+      "startFrame": 956,
+      "endFrame": 966
+    },
+    {
+      "word": "cuántos",
+      "start": 32.2,
+      "end": 32.78,
+      "startFrame": 966,
+      "endFrame": 983
+    },
+    {
+      "word": "músicos",
+      "start": 32.78,
+      "end": 33.16,
+      "startFrame": 983,
+      "endFrame": 995
+    },
+    {
+      "word": "entran",
+      "start": 33.16,
+      "end": 33.66,
+      "startFrame": 995,
+      "endFrame": 1010
+    },
+    {
+      "word": "y",
+      "start": 33.66,
+      "end": 34.5,
+      "startFrame": 1010,
+      "endFrame": 1035
+    },
+    {
+      "word": "si",
+      "start": 34.5,
+      "end": 34.78,
+      "startFrame": 1035,
+      "endFrame": 1043
+    },
+    {
+      "word": "alguno",
+      "start": 34.78,
+      "end": 35.1,
+      "startFrame": 1043,
+      "endFrame": 1053
+    },
+    {
+      "word": "falla",
+      "start": 35.1,
+      "end": 35.44,
+      "startFrame": 1053,
+      "endFrame": 1063
+    },
+    {
+      "word": "lo",
+      "start": 35.44,
+      "end": 36.22,
+      "startFrame": 1063,
+      "endFrame": 1087
+    },
+    {
+      "word": "sustituye",
+      "start": 36.22,
+      "end": 36.8,
+      "startFrame": 1087,
+      "endFrame": 1104
+    },
+    {
+      "word": "sin",
+      "start": 36.8,
+      "end": 37.0,
+      "startFrame": 1104,
+      "endFrame": 1110
+    },
+    {
+      "word": "parar",
+      "start": 37.0,
+      "end": 37.24,
+      "startFrame": 1110,
+      "endFrame": 1117
+    },
+    {
+      "word": "la",
+      "start": 37.24,
+      "end": 37.42,
+      "startFrame": 1117,
+      "endFrame": 1123
+    },
+    {
+      "word": "canción.",
+      "start": 37.42,
+      "end": 37.74,
+      "startFrame": 1123,
+      "endFrame": 1132
+    },
+    {
+      "word": "Para",
+      "start": 38.9,
+      "end": 39.16,
+      "startFrame": 1167,
+      "endFrame": 1175
+    },
+    {
+      "word": "lograrlo",
+      "start": 39.16,
+      "end": 39.72,
+      "startFrame": 1175,
+      "endFrame": 1192
+    },
+    {
+      "word": "envuelve",
+      "start": 39.72,
+      "end": 40.68,
+      "startFrame": 1192,
+      "endFrame": 1220
+    },
+    {
+      "word": "tu",
+      "start": 40.68,
+      "end": 40.78,
+      "startFrame": 1220,
+      "endFrame": 1223
+    },
+    {
+      "word": "contenedor",
+      "start": 40.78,
+      "end": 41.24,
+      "startFrame": 1223,
+      "endFrame": 1237
+    },
+    {
+      "word": "en",
+      "start": 41.24,
+      "end": 41.36,
+      "startFrame": 1237,
+      "endFrame": 1241
+    },
+    {
+      "word": "una",
+      "start": 41.36,
+      "end": 41.52,
+      "startFrame": 1241,
+      "endFrame": 1246
+    },
+    {
+      "word": "cápsula",
+      "start": 41.52,
+      "end": 41.92,
+      "startFrame": 1246,
+      "endFrame": 1258
+    },
+    {
+      "word": "desechable",
+      "start": 41.92,
+      "end": 42.5,
+      "startFrame": 1258,
+      "endFrame": 1275
+    },
+    {
+      "word": "que",
+      "start": 42.5,
+      "end": 42.74,
+      "startFrame": 1275,
+      "endFrame": 1282
+    },
+    {
+      "word": "puede",
+      "start": 42.74,
+      "end": 43.12,
+      "startFrame": 1282,
+      "endFrame": 1294
+    },
+    {
+      "word": "crear",
+      "start": 43.12,
+      "end": 43.58,
+      "startFrame": 1294,
+      "endFrame": 1307
+    },
+    {
+      "word": "o",
+      "start": 43.58,
+      "end": 43.94,
+      "startFrame": 1307,
+      "endFrame": 1318
+    },
+    {
+      "word": "borrar",
+      "start": 43.94,
+      "end": 44.22,
+      "startFrame": 1318,
+      "endFrame": 1327
+    },
+    {
+      "word": "en",
+      "start": 44.22,
+      "end": 44.42,
+      "startFrame": 1327,
+      "endFrame": 1333
+    },
+    {
+      "word": "segundos.",
+      "start": 44.42,
+      "end": 44.8,
+      "startFrame": 1333,
+      "endFrame": 1344
+    },
+    {
+      "word": "A",
+      "start": 45.86,
+      "end": 46.08,
+      "startFrame": 1376,
+      "endFrame": 1382
+    },
+    {
+      "word": "esa",
+      "start": 46.08,
+      "end": 46.24,
+      "startFrame": 1382,
+      "endFrame": 1387
+    },
+    {
+      "word": "unidad",
+      "start": 46.24,
+      "end": 46.48,
+      "startFrame": 1387,
+      "endFrame": 1394
+    },
+    {
+      "word": "se",
+      "start": 46.48,
+      "end": 46.82,
+      "startFrame": 1394,
+      "endFrame": 1405
+    },
+    {
+      "word": "le",
+      "start": 46.82,
+      "end": 46.88,
+      "startFrame": 1405,
+      "endFrame": 1406
+    },
+    {
+      "word": "llama",
+      "start": 46.88,
+      "end": 47.12,
+      "startFrame": 1406,
+      "endFrame": 1414
+    },
+    {
+      "word": "Pod.",
+      "start": 47.12,
+      "end": 47.4,
+      "startFrame": 1414,
+      "endFrame": 1422
+    },
+    {
+      "word": "En",
+      "start": 48.38,
+      "end": 48.76,
+      "startFrame": 1451,
+      "endFrame": 1463
+    },
+    {
+      "word": "código",
+      "start": 48.76,
+      "end": 49.1,
+      "startFrame": 1463,
+      "endFrame": 1473
+    },
+    {
+      "word": "solo",
+      "start": 49.1,
+      "end": 49.52,
+      "startFrame": 1473,
+      "endFrame": 1486
+    },
+    {
+      "word": "escribes",
+      "start": 49.52,
+      "end": 49.88,
+      "startFrame": 1486,
+      "endFrame": 1496
+    },
+    {
+      "word": "un",
+      "start": 49.88,
+      "end": 50.06,
+      "startFrame": 1496,
+      "endFrame": 1502
+    },
+    {
+      "word": "archivo",
+      "start": 50.06,
+      "end": 50.4,
+      "startFrame": 1502,
+      "endFrame": 1512
+    },
+    {
+      "word": "YAML",
+      "start": 50.4,
+      "end": 50.84,
+      "startFrame": 1512,
+      "endFrame": 1525
+    },
+    {
+      "word": "pidiendo",
+      "start": 50.84,
+      "end": 51.88,
+      "startFrame": 1525,
+      "endFrame": 1556
+    },
+    {
+      "word": "tres",
+      "start": 51.88,
+      "end": 52.08,
+      "startFrame": 1556,
+      "endFrame": 1562
+    },
+    {
+      "word": "Pods",
+      "start": 52.08,
+      "end": 52.42,
+      "startFrame": 1562,
+      "endFrame": 1573
+    },
+    {
+      "word": "activos.",
+      "start": 52.42,
+      "end": 52.96,
+      "startFrame": 1573,
+      "endFrame": 1589
+    },
+    {
+      "word": "Si",
+      "start": 53.98,
+      "end": 54.22,
+      "startFrame": 1619,
+      "endFrame": 1627
+    },
+    {
+      "word": "uno",
+      "start": 54.22,
+      "end": 54.34,
+      "startFrame": 1627,
+      "endFrame": 1630
+    },
+    {
+      "word": "falla",
+      "start": 54.34,
+      "end": 54.88,
+      "startFrame": 1630,
+      "endFrame": 1646
+    },
+    {
+      "word": "o",
+      "start": 54.88,
+      "end": 55.02,
+      "startFrame": 1646,
+      "endFrame": 1651
+    },
+    {
+      "word": "se",
+      "start": 55.02,
+      "end": 55.14,
+      "startFrame": 1651,
+      "endFrame": 1654
+    },
+    {
+      "word": "cuelga,",
+      "start": 55.14,
+      "end": 55.52,
+      "startFrame": 1654,
+      "endFrame": 1666
+    },
+    {
+      "word": "Kubernetes",
+      "start": 56.08,
+      "end": 56.72,
+      "startFrame": 1682,
+      "endFrame": 1702
+    },
+    {
+      "word": "lo",
+      "start": 56.72,
+      "end": 56.9,
+      "startFrame": 1702,
+      "endFrame": 1707
+    },
+    {
+      "word": "detecta,",
+      "start": 56.9,
+      "end": 57.54,
+      "startFrame": 1707,
+      "endFrame": 1726
+    },
+    {
+      "word": "lo",
+      "start": 58.3,
+      "end": 58.38,
+      "startFrame": 1749,
+      "endFrame": 1751
+    },
+    {
+      "word": "elimina",
+      "start": 58.38,
+      "end": 58.92,
+      "startFrame": 1751,
+      "endFrame": 1768
+    },
+    {
+      "word": "y",
+      "start": 58.92,
+      "end": 59.68,
+      "startFrame": 1768,
+      "endFrame": 1790
+    },
+    {
+      "word": "levanta",
+      "start": 59.68,
+      "end": 60.02,
+      "startFrame": 1790,
+      "endFrame": 1801
+    },
+    {
+      "word": "uno",
+      "start": 60.02,
+      "end": 60.12,
+      "startFrame": 1801,
+      "endFrame": 1804
+    },
+    {
+      "word": "nuevo",
+      "start": 60.12,
+      "end": 60.32,
+      "startFrame": 1804,
+      "endFrame": 1810
+    },
+    {
+      "word": "automáticamente",
+      "start": 60.32,
+      "end": 61.48,
+      "startFrame": 1810,
+      "endFrame": 1844
+    },
+    {
+      "word": "para",
+      "start": 61.48,
+      "end": 63.02,
+      "startFrame": 1844,
+      "endFrame": 1891
+    },
+    {
+      "word": "que",
+      "start": 63.02,
+      "end": 63.16,
+      "startFrame": 1891,
+      "endFrame": 1895
+    },
+    {
+      "word": "siempre",
+      "start": 63.16,
+      "end": 63.48,
+      "startFrame": 1895,
+      "endFrame": 1904
+    },
+    {
+      "word": "queden",
+      "start": 63.48,
+      "end": 63.84,
+      "startFrame": 1904,
+      "endFrame": 1915
+    },
+    {
+      "word": "tres.",
+      "start": 63.84,
+      "end": 64.1,
+      "startFrame": 1915,
+      "endFrame": 1923
+    },
+    {
+      "word": "Si",
+      "start": 68.62,
+      "end": 69.28,
+      "startFrame": 2059,
+      "endFrame": 2078
+    },
+    {
+      "word": "ya",
+      "start": 69.28,
+      "end": 69.42,
+      "startFrame": 2078,
+      "endFrame": 2083
+    },
+    {
+      "word": "usas",
+      "start": 69.42,
+      "end": 69.66,
+      "startFrame": 2083,
+      "endFrame": 2090
+    },
+    {
+      "word": "tu",
+      "start": 69.66,
+      "end": 69.68,
+      "startFrame": 2090,
+      "endFrame": 2091
+    },
+    {
+      "word": "el",
+      "start": 69.68,
+      "end": 69.8,
+      "startFrame": 2090,
+      "endFrame": 2094
+    },
+    {
+      "word": "salto",
+      "start": 69.8,
+      "end": 70.02,
+      "startFrame": 2094,
+      "endFrame": 2101
+    },
+    {
+      "word": "Kubernetes.",
+      "start": 70.02,
+      "end": 70.44,
+      "startFrame": 2101,
+      "endFrame": 2113
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Tenés tu aplicación en un contenedor y todo funciona perfecto, hasta que",
+      "start": 0.0,
+      "end": 5.38,
+      "startFrame": 0,
+      "endFrame": 161
+    },
+    {
+      "text": "entran 10.000 usuarios de golpe.",
+      "start": 5.38,
+      "end": 6.76,
+      "startFrame": 161,
+      "endFrame": 203
+    },
+    {
+      "text": "Un solo servidor se queda corto.",
+      "start": 7.52,
+      "end": 9.94,
+      "startFrame": 226,
+      "endFrame": 298
+    },
+    {
+      "text": "Necesitas levantar 10 copias, repartir el tráfico y si se cae de",
+      "start": 10.18,
+      "end": 14.72,
+      "startFrame": 305,
+      "endFrame": 442
+    },
+    {
+      "text": "madrugada, reemplazarla al instante.",
+      "start": 14.72,
+      "end": 17.18,
+      "startFrame": 442,
+      "endFrame": 515
+    },
+    {
+      "text": "Hacer eso a mano es imposible.",
+      "start": 18.18,
+      "end": 19.54,
+      "startFrame": 545,
+      "endFrame": 586
+    },
+    {
+      "text": "Para automatizar ese caos existe un orquestador, Kubernetes.",
+      "start": 20.5,
+      "end": 24.86,
+      "startFrame": 615,
+      "endFrame": 746
+    },
+    {
+      "text": "Pensalo como el director de una orquesta.",
+      "start": 26.42,
+      "end": 28.8,
+      "startFrame": 793,
+      "endFrame": 864
+    },
+    {
+      "text": "Él no toca ningún instrumento, pero decide cuántos músicos entran y si",
+      "start": 29.52,
+      "end": 34.78,
+      "startFrame": 886,
+      "endFrame": 1043
+    },
+    {
+      "text": "alguno falla lo sustituye sin parar la canción.",
+      "start": 34.78,
+      "end": 37.74,
+      "startFrame": 1043,
+      "endFrame": 1132
+    },
+    {
+      "text": "Para lograrlo envuelve tu contenedor en una cápsula desechable que puede crear",
+      "start": 38.9,
+      "end": 43.58,
+      "startFrame": 1167,
+      "endFrame": 1307
+    },
+    {
+      "text": "o borrar en segundos.",
+      "start": 43.58,
+      "end": 44.8,
+      "startFrame": 1307,
+      "endFrame": 1344
+    },
+    {
+      "text": "A esa unidad se le llama Pod.",
+      "start": 45.86,
+      "end": 47.4,
+      "startFrame": 1376,
+      "endFrame": 1422
+    },
+    {
+      "text": "En código solo escribes un archivo YAML pidiendo tres Pods activos.",
+      "start": 48.38,
+      "end": 52.96,
+      "startFrame": 1451,
+      "endFrame": 1589
+    },
+    {
+      "text": "Si uno falla o se cuelga, Kubernetes lo detecta, lo elimina y",
+      "start": 53.98,
+      "end": 59.68,
+      "startFrame": 1619,
+      "endFrame": 1790
+    },
+    {
+      "text": "levanta uno nuevo automáticamente para que siempre queden tres.",
+      "start": 59.68,
+      "end": 64.1,
+      "startFrame": 1790,
+      "endFrame": 1923
+    },
+    {
+      "text": "Si ya usas Docker y quieres escalar sin trasnochar, es hora de dar el salto a Kubernetes.",
+      "start": 65.0,
+      "end": 70.44,
+      "startFrame": 1950,
+      "endFrame": 2113
+    }
+  ]
+}

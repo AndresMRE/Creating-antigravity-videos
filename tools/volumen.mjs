@@ -23,7 +23,7 @@ if (!hasAudio) {
 }
 
 const r = spawnSync(
-  `npx remotion ffmpeg -hide_banner -loglevel error -y -i "${entrada}" -c:v copy -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k "${salida}"`,
+  `npx remotion ffmpeg -hide_banner -loglevel error -y -i "${entrada}" -c:v copy -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart "${salida}"`,
   { shell: true, stdio: "inherit" },
 );
 if (r.status !== 0) process.exit(r.status ?? 1);

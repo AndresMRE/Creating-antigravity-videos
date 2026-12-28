@@ -1,0 +1,21 @@
+{
+  "id": "musico-3",
+  "name": "Gato Músico 3 (Esmeralda)",
+  "furPattern": "solid",
+  "furPrimary": "#334155",
+  "furSecondary": "#E2E8F0",
+  "earInnerColor": "#FDA4AF",
+  "noseColor": "#F472B6",
+  "eyeColor": "#10B981",
+  "hat": "none",
+  "hatColor": "#10B981",
+  "hatBandColor": "#047857",
+  "glasses": "square",
+  "glassesColor": "#94A3B8",
+  "neck": "bowtie",
+  "neckColor": "#10B981",
+  "outfit": "vest",
+  "outfitColor": "#1E293B",
+  "shoes": "none",
+  "shoesColor": "#0F172A"
+}

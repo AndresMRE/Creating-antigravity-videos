@@ -1,0 +1,999 @@
+{
+  "id": "video-6-factor5-cloudnative",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1889,
+  "audio": {
+    "voiceSrc": "videos/video-6-factor5-cloudnative/input/factor-5-cloudnative.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.12,
+    "skipFilters": true,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.25
+      },
+      {
+        "frame": 164,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 247,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 437,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 518,
+        "sound": "click",
+        "volume": 0.22
+      },
+      {
+        "frame": 650,
+        "sound": "ok",
+        "volume": 0.22
+      },
+      {
+        "frame": 726,
+        "sound": "enchufe",
+        "volume": 0.24
+      },
+      {
+        "frame": 999,
+        "sound": "cristal",
+        "volume": 0.22
+      },
+      {
+        "frame": 1114,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 1190,
+        "sound": "campana",
+        "volume": 0.22
+      },
+      {
+        "frame": 1314,
+        "sound": "bleep",
+        "volume": 0.22
+      },
+      {
+        "frame": 1430,
+        "sound": "whoosh2",
+        "volume": 0.2
+      },
+      {
+        "frame": 1516,
+        "sound": "logro",
+        "volume": 0.22
+      },
+      {
+        "frame": 1619,
+        "sound": "tick",
+        "volume": 0.22
+      },
+      {
+        "frame": 1819,
+        "sound": "tech_chime",
+        "volume": 0.24
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "Cloud Native",
+    "Factor 5",
+    "Build",
+    "Release",
+    "Run",
+    "paquete",
+    "configuración",
+    "etiqueta",
+    "servidor"
+  ],
+  "captions": [
+    {
+      "text": "¿Por qué un producto",
+      "startFrame": 0,
+      "endFrame": 57,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de fábrica trae sello",
+      "startFrame": 58,
+      "endFrame": 100,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de seguridad y número",
+      "startFrame": 101,
+      "endFrame": 124,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de lote?",
+      "startFrame": 125,
+      "endFrame": 163,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Así deberían funcionar tus",
+      "startFrame": 164,
+      "endFrame": 206,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "aplicaciones",
+      "startFrame": 207,
+      "endFrame": 246,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Para lograrlo",
+      "startFrame": 247,
+      "endFrame": 291,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el factor 5 de",
+      "startFrame": 292,
+      "endFrame": 315,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "cloud native divide cada",
+      "startFrame": 316,
+      "endFrame": 358,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "actualización en tres pasos",
+      "startFrame": 359,
+      "endFrame": 436,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Build",
+      "startFrame": 437,
+      "endFrame": 459,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Release y Run",
+      "startFrame": 460,
+      "endFrame": 517,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Primero",
+      "startFrame": 518,
+      "endFrame": 560,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Build convierte tu código",
+      "startFrame": 561,
+      "endFrame": 609,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en un paquete listo",
+      "startFrame": 610,
+      "endFrame": 659,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "como fabricar el producto",
+      "startFrame": 660,
+      "endFrame": 725,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Segundo",
+      "startFrame": 726,
+      "endFrame": 769,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Release le pegas la",
+      "startFrame": 770,
+      "endFrame": 831,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "configuración exacta",
+      "startFrame": 832,
+      "endFrame": 889,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Como contraseñas o servidores",
+      "startFrame": 890,
+      "endFrame": 998,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Y sellas la caja",
+      "startFrame": 999,
+      "endFrame": 1034,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "con una etiqueta única",
+      "startFrame": 1035,
+      "endFrame": 1113,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Tercero",
+      "startFrame": 1114,
+      "endFrame": 1152,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Run",
+      "startFrame": 1153,
+      "endFrame": 1189,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Recién ahí lo enciendes",
+      "startFrame": 1190,
+      "endFrame": 1239,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "para que la gente",
+      "startFrame": 1240,
+      "endFrame": 1264,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "lo use",
+      "startFrame": 1265,
+      "endFrame": 1313,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si algo falla",
+      "startFrame": 1314,
+      "endFrame": 1362,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "nunca edites la caja",
+      "startFrame": 1363,
+      "endFrame": 1391,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en vivo",
+      "startFrame": 1392,
+      "endFrame": 1429,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Vuelves a la versión",
+      "startFrame": 1430,
+      "endFrame": 1456,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "anterior en segundos",
+      "startFrame": 1457,
+      "endFrame": 1515,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Corriges y creas una",
+      "startFrame": 1516,
+      "endFrame": 1549,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "caja nueva",
+      "startFrame": 1550,
+      "endFrame": 1618,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Revisa hoy cómo subes",
+      "startFrame": 1619,
+      "endFrame": 1661,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tus cambios",
+      "startFrame": 1662,
+      "endFrame": 1677,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si editas archivos directos",
+      "startFrame": 1678,
+      "endFrame": 1737,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en el servidor",
+      "startFrame": 1738,
+      "endFrame": 1778,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "todavía estás metiendo mano",
+      "startFrame": 1779,
+      "endFrame": 1813,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "en cajas abiertas",
+      "startFrame": 1814,
+      "endFrame": 1855,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "callout-hook",
+      "type": "callout",
+      "x": 540,
+      "y": 270,
+      "width": 860,
+      "enterAtFrame": 0,
+      "exitAtFrame": 240,
+      "data": {
+        "badge": "CLOUD NATIVE · FACTOR 5",
+        "title": "Sello de seguridad y lote",
+        "body": "¿Cómo se actualizan tus apps sin romperse?",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "cat-hook",
+      "type": "cat-actor",
+      "x": 320,
+      "y": 820,
+      "enterAtFrame": 8,
+      "exitAtFrame": 240,
+      "data": {
+        "character": "host",
+        "pose": "explaining",
+        "expression": "focused",
+        "facing": "right",
+        "scale": 1.08,
+        "triggers": [
+          40,
+          100,
+          164
+        ]
+      }
+    },
+    {
+      "id": "prop-hook-box",
+      "type": "prop-2d",
+      "x": 740,
+      "y": 800,
+      "width": 380,
+      "enterAtFrame": 15,
+      "exitAtFrame": 240,
+      "data": {
+        "prop": "parcel-box",
+        "label": "Producto Sellado",
+        "counterLabel": "Lote",
+        "stateText": "#v1.4 · SELLADO",
+        "accent": "amber",
+        "triggers": [
+          93,
+          130,
+          164
+        ]
+      }
+    },
+    {
+      "id": "callout-intro",
+      "type": "callout",
+      "x": 540,
+      "y": 260,
+      "width": 860,
+      "enterAtFrame": 247,
+      "exitAtFrame": 510,
+      "data": {
+        "badge": "TWELVE-FACTOR · FACTOR 5",
+        "title": "Build, Release, Run",
+        "body": "Cada actualización en 3 etapas separadas",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-pipe-build",
+      "type": "service",
+      "x": 540,
+      "y": 520,
+      "width": 480,
+      "enterAtFrame": 290,
+      "exitAtFrame": 510,
+      "data": {
+        "label": "1. BUILD",
+        "subtitle": "Código → Paquete ejecutable",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "ETAPA 1",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-pipe-release",
+      "type": "service",
+      "x": 540,
+      "y": 820,
+      "width": 480,
+      "enterAtFrame": 350,
+      "exitAtFrame": 510,
+      "data": {
+        "label": "2. RELEASE",
+        "subtitle": "Paquete + Config + Etiqueta",
+        "icon": "s3",
+        "badge": "ETAPA 2",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-pipe-run",
+      "type": "service",
+      "x": 540,
+      "y": 1120,
+      "width": 480,
+      "enterAtFrame": 410,
+      "exitAtFrame": 510,
+      "data": {
+        "label": "3. RUN",
+        "subtitle": "Ejecución en producción",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "badge": "ETAPA 3",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "callout-build",
+      "type": "callout",
+      "x": 540,
+      "y": 260,
+      "width": 860,
+      "enterAtFrame": 518,
+      "exitAtFrame": 718,
+      "data": {
+        "badge": "PASO 1 · BUILD",
+        "title": "Empaqueta tu código",
+        "body": "Compila y deja listo el artefacto",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-git",
+      "type": "service",
+      "x": 290,
+      "y": 580,
+      "width": 400,
+      "enterAtFrame": 530,
+      "exitAtFrame": 718,
+      "data": {
+        "label": "Repo Git",
+        "subtitle": "src/ + dependencias",
+        "icon": "brand:git",
+        "useBrandColor": true,
+        "badge": "CÓDIGO",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-docker",
+      "type": "service",
+      "x": 790,
+      "y": 580,
+      "width": 400,
+      "enterAtFrame": 560,
+      "exitAtFrame": 718,
+      "data": {
+        "label": "Build v1.4",
+        "subtitle": "Paquete listo",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "ARTEFACTO",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "code-build",
+      "type": "code-block",
+      "x": 540,
+      "y": 980,
+      "width": 860,
+      "enterAtFrame": 575,
+      "exitAtFrame": 718,
+      "data": {
+        "filename": "build.sh",
+        "language": "bash",
+        "code": "git checkout main\ndocker build -t app:v1.4 .",
+        "typing": {
+          "startFrame": 580,
+          "endFrame": 660
+        }
+      }
+    },
+    {
+      "id": "callout-release",
+      "type": "callout",
+      "x": 540,
+      "y": 250,
+      "width": 860,
+      "enterAtFrame": 726,
+      "exitAtFrame": 1105,
+      "data": {
+        "badge": "PASO 2 · RELEASE",
+        "title": "Paquete + Config = Caja sellada",
+        "body": "Cada versión lleva una etiqueta única",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-rel-build",
+      "type": "service",
+      "x": 290,
+      "y": 530,
+      "width": 400,
+      "enterAtFrame": 735,
+      "exitAtFrame": 1105,
+      "data": {
+        "label": "Build v1.4",
+        "subtitle": "Código empaquetado",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "PAQUETE",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "code-env",
+      "type": "code-block",
+      "x": 770,
+      "y": 530,
+      "width": 430,
+      "enterAtFrame": 850,
+      "exitAtFrame": 1105,
+      "data": {
+        "filename": ".env (prod)",
+        "language": "bash",
+        "code": "DB_URL=postgres://...\nAPI_KEY=***",
+        "typing": {
+          "startFrame": 860,
+          "endFrame": 940
+        }
+      }
+    },
+    {
+      "id": "svc-release-box",
+      "type": "service",
+      "x": 540,
+      "y": 880,
+      "width": 480,
+      "enterAtFrame": 975,
+      "exitAtFrame": 1105,
+      "data": {
+        "label": "Release v1.4-prod",
+        "subtitle": "Sellado e inmutable",
+        "icon": "s3",
+        "badge": "ETIQUETA ÚNICA",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "prop-release-lock",
+      "type": "prop-2d",
+      "x": 540,
+      "y": 1200,
+      "width": 420,
+      "enterAtFrame": 985,
+      "exitAtFrame": 1105,
+      "data": {
+        "prop": "lock-shield",
+        "label": "Sello Release",
+        "counterLabel": "Estado",
+        "stateText": "SELLADO",
+        "accent": "amber",
+        "triggers": [
+          999,
+          1030
+        ]
+      }
+    },
+    {
+      "id": "callout-run",
+      "type": "callout",
+      "x": 540,
+      "y": 260,
+      "width": 860,
+      "enterAtFrame": 1114,
+      "exitAtFrame": 1305,
+      "data": {
+        "badge": "PASO 3 · RUN",
+        "title": "Ejecución en producción",
+        "body": "Recién aquí enciendes la app para usuarios",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-run-rel",
+      "type": "service",
+      "x": 540,
+      "y": 540,
+      "width": 480,
+      "enterAtFrame": 1125,
+      "exitAtFrame": 1305,
+      "data": {
+        "label": "Release v1.4-prod",
+        "subtitle": "Caja sellada lista",
+        "icon": "s3",
+        "badge": "INMUTABLE",
+        "accent": "amber"
+      }
+    },
+    {
+      "id": "svc-run-k8s",
+      "type": "service",
+      "x": 540,
+      "y": 840,
+      "width": 480,
+      "enterAtFrame": 1155,
+      "exitAtFrame": 1305,
+      "data": {
+        "label": "Cluster Run",
+        "subtitle": "Procesos activos",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "badge": "EN VIVO",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-run-users",
+      "type": "service",
+      "x": 540,
+      "y": 1140,
+      "width": 480,
+      "enterAtFrame": 1190,
+      "exitAtFrame": 1305,
+      "data": {
+        "label": "Usuarios",
+        "subtitle": "Tráfico real",
+        "icon": "client",
+        "badge": "ACTIVO",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "callout-rollback",
+      "type": "callout",
+      "x": 540,
+      "y": 260,
+      "width": 860,
+      "enterAtFrame": 1314,
+      "exitAtFrame": 1610,
+      "data": {
+        "badge": "REGLA DE ORO",
+        "title": "Nunca edites la caja en vivo",
+        "body": "Si falla, vuelves atrás y creas un Release nuevo",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-v13",
+      "type": "service",
+      "x": 290,
+      "y": 600,
+      "width": 400,
+      "enterAtFrame": 1330,
+      "exitAtFrame": 1610,
+      "data": {
+        "label": "Release v1.3",
+        "subtitle": "Versión estable",
+        "icon": "s3",
+        "badge": "ROLLBACK OK",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-v14-err",
+      "type": "service",
+      "x": 790,
+      "y": 600,
+      "width": 400,
+      "enterAtFrame": 1330,
+      "exitAtFrame": 1610,
+      "data": {
+        "label": "Release v1.4",
+        "subtitle": "Error en prod",
+        "icon": "s3",
+        "badge": "FALLO",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "svc-prod-target",
+      "type": "service",
+      "x": 540,
+      "y": 1000,
+      "width": 480,
+      "enterAtFrame": 1350,
+      "exitAtFrame": 1610,
+      "data": {
+        "label": "Producción",
+        "subtitle": "Apuntando a v1.3",
+        "icon": "brand:kubernetes",
+        "useBrandColor": true,
+        "badge": "ESTABLE",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "svc-v15-new",
+      "type": "service",
+      "x": 540,
+      "y": 1270,
+      "width": 460,
+      "enterAtFrame": 1516,
+      "exitAtFrame": 1610,
+      "data": {
+        "label": "Release v1.5 (fix)",
+        "subtitle": "Nueva caja sellada",
+        "icon": "brand:docker",
+        "useBrandColor": true,
+        "badge": "NUEVA",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "callout-close",
+      "type": "callout",
+      "x": 540,
+      "y": 280,
+      "width": 860,
+      "enterAtFrame": 1619,
+      "exitAtFrame": 1889,
+      "data": {
+        "badge": "CHECKLIST DE HOY",
+        "title": "Build → Release → Run",
+        "body": "¿Editas archivos directo en el servidor?",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "cat-close",
+      "type": "cat-actor",
+      "x": 330,
+      "y": 840,
+      "enterAtFrame": 1625,
+      "exitAtFrame": 1889,
+      "data": {
+        "character": "host",
+        "pose": "pointing",
+        "expression": "wink",
+        "facing": "right",
+        "scale": 1.08,
+        "triggers": [
+          1680,
+          1760,
+          1819
+        ]
+      }
+    },
+    {
+      "id": "prop-close-box",
+      "type": "prop-2d",
+      "x": 740,
+      "y": 820,
+      "width": 380,
+      "enterAtFrame": 1635,
+      "exitAtFrame": 1889,
+      "data": {
+        "prop": "parcel-box",
+        "label": "Cajas Selladas",
+        "counterLabel": "Regla",
+        "stateText": "0 EDITS EN VIVO",
+        "accent": "emerald",
+        "triggers": [
+          1680,
+          1819
+        ]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-p1",
+      "from": "svc-pipe-build",
+      "fromAnchor": "bottom",
+      "to": "svc-pipe-release",
+      "toAnchor": "top",
+      "startFrame": 360,
+      "endFrame": 510,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-p2",
+      "from": "svc-pipe-release",
+      "fromAnchor": "bottom",
+      "to": "svc-pipe-run",
+      "toAnchor": "top",
+      "startFrame": 420,
+      "endFrame": 510,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-build",
+      "from": "svc-git",
+      "fromAnchor": "right",
+      "to": "svc-docker",
+      "toAnchor": "left",
+      "label": "compila",
+      "startFrame": 570,
+      "endFrame": 718,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-r1",
+      "from": "svc-rel-build",
+      "fromAnchor": "bottom",
+      "to": "svc-release-box",
+      "toAnchor": "top",
+      "startFrame": 985,
+      "endFrame": 1105,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-r2",
+      "from": "code-env",
+      "fromAnchor": "bottom",
+      "to": "svc-release-box",
+      "toAnchor": "top",
+      "startFrame": 985,
+      "endFrame": 1105,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-run1",
+      "from": "svc-run-rel",
+      "fromAnchor": "bottom",
+      "to": "svc-run-k8s",
+      "toAnchor": "top",
+      "label": "arranca",
+      "startFrame": 1165,
+      "endFrame": 1305,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "conn-run2",
+      "from": "svc-run-k8s",
+      "fromAnchor": "bottom",
+      "to": "svc-run-users",
+      "toAnchor": "top",
+      "label": "sirve",
+      "startFrame": 1200,
+      "endFrame": 1305,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 3
+      }
+    },
+    {
+      "id": "conn-rb-fail",
+      "from": "svc-v14-err",
+      "fromAnchor": "bottom",
+      "to": "svc-prod-target",
+      "toAnchor": "top",
+      "label": "fallo",
+      "startFrame": 1355,
+      "endFrame": 1430,
+      "color": "rose"
+    },
+    {
+      "id": "conn-rb-ok",
+      "from": "svc-v13",
+      "fromAnchor": "bottom",
+      "to": "svc-prod-target",
+      "toAnchor": "top",
+      "label": "rollback",
+      "startFrame": 1430,
+      "endFrame": 1610,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 3
+      }
+    }
+  ],
+  "highlights": [],
+  "camera": []
+}

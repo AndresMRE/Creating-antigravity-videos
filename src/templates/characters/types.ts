@@ -1,10 +1,10 @@
 export type FurPattern = "tuxedo" | "solid" | "bicolor" | "tabby";
-export type CatHat = "none" | "top-hat" | "cap" | "beanie";
+export type CatHat = "none" | "top-hat" | "cap" | "beanie" | "chef-hat";
 export type CatGlasses = "none" | "round" | "square";
 export type CatNeckAccessory = "none" | "bowtie" | "tie" | "collar";
-export type CatOutfit = "none" | "hoodie" | "vest" | "lab-coat" | "jacket";
+export type CatOutfit = "none" | "hoodie" | "vest" | "lab-coat" | "jacket" | "conductor" | "waiter" | "chef";
 export type CatShoes = "none" | "sneakers" | "boots" | "dress-shoes";
-export type CatPose = "idle" | "explaining" | "pointing" | "pressing" | "thinking" | "celebrating";
+export type CatPose = "idle" | "explaining" | "pointing" | "pressing" | "thinking" | "celebrating" | "conducting";
 export type CatExpression = "neutral" | "happy" | "focused" | "surprised" | "wink";
 
 export type Character2DConfig = {

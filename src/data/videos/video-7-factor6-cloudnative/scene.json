@@ -1,0 +1,870 @@
+{
+  "id": "video-7-factor6-cloudnative",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1806,
+  "audio": {
+    "voiceSrc": "videos/video-7-factor6-cloudnative/input/factor-6-cloudnative.wav",
+    "musicSrc": "sfx/music/tech_pulse.wav",
+    "musicVolume": 0.12,
+    "skipFilters": true,
+    "sfx": [
+      {
+        "frame": 0,
+        "sound": "brand_intro",
+        "volume": 0.25
+      },
+      {
+        "frame": 100,
+        "sound": "bleep",
+        "volume": 0.22
+      },
+      {
+        "frame": 180,
+        "sound": "whoosh",
+        "volume": 0.22
+      },
+      {
+        "frame": 325,
+        "sound": "golpe",
+        "volume": 0.22
+      },
+      {
+        "frame": 465,
+        "sound": "whoosh2",
+        "volume": 0.22
+      },
+      {
+        "frame": 678,
+        "sound": "cristal",
+        "volume": 0.24
+      },
+      {
+        "frame": 785,
+        "sound": "pagina",
+        "volume": 0.22
+      },
+      {
+        "frame": 960,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 1095,
+        "sound": "pop",
+        "volume": 0.22
+      },
+      {
+        "frame": 1195,
+        "sound": "whoosh3",
+        "volume": 0.22
+      },
+      {
+        "frame": 1453,
+        "sound": "data_pulse",
+        "volume": 0.22
+      },
+      {
+        "frame": 1507,
+        "sound": "pop2",
+        "volume": 0.22
+      },
+      {
+        "frame": 1575,
+        "sound": "whoosh4",
+        "volume": 0.22
+      },
+      {
+        "frame": 1730,
+        "sound": "tech_chime",
+        "volume": 0.25
+      }
+    ]
+  },
+  "captionsSource": "./transcription.json",
+  "captionHighlights": [
+    "Cloud Native",
+    "stateless",
+    "bóveda",
+    "PostgreSQL",
+    "Redis"
+  ],
+  "captions": [
+    {
+      "text": "¿Alguna vez llenaste un",
+      "startFrame": 0,
+      "endFrame": 43,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "carrito de compras",
+      "startFrame": 44,
+      "endFrame": 82,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "recargaste la página y",
+      "startFrame": 83,
+      "endFrame": 120,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "desapareció todo?",
+      "startFrame": 121,
+      "endFrame": 178,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Eso pasa cuando una",
+      "startFrame": 179,
+      "endFrame": 211,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "aplicación guarda datos en",
+      "startFrame": 212,
+      "endFrame": 250,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "su memoria temporal",
+      "startFrame": 251,
+      "endFrame": 295,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si ese servidor se",
+      "startFrame": 296,
+      "endFrame": 333,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "reinicia o te atiende",
+      "startFrame": 334,
+      "endFrame": 372,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "otro distinto",
+      "startFrame": 373,
+      "endFrame": 411,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "se borra todo",
+      "startFrame": 412,
+      "endFrame": 468,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Para evitarlo",
+      "startFrame": 469,
+      "endFrame": 510,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "el factor 6 de",
+      "startFrame": 511,
+      "endFrame": 539,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Cloud Native pide que",
+      "startFrame": 540,
+      "endFrame": 586,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "tu aplicación no guarde",
+      "startFrame": 587,
+      "endFrame": 625,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "nada en su cabeza",
+      "startFrame": 626,
+      "endFrame": 677,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "A eso se le",
+      "startFrame": 678,
+      "endFrame": 706,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "llama ser stateless",
+      "startFrame": 707,
+      "endFrame": 789,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Pensalo como un cajero",
+      "startFrame": 790,
+      "endFrame": 831,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de banco en ventanilla",
+      "startFrame": 832,
+      "endFrame": 859,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Él no memoriza tu",
+      "startFrame": 860,
+      "endFrame": 913,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "saldo",
+      "startFrame": 914,
+      "endFrame": 948,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Cada vez que llegas",
+      "startFrame": 949,
+      "endFrame": 990,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "consulta la bóveda central",
+      "startFrame": 991,
+      "endFrame": 1036,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "y te atiende igual",
+      "startFrame": 1037,
+      "endFrame": 1093,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Sin importar qué ventanilla",
+      "startFrame": 1094,
+      "endFrame": 1152,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "te toque",
+      "startFrame": 1153,
+      "endFrame": 1200,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "En código es igual",
+      "startFrame": 1201,
+      "endFrame": 1252,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si tu aplicación necesita",
+      "startFrame": 1253,
+      "endFrame": 1278,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "recordar algo",
+      "startFrame": 1279,
+      "endFrame": 1326,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "como una sesión o",
+      "startFrame": 1327,
+      "endFrame": 1362,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "archivo",
+      "startFrame": 1363,
+      "endFrame": 1403,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "lo manda afuera",
+      "startFrame": 1404,
+      "endFrame": 1448,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "A PostgreSQL o Redis",
+      "startFrame": 1449,
+      "endFrame": 1576,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Revisa hoy tu proyecto",
+      "startFrame": 1577,
+      "endFrame": 1612,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "Si guardas sesiones o",
+      "startFrame": 1613,
+      "endFrame": 1669,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "fotos en la carpeta",
+      "startFrame": 1670,
+      "endFrame": 1695,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "del servidor",
+      "startFrame": 1696,
+      "endFrame": 1729,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "ya sabes qué sacar",
+      "startFrame": 1730,
+      "endFrame": 1750,
+      "variant": "bottom",
+      "accent": "cyan"
+    },
+    {
+      "text": "de ahí",
+      "startFrame": 1751,
+      "endFrame": 1774,
+      "variant": "bottom",
+      "accent": "cyan"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "svc-browser",
+      "type": "service",
+      "x": 540,
+      "y": 360,
+      "width": 520,
+      "enterAtFrame": 0,
+      "exitAtFrame": 175,
+      "data": {
+        "label": "Navegador Web",
+        "subtitle": "Carrito: 3 items 🛒",
+        "icon": "client",
+        "accent": "cyan",
+        "badge": "SESIÓN"
+      }
+    },
+    {
+      "id": "svc-app-hook",
+      "type": "service",
+      "x": 540,
+      "y": 740,
+      "width": 520,
+      "enterAtFrame": 15,
+      "exitAtFrame": 175,
+      "data": {
+        "label": "App Server",
+        "subtitle": "Memoria RAM local",
+        "icon": "microservice",
+        "accent": "amber",
+        "badge": "STATEFUL"
+      }
+    },
+    {
+      "id": "badge-lost",
+      "type": "callout",
+      "x": 540,
+      "y": 1120,
+      "width": 760,
+      "enterAtFrame": 95,
+      "exitAtFrame": 175,
+      "data": {
+        "title": "Página recargada (F5)",
+        "body": "Carrito: 0 items · ❌ Datos perdidos",
+        "badge": "ERROR",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "code-ram",
+      "type": "code-block",
+      "x": 540,
+      "y": 360,
+      "width": 860,
+      "enterAtFrame": 176,
+      "exitAtFrame": 460,
+      "data": {
+        "filename": "cart.ts",
+        "language": "typescript",
+        "code": "// ❌ Estado en memoria del proceso\nconst carts = new Map<string, Item[]>();",
+        "typing": {
+          "startFrame": 185,
+          "endFrame": 270
+        }
+      }
+    },
+    {
+      "id": "svc-ram-1",
+      "type": "service",
+      "x": 290,
+      "y": 760,
+      "width": 420,
+      "enterAtFrame": 200,
+      "exitAtFrame": 460,
+      "data": {
+        "label": "Server #1",
+        "subtitle": "RAM: [3 items]",
+        "icon": "microservice",
+        "accent": "amber",
+        "badge": "REINICIADO"
+      }
+    },
+    {
+      "id": "svc-ram-2",
+      "type": "service",
+      "x": 790,
+      "y": 760,
+      "width": 420,
+      "enterAtFrame": 220,
+      "exitAtFrame": 460,
+      "data": {
+        "label": "Server #2",
+        "subtitle": "RAM: [ vacío ]",
+        "icon": "microservice",
+        "accent": "rose",
+        "badge": "OTRO NODO"
+      }
+    },
+    {
+      "id": "badge-ram-fail",
+      "type": "callout",
+      "x": 540,
+      "y": 1120,
+      "width": 780,
+      "enterAtFrame": 320,
+      "exitAtFrame": 460,
+      "data": {
+        "title": "Se reinicia o cambia de servidor",
+        "body": "La memoria temporal se borra por completo",
+        "badge": "STATEFUL",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "badge-factor6",
+      "type": "callout",
+      "x": 540,
+      "y": 320,
+      "width": 780,
+      "enterAtFrame": 465,
+      "exitAtFrame": 780,
+      "data": {
+        "title": "12-Factor App · Factor 6",
+        "body": "Procesos que no guardan nada en su memoria",
+        "badge": "CLOUD NATIVE",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "svc-stateless-1",
+      "type": "service",
+      "x": 290,
+      "y": 680,
+      "width": 420,
+      "enterAtFrame": 500,
+      "exitAtFrame": 780,
+      "data": {
+        "label": "App #1",
+        "subtitle": "RAM: 0 estado",
+        "icon": "microservice",
+        "accent": "emerald",
+        "badge": "STATELESS"
+      }
+    },
+    {
+      "id": "svc-stateless-2",
+      "type": "service",
+      "x": 790,
+      "y": 680,
+      "width": 420,
+      "enterAtFrame": 520,
+      "exitAtFrame": 780,
+      "data": {
+        "label": "App #2",
+        "subtitle": "RAM: 0 estado",
+        "icon": "microservice",
+        "accent": "emerald",
+        "badge": "STATELESS"
+      }
+    },
+    {
+      "id": "badge-stateless-reveal",
+      "type": "callout",
+      "x": 540,
+      "y": 1060,
+      "width": 760,
+      "enterAtFrame": 675,
+      "exitAtFrame": 780,
+      "data": {
+        "title": "STATELESS",
+        "body": "Cualquier instancia atiende cualquier petición",
+        "badge": "CLAVE",
+        "accent": "cyan"
+      }
+    },
+    {
+      "id": "cat-host",
+      "type": "cat-actor",
+      "x": 270,
+      "y": 660,
+      "enterAtFrame": 785,
+      "exitAtFrame": 1190,
+      "data": {
+        "character": "host",
+        "pose": "explaining",
+        "expression": "focused",
+        "facing": "right",
+        "scale": 1.05,
+        "triggers": [
+          860,
+          950,
+          1020,
+          1095
+        ]
+      }
+    },
+    {
+      "id": "svc-ventanilla-a",
+      "type": "service",
+      "x": 760,
+      "y": 400,
+      "width": 440,
+      "enterAtFrame": 795,
+      "exitAtFrame": 1190,
+      "data": {
+        "label": "Ventanilla A",
+        "subtitle": "No memoriza tu saldo",
+        "icon": "client",
+        "accent": "amber",
+        "badge": "CAJERO 1"
+      }
+    },
+    {
+      "id": "svc-ventanilla-b",
+      "type": "service",
+      "x": 760,
+      "y": 700,
+      "width": 440,
+      "enterAtFrame": 830,
+      "exitAtFrame": 1190,
+      "data": {
+        "label": "Ventanilla B",
+        "subtitle": "Te atiende igual",
+        "icon": "client",
+        "accent": "emerald",
+        "badge": "CAJERO 2"
+      }
+    },
+    {
+      "id": "tbl-boveda",
+      "type": "db-table",
+      "x": 540,
+      "y": 1120,
+      "width": 760,
+      "enterAtFrame": 945,
+      "exitAtFrame": 1190,
+      "data": {
+        "tableName": "boveda_central",
+        "engine": "Banco",
+        "columns": [
+          {
+            "name": "cuenta_id",
+            "type": "UUID",
+            "isPk": true
+          },
+          {
+            "name": "saldo",
+            "type": "DECIMAL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "code-stateless",
+      "type": "code-block",
+      "x": 540,
+      "y": 380,
+      "width": 880,
+      "enterAtFrame": 1195,
+      "exitAtFrame": 1570,
+      "data": {
+        "filename": "checkout.ts",
+        "language": "typescript",
+        "code": "// ✅ Estado fuera de la app\nawait redis.set(`session:${id}`, cart);\nawait db.query(\"INSERT INTO orders ...\", [id]);",
+        "typing": {
+          "startFrame": 1205,
+          "endFrame": 1360
+        }
+      }
+    },
+    {
+      "id": "svc-app-out",
+      "type": "service",
+      "x": 540,
+      "y": 740,
+      "width": 480,
+      "enterAtFrame": 1240,
+      "exitAtFrame": 1570,
+      "data": {
+        "label": "Tu App Stateless",
+        "subtitle": "Solo procesa y delega",
+        "icon": "microservice",
+        "accent": "cyan",
+        "badge": "API"
+      }
+    },
+    {
+      "id": "svc-postgres",
+      "type": "service",
+      "x": 290,
+      "y": 1120,
+      "width": 420,
+      "enterAtFrame": 1440,
+      "exitAtFrame": 1570,
+      "data": {
+        "label": "PostgreSQL",
+        "subtitle": "Datos y pedidos",
+        "icon": "brand:postgresql",
+        "useBrandColor": true,
+        "accent": "cyan",
+        "badge": "SQL"
+      }
+    },
+    {
+      "id": "svc-redis",
+      "type": "service",
+      "x": 790,
+      "y": 1120,
+      "width": 420,
+      "enterAtFrame": 1495,
+      "exitAtFrame": 1570,
+      "data": {
+        "label": "Redis",
+        "subtitle": "Sesiones y carrito",
+        "icon": "brand:redis",
+        "useBrandColor": true,
+        "accent": "rose",
+        "badge": "CACHÉ"
+      }
+    },
+    {
+      "id": "badge-audit-bad",
+      "type": "callout",
+      "x": 540,
+      "y": 380,
+      "width": 820,
+      "enterAtFrame": 1575,
+      "exitAtFrame": 1806,
+      "data": {
+        "title": "❌ Saca esto de tu servidor",
+        "body": "Sesiones en RAM · Fotos en /uploads/ local",
+        "badge": "EVITAR",
+        "accent": "rose"
+      }
+    },
+    {
+      "id": "badge-audit-good",
+      "type": "callout",
+      "x": 540,
+      "y": 740,
+      "width": 820,
+      "enterAtFrame": 1640,
+      "exitAtFrame": 1806,
+      "data": {
+        "title": "✅ Mándalo afuera",
+        "body": "PostgreSQL · Redis · S3 / Object Storage",
+        "badge": "FACTOR 6",
+        "accent": "emerald"
+      }
+    },
+    {
+      "id": "cat-outro",
+      "type": "cat-actor",
+      "x": 540,
+      "y": 1120,
+      "enterAtFrame": 1690,
+      "exitAtFrame": 1806,
+      "data": {
+        "character": "host",
+        "pose": "celebrating",
+        "expression": "happy",
+        "facing": "right",
+        "scale": 1,
+        "triggers": [
+          1730
+        ]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "c-hook",
+      "from": "svc-browser",
+      "fromAnchor": "bottom",
+      "to": "svc-app-hook",
+      "toAnchor": "top",
+      "label": "POST /cart",
+      "startFrame": 20,
+      "endFrame": 175,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.2,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-vent-a",
+      "from": "svc-ventanilla-a",
+      "fromAnchor": "bottom",
+      "to": "tbl-boveda",
+      "toAnchor": "top",
+      "label": "Consulta",
+      "startFrame": 960,
+      "endFrame": 1190,
+      "color": "amber",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-vent-b",
+      "from": "svc-ventanilla-b",
+      "fromAnchor": "bottom",
+      "to": "tbl-boveda",
+      "toAnchor": "top",
+      "label": "Mismo saldo",
+      "startFrame": 1090,
+      "endFrame": 1190,
+      "color": "emerald",
+      "packets": {
+        "enabled": true,
+        "speed": 1.3,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-pg",
+      "from": "svc-app-out",
+      "fromAnchor": "bottom",
+      "to": "svc-postgres",
+      "toAnchor": "top",
+      "label": "Persistir",
+      "startFrame": 1450,
+      "endFrame": 1570,
+      "color": "cyan",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    },
+    {
+      "id": "c-redis",
+      "from": "svc-app-out",
+      "fromAnchor": "bottom",
+      "to": "svc-redis",
+      "toAnchor": "top",
+      "label": "Sesión",
+      "startFrame": 1505,
+      "endFrame": 1570,
+      "color": "rose",
+      "packets": {
+        "enabled": true,
+        "speed": 1.4,
+        "count": 2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "targetId": "badge-lost",
+      "startFrame": 100,
+      "endFrame": 170,
+      "color": "rose"
+    },
+    {
+      "targetId": "svc-ram-2",
+      "startFrame": 325,
+      "endFrame": 450,
+      "color": "rose",
+      "badgeText": "VACÍO"
+    },
+    {
+      "targetId": "badge-stateless-reveal",
+      "startFrame": 678,
+      "endFrame": 775,
+      "color": "cyan",
+      "badgeText": "STATELESS"
+    },
+    {
+      "targetId": "tbl-boveda",
+      "subTarget": "saldo",
+      "startFrame": 1015,
+      "endFrame": 1120,
+      "color": "amber",
+      "dimOthers": true,
+      "badgeText": "CENTRAL"
+    },
+    {
+      "targetId": "svc-postgres",
+      "startFrame": 1453,
+      "endFrame": 1505,
+      "color": "cyan"
+    },
+    {
+      "targetId": "svc-redis",
+      "startFrame": 1505,
+      "endFrame": 1565,
+      "color": "rose"
+    }
+  ],
+  "camera": []
+}

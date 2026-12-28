@@ -70,6 +70,11 @@ export const CatActor2D: React.FC<CatActor2DProps> = ({
       rightArmAngle = -138 + Math.sin(frame * 0.25) * 10;
       leftArmAngle = 138 - Math.sin(frame * 0.25) * 10;
       break;
+    case "conducting":
+      rightArmAngle = -92 + Math.sin(frame * 0.34) * 26;
+      leftArmAngle = 44 + Math.cos(frame * 0.24) * 16;
+      headTilt = Math.sin(frame * 0.14) * 4;
+      break;
     default:
       rightArmAngle = -20 + Math.sin(frame * 0.07) * 4;
       leftArmAngle = 18 - Math.sin(frame * 0.07) * 4;
@@ -189,6 +194,41 @@ export const CatActor2D: React.FC<CatActor2DProps> = ({
             {config.outfit === "hoodie" ? (
               <rect x="148" y="274" width="44" height="28" rx="8" fill={darken(config.outfitColor)} stroke={stroke} strokeWidth="2" />
             ) : null}
+            {config.outfit === "conductor" ? (
+              <g>
+                {/* Open V-neck white shirt front + gold buttons + tailcoat lapels */}
+                <polygon points="150,204 190,204 170,278" fill="#F8FAFC" stroke={stroke} strokeWidth="2.5" strokeLinejoin="round" />
+                <path d="M 150 204 L 138 242 L 158 258" fill="none" stroke="#94A3B8" strokeWidth="2.5" strokeLinejoin="round" />
+                <path d="M 190 204 L 202 242 L 182 258" fill="none" stroke="#94A3B8" strokeWidth="2.5" strokeLinejoin="round" />
+                <circle cx="158" cy="284" r="3.5" fill="#FBBF24" stroke={stroke} strokeWidth="1.5" />
+                <circle cx="182" cy="284" r="3.5" fill="#FBBF24" stroke={stroke} strokeWidth="1.5" />
+                <circle cx="158" cy="304" r="3.5" fill="#FBBF24" stroke={stroke} strokeWidth="1.5" />
+                <circle cx="182" cy="304" r="3.5" fill="#FBBF24" stroke={stroke} strokeWidth="1.5" />
+              </g>
+            ) : null}
+            {config.outfit === "waiter" ? (
+              <g>
+                {/* Crisp white shirt V + formal vest buttons + white waist apron */}
+                <polygon points="148,204 192,204 170,262" fill="#F8FAFC" stroke={stroke} strokeWidth="2.5" strokeLinejoin="round" />
+                <circle cx="170" cy="274" r="3.2" fill="#FBBF24" stroke={stroke} strokeWidth="1.4" />
+                <circle cx="170" cy="290" r="3.2" fill="#FBBF24" stroke={stroke} strokeWidth="1.4" />
+                <path d="M 126 300 L 214 300 L 210 338 L 130 338 Z" fill="#F8FAFC" stroke={stroke} strokeWidth="2.8" strokeLinejoin="round" />
+                <line x1="170" y1="300" x2="170" y2="336" stroke="#CBD5E1" strokeWidth="2" />
+              </g>
+            ) : null}
+            {config.outfit === "chef" ? (
+              <g>
+                {/* Double-breasted chef jacket lines & buttons */}
+                <line x1="154" y1="210" x2="154" y2="322" stroke="#CBD5E1" strokeWidth="2.5" />
+                <line x1="186" y1="210" x2="186" y2="322" stroke="#CBD5E1" strokeWidth="2.5" />
+                <circle cx="154" cy="236" r="4" fill="#1E293B" />
+                <circle cx="186" cy="236" r="4" fill="#1E293B" />
+                <circle cx="154" cy="264" r="4" fill="#1E293B" />
+                <circle cx="186" cy="264" r="4" fill="#1E293B" />
+                <circle cx="154" cy="292" r="4" fill="#1E293B" />
+                <circle cx="186" cy="292" r="4" fill="#1E293B" />
+              </g>
+            ) : null}
           </g>
         ) : null}
 
@@ -221,10 +261,34 @@ export const CatActor2D: React.FC<CatActor2DProps> = ({
           </g>
         ) : null}
 
-        {/* Right Arm (foreground, interactive arm for pointing/pressing) */}
+        {/* Right Arm (foreground, interactive arm for pointing/pressing/conducting) */}
         <g transform={`translate(212, 224) rotate(${rightArmAngle})`}>
           <rect x="-13" y="0" width="26" height="74" rx="13" fill={config.furPrimary} stroke={stroke} strokeWidth="3.5" />
           <circle cx="0" cy="74" r="14" fill={showSocks ? config.furSecondary : config.furPrimary} stroke={stroke} strokeWidth="3" />
+          {pose === "conducting" ? (
+            <g transform="translate(0, 74) rotate(-25)">
+              <rect x="-3" y="0" width="8" height="14" rx="3" fill="#B45309" stroke={stroke} strokeWidth="2" />
+              <line x1="1" y1="14" x2="1" y2="86" stroke="#F8FAFC" strokeWidth="4.5" strokeLinecap="round" />
+              <circle cx="1" cy="86" r="3.5" fill="#FBBF24" />
+            </g>
+          ) : config.outfit === "waiter" ? (
+            <g transform={`translate(0, 78) rotate(${-rightArmAngle})`}>
+              {/* Silver platter & restaurant cloche dome */}
+              <ellipse cx="18" cy="2" rx="44" ry="8" fill="#CBD5E1" stroke={stroke} strokeWidth="2.8" />
+              <path d="M -16 0 C -16 -34, 52 -34, 52 0 Z" fill="#E2E8F0" stroke={stroke} strokeWidth="2.8" />
+              <circle cx="18" cy="-29" r="5" fill="#F59E0B" stroke={stroke} strokeWidth="2.2" />
+              <path d="M -4 -8 C 2 -20, 16 -22, 24 -20" fill="none" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round" />
+            </g>
+          ) : config.outfit === "chef" ? (
+            <g transform="translate(0, 74) rotate(-32)">
+              {/* Chef ladle / spatula */}
+              <rect x="-3" y="0" width="6" height="46" rx="3" fill="#94A3B8" stroke={stroke} strokeWidth="2.2" />
+              <rect x="-13" y="44" width="26" height="22" rx="4" fill="#E2E8F0" stroke={stroke} strokeWidth="2.4" />
+              <line x1="-6" y1="49" x2="-6" y2="61" stroke={stroke} strokeWidth="2" />
+              <line x1="0" y1="49" x2="0" y2="61" stroke={stroke} strokeWidth="2" />
+              <line x1="6" y1="49" x2="6" y2="61" stroke={stroke} strokeWidth="2" />
+            </g>
+          ) : null}
         </g>
 
         {/* Head */}
@@ -338,6 +402,21 @@ export const CatActor2D: React.FC<CatActor2DProps> = ({
             <g transform="translate(0, -36)">
               <path d="M -40 8 C -38 -26, 38 -26, 40 8 Z" fill={config.hatColor} stroke={stroke} strokeWidth="3" />
               <rect x="-42" y="2" width="84" height="14" rx="7" fill={config.hatBandColor} stroke={stroke} strokeWidth="2.5" />
+            </g>
+          ) : config.hat === "chef-hat" ? (
+            <g transform="translate(0, -44)">
+              {/* Puffy chef toque + headband */}
+              <path
+                d="M -32 4 C -52 -8, -48 -42, -22 -42 C -16 -58, 16 -58, 22 -42 C 48 -42, 52 -8, 32 4 Z"
+                fill={config.hatColor}
+                stroke={stroke}
+                strokeWidth="3"
+                strokeLinejoin="round"
+              />
+              <line x1="-14" y1="-26" x2="-12" y2="2" stroke="#CBD5E1" strokeWidth="2.2" strokeLinecap="round" />
+              <line x1="0" y1="-30" x2="0" y2="2" stroke="#CBD5E1" strokeWidth="2.2" strokeLinecap="round" />
+              <line x1="14" y1="-26" x2="12" y2="2" stroke="#CBD5E1" strokeWidth="2.2" strokeLinecap="round" />
+              <rect x="-34" y="0" width="68" height="15" rx="5" fill={config.hatBandColor} stroke={stroke} strokeWidth="2.8" />
             </g>
           ) : null}
         </g>
