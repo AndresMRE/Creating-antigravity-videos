@@ -29,4 +29,5 @@ npm run render -- <slug>         # Renderiza el MP4 final
 
 ## Créditos
 
-- Inspirado en el trabajo y repositorio de **@vive de lo tuyo**. Algunos audios de utilidad incluidos en `public/sfx/` provienen de un repositorio público compartido por su comunidad/autor.
+- Los personajes, el contenido y el diseño visual del estudio son originales del autor de este repositorio.
+- Inspirado en el repositorio de **@vive de lo tuyo**; únicamente algunos audios de utilidad en `public/sfx/` fueron tomados de un repositorio público que compartió.
